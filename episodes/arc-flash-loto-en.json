@@ -1,0 +1,288 @@
+{
+  "id": "arc-flash-loto-en",
+  "title": "Arc Flash & Lockout/Tagout",
+  "procedure": {
+    "ref": "NFPA 70E-2024 (general reference)",
+    "revision": "0",
+    "approved": false,
+    "approvedBy": null,
+    "approvedDate": null
+  },
+  "fps": 30,
+  "lang": "en",
+  "watermark": false,
+  "scenes": [
+    {
+      "type": "title",
+      "durationSec": 6,
+      "title": "Arc Flash & Lockout/Tagout",
+      "subtitle": "Creating an electrically safe work condition",
+      "narration": "In this lesson, we look at arc flash hazards, and how lockout tagout puts equipment in an electrically safe work condition before anyone touches it."
+    },
+    {
+      "type": "character",
+      "durationSec": 8,
+      "headline": "It takes a split second",
+      "lines": [
+        "A dropped tool",
+        "A loose connection",
+        "Dust or corrosion",
+        "Wrong or underrated tester"
+      ],
+      "narration": "An arc flash happens in a split second. A dropped tool, a loose connection, dust or corrosion, or using the wrong tester can start one."
+    },
+    {
+      "type": "cutaway",
+      "durationSec": 10,
+      "headline": "Inside an arc flash",
+      "points": [
+        "Current jumps through the air between conductors or to ground",
+        "Intense heat and blinding light",
+        "Pressure blast, molten metal, loud blast, and toxic gases"
+      ],
+      "narration": "Inside the equipment, current jumps through the air, between conductors or to ground. The arc releases intense heat and light, a pressure blast, molten metal, a loud bang, and toxic gases."
+    },
+    {
+      "type": "boundaries",
+      "durationSec": 12,
+      "headline": "Approach boundaries",
+      "rings": [
+        {
+          "kind": "restricted",
+          "label": "Restricted approach",
+          "note": "Qualified persons only, with justified energized work, a plan, and shock PPE"
+        },
+        {
+          "kind": "limited",
+          "label": "Limited approach",
+          "note": "Unqualified persons only if told the hazards and escorted at all times"
+        },
+        {
+          "kind": "arcflash",
+          "label": "Arc flash boundary",
+          "note": "1.2 cal/cm² (5 J/cm²): onset of a second-degree burn on bare skin"
+        }
+      ],
+      "footnote": "The arc flash boundary can be inside or outside the limited boundary. The label shows the arc flash boundary; shock boundaries depend on the voltage.",
+      "narration": "NFPA 70E sets boundaries around exposed energized parts. The arc flash boundary is where bare skin can start to get a second-degree burn: 1.2 calories per square centimeter. Unqualified persons stay outside the limited approach boundary, unless a qualified person tells them the hazards and stays with them, and they never enter the restricted boundary. The label shows the arc flash boundary; shock boundaries depend on the voltage."
+    },
+    {
+      "type": "kinetic",
+      "durationSec": 8,
+      "lines": [
+        "De-energize.",
+        "Lock it.",
+        "Test it.",
+        "Then touch."
+      ],
+      "accentIndex": 2,
+      "narration": "Energized work is the exception, not the rule. First, put the equipment in an electrically safe work condition."
+    },
+    {
+      "type": "isoMap",
+      "durationSec": 10,
+      "headline": "The lockout process",
+      "stops": [
+        "Sources",
+        "Open",
+        "Verify",
+        "Stored energy",
+        "Lock & tag",
+        "Test",
+        "Ground"
+      ],
+      "narration": "NFPA 70E lays out the process in order: find the sources, stop the load and open them, verify, release stored energy, lock and tag, test, and ground where needed."
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 1,
+      "total": 7,
+      "text": "Identify every source of supply",
+      "detail": "Check up-to-date drawings, diagrams, and labels",
+      "action": "point",
+      "equipment": "switchgear",
+      "fire": false,
+      "signs": [
+        "W012"
+      ],
+      "narration": "Step one. Find every source that can feed the equipment, including backfeeds, using drawings, diagrams, and labels that are up to date.",
+      "critical": true
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 2,
+      "total": 7,
+      "text": "Interrupt the load, open the disconnect",
+      "detail": "Open the disconnecting device for each source",
+      "action": "isolate",
+      "equipment": "switchgear",
+      "fire": false,
+      "narration": "Step two. Stop the load first, then open the disconnect for every source."
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 3,
+      "total": 7,
+      "text": "Visually verify it is open",
+      "detail": "Wherever possible, see the open blades or racked-out breaker",
+      "action": "point",
+      "equipment": "switchgear",
+      "fire": false,
+      "narration": "Step three. If you can see them, check that every blade is fully open, or that the drawout breaker is racked fully out."
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 4,
+      "total": 7,
+      "text": "Release or block stored energy",
+      "detail": "Discharge capacitors; block springs and moving parts",
+      "action": "point",
+      "equipment": "switchgear",
+      "fire": false,
+      "narration": "Step four. Discharge stored electrical energy, like charged capacitors, and release or block stored mechanical energy, like springs.",
+      "critical": true
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 5,
+      "total": 7,
+      "text": "Apply your lock and tag",
+      "detail": "Follow your documented lockout procedure",
+      "action": "lockout",
+      "equipment": "switchgear",
+      "fire": false,
+      "critical": true,
+      "signs": [
+        "M001"
+      ],
+      "narration": "Step five. Put on your own lock and tag, following your plant's written lockout procedure."
+    },
+    {
+      "type": "step",
+      "durationSec": 8,
+      "index": 6,
+      "total": 7,
+      "text": "Test before you touch",
+      "detail": "Phase-to-phase and phase-to-ground. Prove the tester before and after. Wear PPE",
+      "action": "test",
+      "equipment": "switchgear",
+      "fire": false,
+      "critical": true,
+      "narration": "Step six. A qualified person, wearing the right PPE, checks every phase for voltage, phase to phase and phase to ground, with a properly rated tester. Prove the tester works on a known live source before and after. Until then, treat it as energized."
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 7,
+      "total": 7,
+      "text": "Ground where needed",
+      "detail": "If induced voltage, stored electrical energy, or contact with other live parts is possible",
+      "action": "point",
+      "equipment": "switchgear",
+      "fire": false,
+      "narration": "Step seven. Where induced voltage or stored electrical energy could be present, or the conductors could touch other live parts, apply rated temporary grounds before you touch.",
+      "critical": true
+    },
+    {
+      "type": "wrongRight",
+      "durationSec": 12,
+      "equipment": "switchgear",
+      "wrong": {
+        "text": "\"The switch is off, so it's dead.\" Reaching in without testing.",
+        "action": "reach",
+        "sign": "W012"
+      },
+      "right": {
+        "text": "Lock it, then test every phase before touching.",
+        "action": "test",
+        "sign": "M001"
+      },
+      "narration": "A common mistake: assuming the switch is off, so the equipment is dead, and reaching in without testing. The right way: lock it out, then test every phase before you touch anything."
+    },
+    {
+      "type": "hazardHunt",
+      "durationSec": 14,
+      "headline": "Spot the hazards",
+      "hazards": [
+        {
+          "spot": "door",
+          "text": "Door open: exposed live parts"
+        },
+        {
+          "spot": "lock",
+          "text": "Disconnect not locked out"
+        },
+        {
+          "spot": "tool",
+          "text": "Tool left inside the panel"
+        },
+        {
+          "spot": "label",
+          "text": "Arc flash label missing"
+        }
+      ],
+      "narration": "Look closely. How many hazards can you spot? The door is open with live parts exposed. The disconnect is not locked out. A tool is left inside the panel. And the arc flash label is missing."
+    },
+    {
+      "type": "ppe",
+      "durationSec": 10,
+      "headline": "Arc flash PPE: match the label",
+      "items": [
+        {
+          "sign": "M010",
+          "label": "Arc-rated clothing"
+        },
+        {
+          "sign": "M013",
+          "label": "Arc-rated face shield or hood"
+        },
+        {
+          "sign": "M009",
+          "label": "Rubber insulating gloves with leather protectors"
+        },
+        {
+          "sign": "M003",
+          "label": "Hearing protection"
+        },
+        {
+          "sign": "M014",
+          "label": "Hard hat"
+        },
+        {
+          "sign": "M004",
+          "label": "Safety glasses"
+        }
+      ],
+      "narration": "For testing, and for any justified energized work, match your PPE to the label: its arc rating must meet the incident energy shown, or follow the PPE category. That means arc-rated clothing, a face shield or hood, insulating gloves with leather protectors, hearing protection, a hard hat, and safety glasses."
+    },
+    {
+      "type": "quiz",
+      "durationSec": 12,
+      "question": "The breaker is open and locked. What must you do before touching the conductors?",
+      "options": [
+        "Start work: it is locked",
+        "Test each phase for absence of voltage",
+        "Ask a coworker if it is off"
+      ],
+      "answer": 1,
+      "narration": "The breaker is open and locked. What must you do before touching the conductors? The answer: test each phase for absence of voltage."
+    },
+    {
+      "type": "summary",
+      "durationSec": 10,
+      "headline": "Remember",
+      "points": [
+        "Energized work is the exception",
+        "Lock, tag, and test before you touch",
+        "Respect the arc flash and shock boundaries",
+        "Wear the PPE the label calls for, testing included"
+      ],
+      "narration": "Remember: energized work is the exception. Lock, tag, and test before you touch. Respect the arc flash and shock boundaries, and wear the PPE the label calls for, even while testing."
+    }
+  ]
+}

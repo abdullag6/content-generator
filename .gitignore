@@ -1,0 +1,12 @@
+node_modules/
+out/
+tools/rhubarb/
+tools/whisper.cpp/
+*.log
+.env
+# وثائق المحطة الخام لا تُرفع أبداً
+procedures/raw/
+tools/kokoro/
+# روابط محلية لمجلد plugin (تُنشأ على كل جهاز)
+.claude/skills
+.claude/agents

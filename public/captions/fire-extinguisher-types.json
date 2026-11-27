@@ -1,0 +1,1311 @@
+[
+ {
+  "text": "في",
+  "startMs": 100,
+  "endMs": 200,
+  "timestampMs": 150,
+  "confidence": 1
+ },
+ {
+  "text": " هذا",
+  "startMs": 200,
+  "endMs": 480,
+  "timestampMs": 340,
+  "confidence": 1
+ },
+ {
+  "text": " الدرس",
+  "startMs": 480,
+  "endMs": 1050,
+  "timestampMs": 765,
+  "confidence": 1
+ },
+ {
+  "text": " نتعرف",
+  "startMs": 1050,
+  "endMs": 1500,
+  "timestampMs": 1275,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 1500,
+  "endMs": 1800,
+  "timestampMs": 1650,
+  "confidence": 1
+ },
+ {
+  "text": " أصناف",
+  "startMs": 1800,
+  "endMs": 2300,
+  "timestampMs": 2050,
+  "confidence": 1
+ },
+ {
+  "text": " الحريق،",
+  "startMs": 2300,
+  "endMs": 3200,
+  "timestampMs": 2750,
+  "confidence": 1
+ },
+ {
+  "text": " والطفاية",
+  "startMs": 3200,
+  "endMs": 3760,
+  "timestampMs": 3480,
+  "confidence": 1
+ },
+ {
+  "text": " المناسبة",
+  "startMs": 3760,
+  "endMs": 4640,
+  "timestampMs": 4200,
+  "confidence": 1
+ },
+ {
+  "text": " لكل",
+  "startMs": 4640,
+  "endMs": 4920,
+  "timestampMs": 4780,
+  "confidence": 1
+ },
+ {
+  "text": " صنف،",
+  "startMs": 4920,
+  "endMs": 5230,
+  "timestampMs": 5075,
+  "confidence": 1
+ },
+ {
+  "text": " وطريقة",
+  "startMs": 5230,
+  "endMs": 5820,
+  "timestampMs": 5525,
+  "confidence": 1
+ },
+ {
+  "text": " استخدامها.",
+  "startMs": 5820,
+  "endMs": 7020,
+  "timestampMs": 6420,
+  "confidence": 1
+ },
+ {
+  "text": "تُصنّف",
+  "startMs": 8090,
+  "endMs": 8400,
+  "timestampMs": 8245,
+  "confidence": 1
+ },
+ {
+  "text": " الحرائق",
+  "startMs": 8400,
+  "endMs": 9140,
+  "timestampMs": 8770,
+  "confidence": 1
+ },
+ {
+  "text": " إلى",
+  "startMs": 9140,
+  "endMs": 9450,
+  "timestampMs": 9295,
+  "confidence": 1
+ },
+ {
+  "text": " خمسة",
+  "startMs": 9450,
+  "endMs": 9880,
+  "timestampMs": 9665,
+  "confidence": 1
+ },
+ {
+  "text": " أصناف:",
+  "startMs": 9880,
+  "endMs": 10500,
+  "timestampMs": 10190,
+  "confidence": 1
+ },
+ {
+  "text": " A",
+  "startMs": 10500,
+  "endMs": 10600,
+  "timestampMs": 10550,
+  "confidence": 1
+ },
+ {
+  "text": " للمواد",
+  "startMs": 10600,
+  "endMs": 11510,
+  "timestampMs": 11055,
+  "confidence": 1
+ },
+ {
+  "text": " الصلبة،",
+  "startMs": 11510,
+  "endMs": 12500,
+  "timestampMs": 12005,
+  "confidence": 1
+ },
+ {
+  "text": " وB",
+  "startMs": 12500,
+  "endMs": 12600,
+  "timestampMs": 12550,
+  "confidence": 1
+ },
+ {
+  "text": " للسوائل",
+  "startMs": 12600,
+  "endMs": 13320,
+  "timestampMs": 12960,
+  "confidence": 1
+ },
+ {
+  "text": " والغازات",
+  "startMs": 13320,
+  "endMs": 14270,
+  "timestampMs": 13795,
+  "confidence": 1
+ },
+ {
+  "text": " القابلة",
+  "startMs": 14270,
+  "endMs": 14810,
+  "timestampMs": 14540,
+  "confidence": 1
+ },
+ {
+  "text": " للاشتعال،",
+  "startMs": 14810,
+  "endMs": 15900,
+  "timestampMs": 15355,
+  "confidence": 1
+ },
+ {
+  "text": " وC",
+  "startMs": 15900,
+  "endMs": 16000,
+  "timestampMs": 15950,
+  "confidence": 1
+ },
+ {
+  "text": " للمعدات",
+  "startMs": 16000,
+  "endMs": 16800,
+  "timestampMs": 16400,
+  "confidence": 1
+ },
+ {
+  "text": " الكهربائية",
+  "startMs": 16800,
+  "endMs": 17990,
+  "timestampMs": 17395,
+  "confidence": 1
+ },
+ {
+  "text": " تحت",
+  "startMs": 17990,
+  "endMs": 18420,
+  "timestampMs": 18205,
+  "confidence": 1
+ },
+ {
+  "text": " التيار،",
+  "startMs": 18420,
+  "endMs": 19120,
+  "timestampMs": 18770,
+  "confidence": 1
+ },
+ {
+  "text": " وD",
+  "startMs": 19120,
+  "endMs": 19250,
+  "timestampMs": 19185,
+  "confidence": 1
+ },
+ {
+  "text": " للمعادن،",
+  "startMs": 19250,
+  "endMs": 21080,
+  "timestampMs": 20165,
+  "confidence": 1
+ },
+ {
+  "text": " وK",
+  "startMs": 21080,
+  "endMs": 21180,
+  "timestampMs": 21130,
+  "confidence": 1
+ },
+ {
+  "text": " لزيوت",
+  "startMs": 21180,
+  "endMs": 21930,
+  "timestampMs": 21555,
+  "confidence": 1
+ },
+ {
+  "text": " الطبخ.",
+  "startMs": 21930,
+  "endMs": 22760,
+  "timestampMs": 22345,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 23817,
+  "endMs": 24297,
+  "timestampMs": 24057,
+  "confidence": 1
+ },
+ {
+  "text": " الماء",
+  "startMs": 24297,
+  "endMs": 24747,
+  "timestampMs": 24522,
+  "confidence": 1
+ },
+ {
+  "text": " للمواد",
+  "startMs": 24747,
+  "endMs": 25297,
+  "timestampMs": 25022,
+  "confidence": 1
+ },
+ {
+  "text": " الصلبة",
+  "startMs": 25297,
+  "endMs": 25887,
+  "timestampMs": 25592,
+  "confidence": 1
+ },
+ {
+  "text": " فقط،",
+  "startMs": 25887,
+  "endMs": 26257,
+  "timestampMs": 26072,
+  "confidence": 1
+ },
+ {
+  "text": " وممنوعة",
+  "startMs": 26257,
+  "endMs": 26967,
+  "timestampMs": 26612,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 26967,
+  "endMs": 27277,
+  "timestampMs": 27122,
+  "confidence": 1
+ },
+ {
+  "text": " الكهرباء",
+  "startMs": 27277,
+  "endMs": 28087,
+  "timestampMs": 27682,
+  "confidence": 1
+ },
+ {
+  "text": " والزيوت.",
+  "startMs": 28087,
+  "endMs": 28867,
+  "timestampMs": 28477,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 31817,
+  "endMs": 32287,
+  "timestampMs": 32052,
+  "confidence": 1
+ },
+ {
+  "text": " الرغوة",
+  "startMs": 32287,
+  "endMs": 32757,
+  "timestampMs": 32522,
+  "confidence": 1
+ },
+ {
+  "text": " للمواد",
+  "startMs": 32757,
+  "endMs": 33297,
+  "timestampMs": 33027,
+  "confidence": 1
+ },
+ {
+  "text": " الصلبة",
+  "startMs": 33297,
+  "endMs": 33837,
+  "timestampMs": 33567,
+  "confidence": 1
+ },
+ {
+  "text": " والسوائل",
+  "startMs": 33837,
+  "endMs": 34557,
+  "timestampMs": 34197,
+  "confidence": 1
+ },
+ {
+  "text": " القابلة",
+  "startMs": 34557,
+  "endMs": 35187,
+  "timestampMs": 34872,
+  "confidence": 1
+ },
+ {
+  "text": " للاشتعال،",
+  "startMs": 35187,
+  "endMs": 35927,
+  "timestampMs": 35557,
+  "confidence": 1
+ },
+ {
+  "text": " ولا",
+  "startMs": 35927,
+  "endMs": 36247,
+  "timestampMs": 36087,
+  "confidence": 1
+ },
+ {
+  "text": " تُستخدم",
+  "startMs": 36247,
+  "endMs": 36867,
+  "timestampMs": 36557,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 36867,
+  "endMs": 37187,
+  "timestampMs": 37027,
+  "confidence": 1
+ },
+ {
+  "text": " الكهرباء.",
+  "startMs": 37187,
+  "endMs": 38067,
+  "timestampMs": 37627,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 39817,
+  "endMs": 40177,
+  "timestampMs": 39997,
+  "confidence": 1
+ },
+ {
+  "text": " ثاني",
+  "startMs": 40177,
+  "endMs": 40507,
+  "timestampMs": 40342,
+  "confidence": 1
+ },
+ {
+  "text": " أكسيد",
+  "startMs": 40507,
+  "endMs": 40917,
+  "timestampMs": 40712,
+  "confidence": 1
+ },
+ {
+  "text": " الكربون",
+  "startMs": 40917,
+  "endMs": 41607,
+  "timestampMs": 41262,
+  "confidence": 1
+ },
+ {
+  "text": " للسوائل",
+  "startMs": 41607,
+  "endMs": 42187,
+  "timestampMs": 41897,
+  "confidence": 1
+ },
+ {
+  "text": " والمعدات",
+  "startMs": 42187,
+  "endMs": 42867,
+  "timestampMs": 42527,
+  "confidence": 1
+ },
+ {
+  "text": " الكهربائية،",
+  "startMs": 42867,
+  "endMs": 43787,
+  "timestampMs": 43327,
+  "confidence": 1
+ },
+ {
+  "text": " ولا",
+  "startMs": 43787,
+  "endMs": 44117,
+  "timestampMs": 43952,
+  "confidence": 1
+ },
+ {
+  "text": " تترك",
+  "startMs": 44117,
+  "endMs": 44537,
+  "timestampMs": 44327,
+  "confidence": 1
+ },
+ {
+  "text": " أثراً",
+  "startMs": 44537,
+  "endMs": 45057,
+  "timestampMs": 44797,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 45057,
+  "endMs": 45387,
+  "timestampMs": 45222,
+  "confidence": 1
+ },
+ {
+  "text": " الأجهزة.",
+  "startMs": 45387,
+  "endMs": 46207,
+  "timestampMs": 45797,
+  "confidence": 1
+ },
+ {
+  "text": " لا",
+  "startMs": 46207,
+  "endMs": 46467,
+  "timestampMs": 46337,
+  "confidence": 1
+ },
+ {
+  "text": " تمسك",
+  "startMs": 46467,
+  "endMs": 46907,
+  "timestampMs": 46687,
+  "confidence": 1
+ },
+ {
+  "text": " البوق،",
+  "startMs": 46907,
+  "endMs": 47527,
+  "timestampMs": 47217,
+  "confidence": 1
+ },
+ {
+  "text": " وانتبه",
+  "startMs": 47527,
+  "endMs": 48077,
+  "timestampMs": 47802,
+  "confidence": 1
+ },
+ {
+  "text": " في",
+  "startMs": 48077,
+  "endMs": 48267,
+  "timestampMs": 48172,
+  "confidence": 1
+ },
+ {
+  "text": " الأماكن",
+  "startMs": 48267,
+  "endMs": 48957,
+  "timestampMs": 48612,
+  "confidence": 1
+ },
+ {
+  "text": " المغلقة.",
+  "startMs": 48957,
+  "endMs": 49627,
+  "timestampMs": 49292,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 50713,
+  "endMs": 51083,
+  "timestampMs": 50898,
+  "confidence": 1
+ },
+ {
+  "text": " البودرة",
+  "startMs": 51083,
+  "endMs": 51713,
+  "timestampMs": 51398,
+  "confidence": 1
+ },
+ {
+  "text": " متعددة",
+  "startMs": 51713,
+  "endMs": 52253,
+  "timestampMs": 51983,
+  "confidence": 1
+ },
+ {
+  "text": " الأغراض",
+  "startMs": 52253,
+  "endMs": 53283,
+  "timestampMs": 52768,
+  "confidence": 1
+ },
+ {
+  "text": " تصلح",
+  "startMs": 53283,
+  "endMs": 53863,
+  "timestampMs": 53573,
+  "confidence": 1
+ },
+ {
+  "text": " للأصناف",
+  "startMs": 53863,
+  "endMs": 55223,
+  "timestampMs": 54543,
+  "confidence": 1
+ },
+ {
+  "text": " A",
+  "startMs": 55223,
+  "endMs": 55323,
+  "timestampMs": 55273,
+  "confidence": 1
+ },
+ {
+  "text": " وB",
+  "startMs": 55323,
+  "endMs": 55613,
+  "timestampMs": 55468,
+  "confidence": 1
+ },
+ {
+  "text": " وC،",
+  "startMs": 55613,
+  "endMs": 56533,
+  "timestampMs": 56073,
+  "confidence": 1
+ },
+ {
+  "text": " لكن",
+  "startMs": 56533,
+  "endMs": 56813,
+  "timestampMs": 56673,
+  "confidence": 1
+ },
+ {
+  "text": " بقاياها",
+  "startMs": 56813,
+  "endMs": 57473,
+  "timestampMs": 57143,
+  "confidence": 1
+ },
+ {
+  "text": " تضر",
+  "startMs": 57473,
+  "endMs": 57753,
+  "timestampMs": 57613,
+  "confidence": 1
+ },
+ {
+  "text": " الأجهزة",
+  "startMs": 57753,
+  "endMs": 58413,
+  "timestampMs": 58083,
+  "confidence": 1
+ },
+ {
+  "text": " الإلكترونية.",
+  "startMs": 58413,
+  "endMs": 59613,
+  "timestampMs": 59013,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 60627,
+  "endMs": 61077,
+  "timestampMs": 60852,
+  "confidence": 1
+ },
+ {
+  "text": " الصنف",
+  "startMs": 61077,
+  "endMs": 61707,
+  "timestampMs": 61392,
+  "confidence": 1
+ },
+ {
+  "text": " D",
+  "startMs": 61707,
+  "endMs": 61907,
+  "timestampMs": 61807,
+  "confidence": 1
+ },
+ {
+  "text": " مخصصة",
+  "startMs": 61907,
+  "endMs": 62437,
+  "timestampMs": 62172,
+  "confidence": 1
+ },
+ {
+  "text": " لحرائق",
+  "startMs": 62437,
+  "endMs": 63017,
+  "timestampMs": 62727,
+  "confidence": 1
+ },
+ {
+  "text": " المعادن",
+  "startMs": 63017,
+  "endMs": 63747,
+  "timestampMs": 63382,
+  "confidence": 1
+ },
+ {
+  "text": " فقط.",
+  "startMs": 63747,
+  "endMs": 64227,
+  "timestampMs": 63987,
+  "confidence": 1
+ },
+ {
+  "text": "طفاية",
+  "startMs": 67647,
+  "endMs": 68017,
+  "timestampMs": 67832,
+  "confidence": 1
+ },
+ {
+  "text": " الكيميائي",
+  "startMs": 68017,
+  "endMs": 68837,
+  "timestampMs": 68427,
+  "confidence": 1
+ },
+ {
+  "text": " الرطب",
+  "startMs": 68837,
+  "endMs": 69367,
+  "timestampMs": 69102,
+  "confidence": 1
+ },
+ {
+  "text": " لحرائق",
+  "startMs": 69367,
+  "endMs": 70107,
+  "timestampMs": 69737,
+  "confidence": 1
+ },
+ {
+  "text": " زيوت",
+  "startMs": 70107,
+  "endMs": 70527,
+  "timestampMs": 70317,
+  "confidence": 1
+ },
+ {
+  "text": " الطبخ.",
+  "startMs": 70527,
+  "endMs": 71167,
+  "timestampMs": 70847,
+  "confidence": 1
+ },
+ {
+  "text": "هذا",
+  "startMs": 74627,
+  "endMs": 74887,
+  "timestampMs": 74757,
+  "confidence": 1
+ },
+ {
+  "text": " الجدول",
+  "startMs": 74887,
+  "endMs": 75547,
+  "timestampMs": 75217,
+  "confidence": 1
+ },
+ {
+  "text": " يلخص",
+  "startMs": 75547,
+  "endMs": 75917,
+  "timestampMs": 75732,
+  "confidence": 1
+ },
+ {
+  "text": " الطفاية",
+  "startMs": 75917,
+  "endMs": 76697,
+  "timestampMs": 76307,
+  "confidence": 1
+ },
+ {
+  "text": " المناسبة",
+  "startMs": 76697,
+  "endMs": 77477,
+  "timestampMs": 77087,
+  "confidence": 1
+ },
+ {
+  "text": " لكل",
+  "startMs": 77477,
+  "endMs": 77797,
+  "timestampMs": 77637,
+  "confidence": 1
+ },
+ {
+  "text": " صنف",
+  "startMs": 77797,
+  "endMs": 78097,
+  "timestampMs": 77947,
+  "confidence": 1
+ },
+ {
+  "text": " حريق.",
+  "startMs": 78097,
+  "endMs": 78787,
+  "timestampMs": 78442,
+  "confidence": 1
+ },
+ {
+  "text": "طريقة",
+  "startMs": 85647,
+  "endMs": 85987,
+  "timestampMs": 85817,
+  "confidence": 1
+ },
+ {
+  "text": " الاستخدام:",
+  "startMs": 85987,
+  "endMs": 86767,
+  "timestampMs": 86377,
+  "confidence": 1
+ },
+ {
+  "text": " أولاً،",
+  "startMs": 86767,
+  "endMs": 88447,
+  "timestampMs": 87607,
+  "confidence": 1
+ },
+ {
+  "text": " اسحب",
+  "startMs": 88447,
+  "endMs": 88607,
+  "timestampMs": 88527,
+  "confidence": 1
+ },
+ {
+  "text": " مسمار",
+  "startMs": 88607,
+  "endMs": 88997,
+  "timestampMs": 88802,
+  "confidence": 1
+ },
+ {
+  "text": " الأمان.",
+  "startMs": 88997,
+  "endMs": 89547,
+  "timestampMs": 89272,
+  "confidence": 1
+ },
+ {
+  "text": "ثانياً،",
+  "startMs": 91687,
+  "endMs": 92647,
+  "timestampMs": 92167,
+  "confidence": 1
+ },
+ {
+  "text": " وجّه",
+  "startMs": 92647,
+  "endMs": 92767,
+  "timestampMs": 92707,
+  "confidence": 1
+ },
+ {
+  "text": " الفوهة",
+  "startMs": 92767,
+  "endMs": 93487,
+  "timestampMs": 93127,
+  "confidence": 1
+ },
+ {
+  "text": " إلى",
+  "startMs": 93487,
+  "endMs": 93847,
+  "timestampMs": 93667,
+  "confidence": 1
+ },
+ {
+  "text": " قاعدة",
+  "startMs": 93847,
+  "endMs": 94517,
+  "timestampMs": 94182,
+  "confidence": 1
+ },
+ {
+  "text": " اللهب",
+  "startMs": 94517,
+  "endMs": 95047,
+  "timestampMs": 94782,
+  "confidence": 1
+ },
+ {
+  "text": " من",
+  "startMs": 95047,
+  "endMs": 95287,
+  "timestampMs": 95167,
+  "confidence": 1
+ },
+ {
+  "text": " مسافة",
+  "startMs": 95287,
+  "endMs": 95917,
+  "timestampMs": 95602,
+  "confidence": 1
+ },
+ {
+  "text": " آمنة،",
+  "startMs": 95917,
+  "endMs": 96807,
+  "timestampMs": 96362,
+  "confidence": 1
+ },
+ {
+  "text": " واجعل",
+  "startMs": 96807,
+  "endMs": 97267,
+  "timestampMs": 97037,
+  "confidence": 1
+ },
+ {
+  "text": " طريق",
+  "startMs": 97267,
+  "endMs": 97577,
+  "timestampMs": 97422,
+  "confidence": 1
+ },
+ {
+  "text": " الخروج",
+  "startMs": 97577,
+  "endMs": 98087,
+  "timestampMs": 97832,
+  "confidence": 1
+ },
+ {
+  "text": " خلفك.",
+  "startMs": 98087,
+  "endMs": 98647,
+  "timestampMs": 98367,
+  "confidence": 1
+ },
+ {
+  "text": "ثالثاً،",
+  "startMs": 99667,
+  "endMs": 100707,
+  "timestampMs": 100187,
+  "confidence": 1
+ },
+ {
+  "text": " اضغط",
+  "startMs": 100707,
+  "endMs": 101107,
+  "timestampMs": 100907,
+  "confidence": 1
+ },
+ {
+  "text": " المقبض",
+  "startMs": 101107,
+  "endMs": 101717,
+  "timestampMs": 101412,
+  "confidence": 1
+ },
+ {
+  "text": " بثبات.",
+  "startMs": 101717,
+  "endMs": 102307,
+  "timestampMs": 102012,
+  "confidence": 1
+ },
+ {
+  "text": "رابعاً،",
+  "startMs": 105607,
+  "endMs": 106357,
+  "timestampMs": 105982,
+  "confidence": 1
+ },
+ {
+  "text": " حرّك",
+  "startMs": 106357,
+  "endMs": 106687,
+  "timestampMs": 106522,
+  "confidence": 1
+ },
+ {
+  "text": " الفوهة",
+  "startMs": 106687,
+  "endMs": 107417,
+  "timestampMs": 107052,
+  "confidence": 1
+ },
+ {
+  "text": " يميناً",
+  "startMs": 107417,
+  "endMs": 108077,
+  "timestampMs": 107747,
+  "confidence": 1
+ },
+ {
+  "text": " ويساراً",
+  "startMs": 108077,
+  "endMs": 109057,
+  "timestampMs": 108567,
+  "confidence": 1
+ },
+ {
+  "text": " حتى",
+  "startMs": 109057,
+  "endMs": 109387,
+  "timestampMs": 109222,
+  "confidence": 1
+ },
+ {
+  "text": " ينطفئ",
+  "startMs": 109387,
+  "endMs": 109837,
+  "timestampMs": 109612,
+  "confidence": 1
+ },
+ {
+  "text": " الحريق،",
+  "startMs": 109837,
+  "endMs": 110557,
+  "timestampMs": 110197,
+  "confidence": 1
+ },
+ {
+  "text": " ثم",
+  "startMs": 110557,
+  "endMs": 110967,
+  "timestampMs": 110762,
+  "confidence": 1
+ },
+ {
+  "text": " راقبه.",
+  "startMs": 110967,
+  "endMs": 111847,
+  "timestampMs": 111407,
+  "confidence": 1
+ },
+ {
+  "text": "الخطأ",
+  "startMs": 112750,
+  "endMs": 113170,
+  "timestampMs": 112960,
+  "confidence": 1
+ },
+ {
+  "text": " الشائع",
+  "startMs": 113170,
+  "endMs": 113750,
+  "timestampMs": 113460,
+  "confidence": 1
+ },
+ {
+  "text": " هو",
+  "startMs": 113750,
+  "endMs": 114010,
+  "timestampMs": 113880,
+  "confidence": 1
+ },
+ {
+  "text": " استخدام",
+  "startMs": 114010,
+  "endMs": 114590,
+  "timestampMs": 114300,
+  "confidence": 1
+ },
+ {
+  "text": " الماء",
+  "startMs": 114590,
+  "endMs": 115140,
+  "timestampMs": 114865,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 115140,
+  "endMs": 115360,
+  "timestampMs": 115250,
+  "confidence": 1
+ },
+ {
+  "text": " معدة",
+  "startMs": 115360,
+  "endMs": 115770,
+  "timestampMs": 115565,
+  "confidence": 1
+ },
+ {
+  "text": " كهربائية",
+  "startMs": 115770,
+  "endMs": 116490,
+  "timestampMs": 116130,
+  "confidence": 1
+ },
+ {
+  "text": " تحت",
+  "startMs": 116490,
+  "endMs": 116770,
+  "timestampMs": 116630,
+  "confidence": 1
+ },
+ {
+  "text": " التيار.",
+  "startMs": 116770,
+  "endMs": 117520,
+  "timestampMs": 117145,
+  "confidence": 1
+ },
+ {
+  "text": " التصرف",
+  "startMs": 117520,
+  "endMs": 118360,
+  "timestampMs": 117940,
+  "confidence": 1
+ },
+ {
+  "text": " الصحيح:",
+  "startMs": 118360,
+  "endMs": 119220,
+  "timestampMs": 118790,
+  "confidence": 1
+ },
+ {
+  "text": " طفاية",
+  "startMs": 119220,
+  "endMs": 119720,
+  "timestampMs": 119470,
+  "confidence": 1
+ },
+ {
+  "text": " ثاني",
+  "startMs": 119720,
+  "endMs": 120120,
+  "timestampMs": 119920,
+  "confidence": 1
+ },
+ {
+  "text": " أكسيد",
+  "startMs": 120120,
+  "endMs": 120620,
+  "timestampMs": 120370,
+  "confidence": 1
+ },
+ {
+  "text": " الكربون",
+  "startMs": 120620,
+  "endMs": 121320,
+  "timestampMs": 120970,
+  "confidence": 1
+ },
+ {
+  "text": " أو",
+  "startMs": 121320,
+  "endMs": 121590,
+  "timestampMs": 121455,
+  "confidence": 1
+ },
+ {
+  "text": " البودرة.",
+  "startMs": 121590,
+  "endMs": 122300,
+  "timestampMs": 121945,
+  "confidence": 1
+ },
+ {
+  "text": "سؤال:",
+  "startMs": 123840,
+  "endMs": 124370,
+  "timestampMs": 124105,
+  "confidence": 1
+ },
+ {
+  "text": " حريق",
+  "startMs": 124370,
+  "endMs": 124860,
+  "timestampMs": 124615,
+  "confidence": 1
+ },
+ {
+  "text": " في",
+  "startMs": 124860,
+  "endMs": 125100,
+  "timestampMs": 124980,
+  "confidence": 1
+ },
+ {
+  "text": " لوحة",
+  "startMs": 125100,
+  "endMs": 125580,
+  "timestampMs": 125340,
+  "confidence": 1
+ },
+ {
+  "text": " كهربائية",
+  "startMs": 125580,
+  "endMs": 126540,
+  "timestampMs": 126060,
+  "confidence": 1
+ },
+ {
+  "text": " تحت",
+  "startMs": 126540,
+  "endMs": 126930,
+  "timestampMs": 126735,
+  "confidence": 1
+ },
+ {
+  "text": " التيار،",
+  "startMs": 126930,
+  "endMs": 128240,
+  "timestampMs": 127585,
+  "confidence": 1
+ },
+ {
+  "text": " أي",
+  "startMs": 128240,
+  "endMs": 128460,
+  "timestampMs": 128350,
+  "confidence": 1
+ },
+ {
+  "text": " طفاية",
+  "startMs": 128460,
+  "endMs": 128990,
+  "timestampMs": 128725,
+  "confidence": 1
+ },
+ {
+  "text": " تختار؟",
+  "startMs": 128990,
+  "endMs": 129700,
+  "timestampMs": 129345,
+  "confidence": 1
+ },
+ {
+  "text": "تذكّر:",
+  "startMs": 135800,
+  "endMs": 136400,
+  "timestampMs": 136100,
+  "confidence": 1
+ },
+ {
+  "text": " اعرف",
+  "startMs": 136400,
+  "endMs": 136770,
+  "timestampMs": 136585,
+  "confidence": 1
+ },
+ {
+  "text": " صنف",
+  "startMs": 136770,
+  "endMs": 137150,
+  "timestampMs": 136960,
+  "confidence": 1
+ },
+ {
+  "text": " الحريق",
+  "startMs": 137150,
+  "endMs": 137900,
+  "timestampMs": 137525,
+  "confidence": 1
+ },
+ {
+  "text": " أولاً،",
+  "startMs": 137900,
+  "endMs": 138760,
+  "timestampMs": 138330,
+  "confidence": 1
+ },
+ {
+  "text": " ولا",
+  "startMs": 138760,
+  "endMs": 138790,
+  "timestampMs": 138775,
+  "confidence": 1
+ },
+ {
+  "text": " ماء",
+  "startMs": 138790,
+  "endMs": 139090,
+  "timestampMs": 138940,
+  "confidence": 1
+ },
+ {
+  "text": " على",
+  "startMs": 139090,
+  "endMs": 139380,
+  "timestampMs": 139235,
+  "confidence": 1
+ },
+ {
+  "text": " الكهرباء،",
+  "startMs": 139380,
+  "endMs": 140230,
+  "timestampMs": 139805,
+  "confidence": 1
+ },
+ {
+  "text": " وإذا",
+  "startMs": 140230,
+  "endMs": 140650,
+  "timestampMs": 140440,
+  "confidence": 1
+ },
+ {
+  "text": " لم",
+  "startMs": 140650,
+  "endMs": 140860,
+  "timestampMs": 140755,
+  "confidence": 1
+ },
+ {
+  "text": " ينطفئ",
+  "startMs": 140860,
+  "endMs": 141360,
+  "timestampMs": 141110,
+  "confidence": 1
+ },
+ {
+  "text": " الحريق",
+  "startMs": 141360,
+  "endMs": 141980,
+  "timestampMs": 141670,
+  "confidence": 1
+ },
+ {
+  "text": " فانسحب",
+  "startMs": 141980,
+  "endMs": 142610,
+  "timestampMs": 142295,
+  "confidence": 1
+ },
+ {
+  "text": " وأطلق",
+  "startMs": 142610,
+  "endMs": 143150,
+  "timestampMs": 142880,
+  "confidence": 1
+ },
+ {
+  "text": " الإنذار.",
+  "startMs": 143150,
+  "endMs": 144020,
+  "timestampMs": 143585,
+  "confidence": 1
+ }
+]

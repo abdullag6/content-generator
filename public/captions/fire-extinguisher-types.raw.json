@@ -1,0 +1,4265 @@
+[
+ {
+  "text": "في",
+  "startMs": 100,
+  "endMs": 200,
+  "timestampMs": 140,
+  "confidence": 0.998559
+ },
+ {
+  "text": " هذا",
+  "startMs": 200,
+  "endMs": 480,
+  "timestampMs": 400,
+  "confidence": 0.999662
+ },
+ {
+  "text": " الد",
+  "startMs": 480,
+  "endMs": 780,
+  "timestampMs": 600,
+  "confidence": 0.999901
+ },
+ {
+  "text": "ر",
+  "startMs": 780,
+  "endMs": 900,
+  "timestampMs": 740,
+  "confidence": 0.999746
+ },
+ {
+  "text": "س",
+  "startMs": 900,
+  "endMs": 1050,
+  "timestampMs": 880,
+  "confidence": 0.999935
+ },
+ {
+  "text": " ل",
+  "startMs": 1050,
+  "endMs": 1100,
+  "timestampMs": 1160,
+  "confidence": 0.451595
+ },
+ {
+  "text": "ت",
+  "startMs": 1100,
+  "endMs": 1240,
+  "timestampMs": 1260,
+  "confidence": 0.997805
+ },
+ {
+  "text": "ع",
+  "startMs": 1240,
+  "endMs": 1300,
+  "timestampMs": 1380,
+  "confidence": 0.999968
+ },
+ {
+  "text": "رف",
+  "startMs": 1300,
+  "endMs": 1500,
+  "timestampMs": 1620,
+  "confidence": 0.999365
+ },
+ {
+  "text": " على",
+  "startMs": 1500,
+  "endMs": 1800,
+  "timestampMs": 1860,
+  "confidence": 0.913891
+ },
+ {
+  "text": " أ",
+  "startMs": 1800,
+  "endMs": 1900,
+  "timestampMs": 2020,
+  "confidence": 0.998786
+ },
+ {
+  "text": "ص",
+  "startMs": 1900,
+  "endMs": 2000,
+  "timestampMs": 2140,
+  "confidence": 0.999056
+ },
+ {
+  "text": "ما",
+  "startMs": 2000,
+  "endMs": 2200,
+  "timestampMs": 2240,
+  "confidence": 0.812635
+ },
+ {
+  "text": "ف",
+  "startMs": 2200,
+  "endMs": 2300,
+  "timestampMs": 2360,
+  "confidence": 0.999558
+ },
+ {
+  "text": " الح",
+  "startMs": 2300,
+  "endMs": 2600,
+  "timestampMs": 2560,
+  "confidence": 0.999855
+ },
+ {
+  "text": "ري",
+  "startMs": 2600,
+  "endMs": 2890,
+  "timestampMs": 2680,
+  "confidence": 0.999914
+ },
+ {
+  "text": "ق",
+  "startMs": 2890,
+  "endMs": 3200,
+  "timestampMs": 2900,
+  "confidence": 0.999908
+ },
+ {
+  "text": " وال",
+  "startMs": 3200,
+  "endMs": 3250,
+  "timestampMs": 3280,
+  "confidence": 0.893266
+ },
+ {
+  "text": "ط",
+  "startMs": 3250,
+  "endMs": 3380,
+  "timestampMs": 3420,
+  "confidence": 0.99954
+ },
+ {
+  "text": "ف",
+  "startMs": 3380,
+  "endMs": 3450,
+  "timestampMs": 3600,
+  "confidence": 0.999683
+ },
+ {
+  "text": "ا",
+  "startMs": 3450,
+  "endMs": 3600,
+  "timestampMs": 3760,
+  "confidence": 0.998569
+ },
+ {
+  "text": "ية",
+  "startMs": 3600,
+  "endMs": 3760,
+  "timestampMs": 3880,
+  "confidence": 0.998771
+ },
+ {
+  "text": " الم",
+  "startMs": 3760,
+  "endMs": 4070,
+  "timestampMs": 4100,
+  "confidence": 0.999338
+ },
+ {
+  "text": "نا",
+  "startMs": 4070,
+  "endMs": 4280,
+  "timestampMs": 4260,
+  "confidence": 0.999847
+ },
+ {
+  "text": "سب",
+  "startMs": 4280,
+  "endMs": 4490,
+  "timestampMs": 4500,
+  "confidence": 0.999952
+ },
+ {
+  "text": "ة",
+  "startMs": 4490,
+  "endMs": 4640,
+  "timestampMs": 4680,
+  "confidence": 0.999987
+ },
+ {
+  "text": " ل",
+  "startMs": 4640,
+  "endMs": 4690,
+  "timestampMs": 4800,
+  "confidence": 0.999457
+ },
+ {
+  "text": "كل",
+  "startMs": 4690,
+  "endMs": 4920,
+  "timestampMs": 5040,
+  "confidence": 0.999699
+ },
+ {
+  "text": " ص",
+  "startMs": 4920,
+  "endMs": 5000,
+  "timestampMs": 5260,
+  "confidence": 0.998068
+ },
+ {
+  "text": "ن",
+  "startMs": 5000,
+  "endMs": 5100,
+  "timestampMs": 5380,
+  "confidence": 0.998908
+ },
+ {
+  "text": "ف",
+  "startMs": 5100,
+  "endMs": 5230,
+  "timestampMs": 5540,
+  "confidence": 0.999861
+ },
+ {
+  "text": " و",
+  "startMs": 5230,
+  "endMs": 5300,
+  "timestampMs": 5800,
+  "confidence": 0.994869
+ },
+ {
+  "text": "ط",
+  "startMs": 5300,
+  "endMs": 5400,
+  "timestampMs": 5920,
+  "confidence": 0.998997
+ },
+ {
+  "text": "ري",
+  "startMs": 5400,
+  "endMs": 5730,
+  "timestampMs": 6040,
+  "confidence": 0.999464
+ },
+ {
+  "text": "قة",
+  "startMs": 5730,
+  "endMs": 5820,
+  "timestampMs": 6240,
+  "confidence": 0.999887
+ },
+ {
+  "text": " است",
+  "startMs": 5820,
+  "endMs": 6140,
+  "timestampMs": 6440,
+  "confidence": 0.999579
+ },
+ {
+  "text": "خ",
+  "startMs": 6140,
+  "endMs": 6250,
+  "timestampMs": 6560,
+  "confidence": 0.999893
+ },
+ {
+  "text": "د",
+  "startMs": 6250,
+  "endMs": 6330,
+  "timestampMs": 6660,
+  "confidence": 0.999792
+ },
+ {
+  "text": "ام",
+  "startMs": 6330,
+  "endMs": 6550,
+  "timestampMs": 6820,
+  "confidence": 0.999977
+ },
+ {
+  "text": "ها",
+  "startMs": 6550,
+  "endMs": 6750,
+  "timestampMs": 7000,
+  "confidence": 0.999849
+ },
+ {
+  "text": ".",
+  "startMs": 6750,
+  "endMs": 7020,
+  "timestampMs": 7000,
+  "confidence": 0.676469
+ },
+ {
+  "text": "ت",
+  "startMs": 8090,
+  "endMs": 8100,
+  "timestampMs": 140,
+  "confidence": 0.991915
+ },
+ {
+  "text": "ص",
+  "startMs": 8100,
+  "endMs": 8230,
+  "timestampMs": 280,
+  "confidence": 0.487603
+ },
+ {
+  "text": "ن",
+  "startMs": 8230,
+  "endMs": 8300,
+  "timestampMs": 400,
+  "confidence": 0.836785
+ },
+ {
+  "text": "ف",
+  "startMs": 8300,
+  "endMs": 8400,
+  "timestampMs": 520,
+  "confidence": 0.972878
+ },
+ {
+  "text": " الح",
+  "startMs": 8400,
+  "endMs": 8720,
+  "timestampMs": 700,
+  "confidence": 0.996715
+ },
+ {
+  "text": "ر",
+  "startMs": 8720,
+  "endMs": 8820,
+  "timestampMs": 860,
+  "confidence": 0.99971
+ },
+ {
+  "text": "ائ",
+  "startMs": 8820,
+  "endMs": 9030,
+  "timestampMs": 1000,
+  "confidence": 0.999823
+ },
+ {
+  "text": "ق",
+  "startMs": 9030,
+  "endMs": 9140,
+  "timestampMs": 1140,
+  "confidence": 0.99992
+ },
+ {
+  "text": " إلى",
+  "startMs": 9140,
+  "endMs": 9450,
+  "timestampMs": 1400,
+  "confidence": 0.976549
+ },
+ {
+  "text": " خ",
+  "startMs": 9450,
+  "endMs": 9540,
+  "timestampMs": 1600,
+  "confidence": 0.862903
+ },
+ {
+  "text": "م",
+  "startMs": 9540,
+  "endMs": 9650,
+  "timestampMs": 1700,
+  "confidence": 0.999762
+ },
+ {
+  "text": "س",
+  "startMs": 9650,
+  "endMs": 9770,
+  "timestampMs": 1780,
+  "confidence": 0.999949
+ },
+ {
+  "text": "ة",
+  "startMs": 9770,
+  "endMs": 9880,
+  "timestampMs": 1900,
+  "confidence": 0.999941
+ },
+ {
+  "text": " أ",
+  "startMs": 9880,
+  "endMs": 9950,
+  "timestampMs": 2020,
+  "confidence": 0.998569
+ },
+ {
+  "text": "ص",
+  "startMs": 9950,
+  "endMs": 10050,
+  "timestampMs": 2140,
+  "confidence": 0.99943
+ },
+ {
+  "text": "نا",
+  "startMs": 10050,
+  "endMs": 10260,
+  "timestampMs": 2260,
+  "confidence": 0.999563
+ },
+ {
+  "text": "ف",
+  "startMs": 10260,
+  "endMs": 10500,
+  "timestampMs": 2480,
+  "confidence": 0.999834
+ },
+ {
+  "text": " A",
+  "startMs": 10500,
+  "endMs": 10600,
+  "timestampMs": 3180,
+  "confidence": 0.966
+ },
+ {
+  "text": " ل",
+  "startMs": 10600,
+  "endMs": 10740,
+  "timestampMs": 3540,
+  "confidence": 0.923329
+ },
+ {
+  "text": "لم",
+  "startMs": 10740,
+  "endMs": 11050,
+  "timestampMs": 3700,
+  "confidence": 0.999634
+ },
+ {
+  "text": "وا",
+  "startMs": 11050,
+  "endMs": 11360,
+  "timestampMs": 3820,
+  "confidence": 0.997158
+ },
+ {
+  "text": "د",
+  "startMs": 11360,
+  "endMs": 11510,
+  "timestampMs": 3940,
+  "confidence": 0.999886
+ },
+ {
+  "text": " الص",
+  "startMs": 11510,
+  "endMs": 12010,
+  "timestampMs": 4160,
+  "confidence": 0.998586
+ },
+ {
+  "text": "لب",
+  "startMs": 12010,
+  "endMs": 12300,
+  "timestampMs": 4340,
+  "confidence": 0.992617
+ },
+ {
+  "text": "ة",
+  "startMs": 12300,
+  "endMs": 12500,
+  "timestampMs": 4480,
+  "confidence": 0.999947
+ },
+ {
+  "text": " B",
+  "startMs": 12500,
+  "endMs": 12600,
+  "timestampMs": 5120,
+  "confidence": 0.870934
+ },
+ {
+  "text": " لل",
+  "startMs": 12600,
+  "endMs": 12770,
+  "timestampMs": 5480,
+  "confidence": 0.994328
+ },
+ {
+  "text": "س",
+  "startMs": 12770,
+  "endMs": 12880,
+  "timestampMs": 5660,
+  "confidence": 0.998534
+ },
+ {
+  "text": "و",
+  "startMs": 12880,
+  "endMs": 13020,
+  "timestampMs": 5820,
+  "confidence": 0.999804
+ },
+ {
+  "text": "ائ",
+  "startMs": 13020,
+  "endMs": 13220,
+  "timestampMs": 5960,
+  "confidence": 0.999784
+ },
+ {
+  "text": "ل",
+  "startMs": 13220,
+  "endMs": 13320,
+  "timestampMs": 6060,
+  "confidence": 0.999903
+ },
+ {
+  "text": " وال",
+  "startMs": 13320,
+  "endMs": 13650,
+  "timestampMs": 6240,
+  "confidence": 0.999039
+ },
+ {
+  "text": "غ",
+  "startMs": 13650,
+  "endMs": 13760,
+  "timestampMs": 6340,
+  "confidence": 0.999863
+ },
+ {
+  "text": "از",
+  "startMs": 13760,
+  "endMs": 13980,
+  "timestampMs": 6500,
+  "confidence": 0.999203
+ },
+ {
+  "text": "ات",
+  "startMs": 13980,
+  "endMs": 14270,
+  "timestampMs": 6660,
+  "confidence": 0.999975
+ },
+ {
+  "text": " الق",
+  "startMs": 14270,
+  "endMs": 14530,
+  "timestampMs": 6900,
+  "confidence": 0.991268
+ },
+ {
+  "text": "اب",
+  "startMs": 14530,
+  "endMs": 14750,
+  "timestampMs": 7060,
+  "confidence": 0.999514
+ },
+ {
+  "text": "لة",
+  "startMs": 14750,
+  "endMs": 14810,
+  "timestampMs": 7180,
+  "confidence": 0.999378
+ },
+ {
+  "text": " لل",
+  "startMs": 14810,
+  "endMs": 15150,
+  "timestampMs": 7320,
+  "confidence": 0.969048
+ },
+ {
+  "text": "إ",
+  "startMs": 15150,
+  "endMs": 15410,
+  "timestampMs": 7400,
+  "confidence": 0.668316
+ },
+ {
+  "text": "ش",
+  "startMs": 15410,
+  "endMs": 15510,
+  "timestampMs": 7500,
+  "confidence": 0.993375
+ },
+ {
+  "text": "ت",
+  "startMs": 15510,
+  "endMs": 15520,
+  "timestampMs": 7580,
+  "confidence": 0.999863
+ },
+ {
+  "text": "ع",
+  "startMs": 15520,
+  "endMs": 15630,
+  "timestampMs": 7700,
+  "confidence": 0.999026
+ },
+ {
+  "text": "ال",
+  "startMs": 15630,
+  "endMs": 15900,
+  "timestampMs": 7920,
+  "confidence": 0.999712
+ },
+ {
+  "text": " C",
+  "startMs": 15900,
+  "endMs": 16000,
+  "timestampMs": 8580,
+  "confidence": 0.993957
+ },
+ {
+  "text": " ل",
+  "startMs": 16000,
+  "endMs": 16130,
+  "timestampMs": 8900,
+  "confidence": 0.998496
+ },
+ {
+  "text": "لم",
+  "startMs": 16130,
+  "endMs": 16320,
+  "timestampMs": 9060,
+  "confidence": 0.999886
+ },
+ {
+  "text": "عد",
+  "startMs": 16320,
+  "endMs": 16620,
+  "timestampMs": 9260,
+  "confidence": 0.999449
+ },
+ {
+  "text": "ات",
+  "startMs": 16620,
+  "endMs": 16800,
+  "timestampMs": 9420,
+  "confidence": 0.998161
+ },
+ {
+  "text": " الك",
+  "startMs": 16800,
+  "endMs": 17160,
+  "timestampMs": 9620,
+  "confidence": 0.983417
+ },
+ {
+  "text": "ه",
+  "startMs": 17160,
+  "endMs": 17280,
+  "timestampMs": 9700,
+  "confidence": 0.999863
+ },
+ {
+  "text": "رب",
+  "startMs": 17280,
+  "endMs": 17520,
+  "timestampMs": 9880,
+  "confidence": 0.99979
+ },
+ {
+  "text": "ائ",
+  "startMs": 17520,
+  "endMs": 17780,
+  "timestampMs": 10020,
+  "confidence": 0.999432
+ },
+ {
+  "text": "ية",
+  "startMs": 17780,
+  "endMs": 17990,
+  "timestampMs": 10220,
+  "confidence": 0.999973
+ },
+ {
+  "text": " ت",
+  "startMs": 17990,
+  "endMs": 18120,
+  "timestampMs": 10380,
+  "confidence": 0.996698
+ },
+ {
+  "text": "حت",
+  "startMs": 18120,
+  "endMs": 18420,
+  "timestampMs": 10540,
+  "confidence": 0.999933
+ },
+ {
+  "text": " التي",
+  "startMs": 18420,
+  "endMs": 18910,
+  "timestampMs": 10800,
+  "confidence": 0.989113
+ },
+ {
+  "text": "ار",
+  "startMs": 18910,
+  "endMs": 19120,
+  "timestampMs": 11120,
+  "confidence": 0.999011
+ },
+ {
+  "text": " D",
+  "startMs": 19120,
+  "endMs": 19250,
+  "timestampMs": 11800,
+  "confidence": 0.99744
+ },
+ {
+  "text": " ل",
+  "startMs": 19250,
+  "endMs": 19510,
+  "timestampMs": 12140,
+  "confidence": 0.999144
+ },
+ {
+  "text": "لم",
+  "startMs": 19510,
+  "endMs": 20030,
+  "timestampMs": 12300,
+  "confidence": 0.99988
+ },
+ {
+  "text": "ع",
+  "startMs": 20030,
+  "endMs": 20340,
+  "timestampMs": 12420,
+  "confidence": 0.999096
+ },
+ {
+  "text": "اد",
+  "startMs": 20340,
+  "endMs": 20810,
+  "timestampMs": 12620,
+  "confidence": 0.999556
+ },
+ {
+  "text": "ن",
+  "startMs": 20810,
+  "endMs": 21080,
+  "timestampMs": 12800,
+  "confidence": 0.999773
+ },
+ {
+  "text": " K",
+  "startMs": 21080,
+  "endMs": 21180,
+  "timestampMs": 13420,
+  "confidence": 0.962742
+ },
+ {
+  "text": " ل",
+  "startMs": 21180,
+  "endMs": 21320,
+  "timestampMs": 13900,
+  "confidence": 0.998946
+ },
+ {
+  "text": "ز",
+  "startMs": 21320,
+  "endMs": 21470,
+  "timestampMs": 14040,
+  "confidence": 0.998454
+ },
+ {
+  "text": "ي",
+  "startMs": 21470,
+  "endMs": 21620,
+  "timestampMs": 14140,
+  "confidence": 0.999945
+ },
+ {
+  "text": "وت",
+  "startMs": 21620,
+  "endMs": 21930,
+  "timestampMs": 14260,
+  "confidence": 0.992297
+ },
+ {
+  "text": " الط",
+  "startMs": 21930,
+  "endMs": 22410,
+  "timestampMs": 14460,
+  "confidence": 0.999449
+ },
+ {
+  "text": "ب",
+  "startMs": 22410,
+  "endMs": 22550,
+  "timestampMs": 14600,
+  "confidence": 0.997826
+ },
+ {
+  "text": "خ",
+  "startMs": 22550,
+  "endMs": 22760,
+  "timestampMs": 14740,
+  "confidence": 0.998969
+ },
+ {
+  "text": "ط",
+  "startMs": 23816.666666666664,
+  "endMs": 23866.666666666664,
+  "timestampMs": 120,
+  "confidence": 0.961024
+ },
+ {
+  "text": "ف",
+  "startMs": 23866.666666666664,
+  "endMs": 24006.666666666664,
+  "timestampMs": 260,
+  "confidence": 0.999167
+ },
+ {
+  "text": "ا",
+  "startMs": 24006.666666666664,
+  "endMs": 24046.666666666664,
+  "timestampMs": 380,
+  "confidence": 0.997204
+ },
+ {
+  "text": "ية",
+  "startMs": 24046.666666666664,
+  "endMs": 24296.666666666664,
+  "timestampMs": 500,
+  "confidence": 0.998551
+ },
+ {
+  "text": " الم",
+  "startMs": 24296.666666666664,
+  "endMs": 24536.666666666664,
+  "timestampMs": 740,
+  "confidence": 0.995712
+ },
+ {
+  "text": "اء",
+  "startMs": 24536.666666666664,
+  "endMs": 24746.666666666664,
+  "timestampMs": 960,
+  "confidence": 0.999825
+ },
+ {
+  "text": " ل",
+  "startMs": 24746.666666666664,
+  "endMs": 24826.666666666664,
+  "timestampMs": 1080,
+  "confidence": 0.988307
+ },
+ {
+  "text": "لم",
+  "startMs": 24826.666666666664,
+  "endMs": 25016.666666666664,
+  "timestampMs": 1240,
+  "confidence": 0.999319
+ },
+ {
+  "text": "وا",
+  "startMs": 25016.666666666664,
+  "endMs": 25196.666666666664,
+  "timestampMs": 1400,
+  "confidence": 0.999754
+ },
+ {
+  "text": "د",
+  "startMs": 25196.666666666664,
+  "endMs": 25296.666666666664,
+  "timestampMs": 1520,
+  "confidence": 0.999842
+ },
+ {
+  "text": " الص",
+  "startMs": 25296.666666666664,
+  "endMs": 25596.666666666664,
+  "timestampMs": 1760,
+  "confidence": 0.991819
+ },
+ {
+  "text": "لب",
+  "startMs": 25596.666666666664,
+  "endMs": 25776.666666666664,
+  "timestampMs": 1940,
+  "confidence": 0.993072
+ },
+ {
+  "text": "ة",
+  "startMs": 25776.666666666664,
+  "endMs": 25886.666666666664,
+  "timestampMs": 2020,
+  "confidence": 0.999731
+ },
+ {
+  "text": " ف",
+  "startMs": 25886.666666666664,
+  "endMs": 26036.666666666664,
+  "timestampMs": 2180,
+  "confidence": 0.995112
+ },
+ {
+  "text": "قط",
+  "startMs": 26036.666666666664,
+  "endMs": 26256.666666666664,
+  "timestampMs": 2460,
+  "confidence": 0.999926
+ },
+ {
+  "text": " و",
+  "startMs": 26256.666666666664,
+  "endMs": 26366.666666666664,
+  "timestampMs": 2900,
+  "confidence": 0.439452
+ },
+ {
+  "text": "م",
+  "startMs": 26366.666666666664,
+  "endMs": 26616.666666666664,
+  "timestampMs": 3020,
+  "confidence": 0.960349
+ },
+ {
+  "text": "من",
+  "startMs": 26616.666666666664,
+  "endMs": 26666.666666666664,
+  "timestampMs": 3220,
+  "confidence": 0.997324
+ },
+ {
+  "text": "و",
+  "startMs": 26666.666666666664,
+  "endMs": 26766.666666666664,
+  "timestampMs": 3340,
+  "confidence": 0.998174
+ },
+ {
+  "text": "عة",
+  "startMs": 26766.666666666664,
+  "endMs": 26966.666666666664,
+  "timestampMs": 3500,
+  "confidence": 0.999928
+ },
+ {
+  "text": " على",
+  "startMs": 26966.666666666664,
+  "endMs": 27276.666666666664,
+  "timestampMs": 3780,
+  "confidence": 0.995501
+ },
+ {
+  "text": " الك",
+  "startMs": 27276.666666666664,
+  "endMs": 27586.666666666664,
+  "timestampMs": 3980,
+  "confidence": 0.998731
+ },
+ {
+  "text": "ه",
+  "startMs": 27586.666666666664,
+  "endMs": 27686.666666666664,
+  "timestampMs": 4060,
+  "confidence": 0.999887
+ },
+ {
+  "text": "رب",
+  "startMs": 27686.666666666664,
+  "endMs": 27886.666666666664,
+  "timestampMs": 4260,
+  "confidence": 0.999331
+ },
+ {
+  "text": "اء",
+  "startMs": 27886.666666666664,
+  "endMs": 28086.666666666664,
+  "timestampMs": 4440,
+  "confidence": 0.999664
+ },
+ {
+  "text": " وال",
+  "startMs": 28086.666666666664,
+  "endMs": 28396.666666666664,
+  "timestampMs": 4660,
+  "confidence": 0.993252
+ },
+ {
+  "text": "ز",
+  "startMs": 28396.666666666664,
+  "endMs": 28496.666666666664,
+  "timestampMs": 4760,
+  "confidence": 0.998961
+ },
+ {
+  "text": "ي",
+  "startMs": 28496.666666666664,
+  "endMs": 28596.666666666664,
+  "timestampMs": 4880,
+  "confidence": 0.999834
+ },
+ {
+  "text": "وت",
+  "startMs": 28596.666666666664,
+  "endMs": 28866.666666666664,
+  "timestampMs": 5080,
+  "confidence": 0.996691
+ },
+ {
+  "text": "ط",
+  "startMs": 31816.666666666664,
+  "endMs": 31856.666666666664,
+  "timestampMs": 100,
+  "confidence": 0.985665
+ },
+ {
+  "text": "ف",
+  "startMs": 31856.666666666664,
+  "endMs": 32006.666666666664,
+  "timestampMs": 260,
+  "confidence": 0.999306
+ },
+ {
+  "text": "ا",
+  "startMs": 32006.666666666664,
+  "endMs": 32036.666666666664,
+  "timestampMs": 380,
+  "confidence": 0.996107
+ },
+ {
+  "text": "ية",
+  "startMs": 32036.666666666664,
+  "endMs": 32286.666666666664,
+  "timestampMs": 500,
+  "confidence": 0.998053
+ },
+ {
+  "text": " الر",
+  "startMs": 32286.666666666664,
+  "endMs": 32486.666666666664,
+  "timestampMs": 700,
+  "confidence": 0.996443
+ },
+ {
+  "text": "أ",
+  "startMs": 32486.666666666664,
+  "endMs": 32576.666666666664,
+  "timestampMs": 840,
+  "confidence": 0.515977
+ },
+ {
+  "text": "و",
+  "startMs": 32576.666666666664,
+  "endMs": 32666.666666666664,
+  "timestampMs": 920,
+  "confidence": 0.990512
+ },
+ {
+  "text": "ة",
+  "startMs": 32666.666666666664,
+  "endMs": 32756.666666666664,
+  "timestampMs": 1040,
+  "confidence": 0.998182
+ },
+ {
+  "text": " ل",
+  "startMs": 32756.666666666664,
+  "endMs": 32846.666666666664,
+  "timestampMs": 1140,
+  "confidence": 0.997764
+ },
+ {
+  "text": "لم",
+  "startMs": 32846.666666666664,
+  "endMs": 33026.666666666664,
+  "timestampMs": 1300,
+  "confidence": 0.999781
+ },
+ {
+  "text": "وا",
+  "startMs": 33026.666666666664,
+  "endMs": 33206.666666666664,
+  "timestampMs": 1440,
+  "confidence": 0.999853
+ },
+ {
+  "text": "د",
+  "startMs": 33206.666666666664,
+  "endMs": 33296.666666666664,
+  "timestampMs": 1560,
+  "confidence": 0.999752
+ },
+ {
+  "text": " الص",
+  "startMs": 33296.666666666664,
+  "endMs": 33566.666666666664,
+  "timestampMs": 1780,
+  "confidence": 0.998508
+ },
+ {
+  "text": "لب",
+  "startMs": 33566.666666666664,
+  "endMs": 33746.666666666664,
+  "timestampMs": 2000,
+  "confidence": 0.997544
+ },
+ {
+  "text": "ة",
+  "startMs": 33746.666666666664,
+  "endMs": 33836.666666666664,
+  "timestampMs": 2120,
+  "confidence": 0.999962
+ },
+ {
+  "text": " وال",
+  "startMs": 33836.666666666664,
+  "endMs": 34196.666666666664,
+  "timestampMs": 2360,
+  "confidence": 0.989098
+ },
+ {
+  "text": "س",
+  "startMs": 34196.666666666664,
+  "endMs": 34216.666666666664,
+  "timestampMs": 2480,
+  "confidence": 0.999081
+ },
+ {
+  "text": "و",
+  "startMs": 34216.666666666664,
+  "endMs": 34286.666666666664,
+  "timestampMs": 2620,
+  "confidence": 0.999882
+ },
+ {
+  "text": "ائ",
+  "startMs": 34286.666666666664,
+  "endMs": 34466.666666666664,
+  "timestampMs": 2760,
+  "confidence": 0.998957
+ },
+ {
+  "text": "ل",
+  "startMs": 34466.666666666664,
+  "endMs": 34556.666666666664,
+  "timestampMs": 2860,
+  "confidence": 0.999775
+ },
+ {
+  "text": " الق",
+  "startMs": 34556.666666666664,
+  "endMs": 34836.666666666664,
+  "timestampMs": 3120,
+  "confidence": 0.99666
+ },
+ {
+  "text": "اب",
+  "startMs": 34836.666666666664,
+  "endMs": 35006.666666666664,
+  "timestampMs": 3280,
+  "confidence": 0.99951
+ },
+ {
+  "text": "لة",
+  "startMs": 35006.666666666664,
+  "endMs": 35186.666666666664,
+  "timestampMs": 3420,
+  "confidence": 0.999369
+ },
+ {
+  "text": " لل",
+  "startMs": 35186.666666666664,
+  "endMs": 35366.666666666664,
+  "timestampMs": 3580,
+  "confidence": 0.981577
+ },
+ {
+  "text": "اش",
+  "startMs": 35366.666666666664,
+  "endMs": 35576.666666666664,
+  "timestampMs": 3760,
+  "confidence": 0.896158
+ },
+ {
+  "text": "ت",
+  "startMs": 35576.666666666664,
+  "endMs": 35636.666666666664,
+  "timestampMs": 3840,
+  "confidence": 0.999924
+ },
+ {
+  "text": "ع",
+  "startMs": 35636.666666666664,
+  "endMs": 35726.666666666664,
+  "timestampMs": 3960,
+  "confidence": 0.99926
+ },
+ {
+  "text": "ال",
+  "startMs": 35726.666666666664,
+  "endMs": 35926.666666666664,
+  "timestampMs": 4140,
+  "confidence": 0.999249
+ },
+ {
+  "text": " ولا",
+  "startMs": 35926.666666666664,
+  "endMs": 36246.666666666664,
+  "timestampMs": 4780,
+  "confidence": 0.998898
+ },
+ {
+  "text": " ت",
+  "startMs": 36246.666666666664,
+  "endMs": 36346.666666666664,
+  "timestampMs": 4960,
+  "confidence": 0.99995
+ },
+ {
+  "text": "ست",
+  "startMs": 36346.666666666664,
+  "endMs": 36556.666666666664,
+  "timestampMs": 5120,
+  "confidence": 0.998532
+ },
+ {
+  "text": "خ",
+  "startMs": 36556.666666666664,
+  "endMs": 36656.666666666664,
+  "timestampMs": 5260,
+  "confidence": 0.999945
+ },
+ {
+  "text": "دم",
+  "startMs": 36656.666666666664,
+  "endMs": 36866.666666666664,
+  "timestampMs": 5440,
+  "confidence": 0.999949
+ },
+ {
+  "text": " على",
+  "startMs": 36866.666666666664,
+  "endMs": 37186.666666666664,
+  "timestampMs": 5640,
+  "confidence": 0.999771
+ },
+ {
+  "text": " الك",
+  "startMs": 37186.666666666664,
+  "endMs": 37506.666666666664,
+  "timestampMs": 5820,
+  "confidence": 0.999855
+ },
+ {
+  "text": "ه",
+  "startMs": 37506.666666666664,
+  "endMs": 37686.666666666664,
+  "timestampMs": 5900,
+  "confidence": 0.99992
+ },
+ {
+  "text": "رب",
+  "startMs": 37686.666666666664,
+  "endMs": 37816.666666666664,
+  "timestampMs": 6080,
+  "confidence": 0.999779
+ },
+ {
+  "text": "اء",
+  "startMs": 37816.666666666664,
+  "endMs": 38066.666666666664,
+  "timestampMs": 6280,
+  "confidence": 0.996867
+ },
+ {
+  "text": "ط",
+  "startMs": 39816.666666666664,
+  "endMs": 39846.666666666664,
+  "timestampMs": 120,
+  "confidence": 0.989812
+ },
+ {
+  "text": "ف",
+  "startMs": 39846.666666666664,
+  "endMs": 40006.666666666664,
+  "timestampMs": 260,
+  "confidence": 0.999415
+ },
+ {
+  "text": "ا",
+  "startMs": 40006.666666666664,
+  "endMs": 40026.666666666664,
+  "timestampMs": 400,
+  "confidence": 0.99894
+ },
+ {
+  "text": "ية",
+  "startMs": 40026.666666666664,
+  "endMs": 40176.666666666664,
+  "timestampMs": 540,
+  "confidence": 0.997368
+ },
+ {
+  "text": " ث",
+  "startMs": 40176.666666666664,
+  "endMs": 40306.666666666664,
+  "timestampMs": 720,
+  "confidence": 0.995678
+ },
+ {
+  "text": "ان",
+  "startMs": 40306.666666666664,
+  "endMs": 40456.666666666664,
+  "timestampMs": 860,
+  "confidence": 0.999847
+ },
+ {
+  "text": "ي",
+  "startMs": 40456.666666666664,
+  "endMs": 40506.666666666664,
+  "timestampMs": 920,
+  "confidence": 0.996261
+ },
+ {
+  "text": " أ",
+  "startMs": 40506.666666666664,
+  "endMs": 40586.666666666664,
+  "timestampMs": 980,
+  "confidence": 0.965099
+ },
+ {
+  "text": "ك",
+  "startMs": 40586.666666666664,
+  "endMs": 40666.666666666664,
+  "timestampMs": 1080,
+  "confidence": 0.999129
+ },
+ {
+  "text": "س",
+  "startMs": 40666.666666666664,
+  "endMs": 40736.666666666664,
+  "timestampMs": 1140,
+  "confidence": 0.999783
+ },
+ {
+  "text": "يد",
+  "startMs": 40736.666666666664,
+  "endMs": 40916.666666666664,
+  "timestampMs": 1260,
+  "confidence": 0.999373
+ },
+ {
+  "text": " الك",
+  "startMs": 40916.666666666664,
+  "endMs": 41196.666666666664,
+  "timestampMs": 1440,
+  "confidence": 0.999508
+ },
+ {
+  "text": "رب",
+  "startMs": 41196.666666666664,
+  "endMs": 41346.666666666664,
+  "timestampMs": 1620,
+  "confidence": 0.996909
+ },
+ {
+  "text": "ون",
+  "startMs": 41346.666666666664,
+  "endMs": 41606.666666666664,
+  "timestampMs": 1820,
+  "confidence": 0.99721
+ },
+ {
+  "text": " لل",
+  "startMs": 41606.666666666664,
+  "endMs": 41856.666666666664,
+  "timestampMs": 2000,
+  "confidence": 0.967014
+ },
+ {
+  "text": "س",
+  "startMs": 41856.666666666664,
+  "endMs": 41886.666666666664,
+  "timestampMs": 2160,
+  "confidence": 0.999571
+ },
+ {
+  "text": "و",
+  "startMs": 41886.666666666664,
+  "endMs": 41936.666666666664,
+  "timestampMs": 2320,
+  "confidence": 0.999874
+ },
+ {
+  "text": "ائ",
+  "startMs": 41936.666666666664,
+  "endMs": 42106.666666666664,
+  "timestampMs": 2460,
+  "confidence": 0.99935
+ },
+ {
+  "text": "ل",
+  "startMs": 42106.666666666664,
+  "endMs": 42186.666666666664,
+  "timestampMs": 2580,
+  "confidence": 0.999977
+ },
+ {
+  "text": " وال",
+  "startMs": 42186.666666666664,
+  "endMs": 42446.666666666664,
+  "timestampMs": 2720,
+  "confidence": 0.997328
+ },
+ {
+  "text": "م",
+  "startMs": 42446.666666666664,
+  "endMs": 42526.666666666664,
+  "timestampMs": 2840,
+  "confidence": 0.99988
+ },
+ {
+  "text": "عد",
+  "startMs": 42526.666666666664,
+  "endMs": 42696.666666666664,
+  "timestampMs": 3040,
+  "confidence": 0.999529
+ },
+ {
+  "text": "ات",
+  "startMs": 42696.666666666664,
+  "endMs": 42866.666666666664,
+  "timestampMs": 3200,
+  "confidence": 0.999439
+ },
+ {
+  "text": " الك",
+  "startMs": 42866.666666666664,
+  "endMs": 43126.666666666664,
+  "timestampMs": 3400,
+  "confidence": 0.99956
+ },
+ {
+  "text": "ه",
+  "startMs": 43126.666666666664,
+  "endMs": 43206.666666666664,
+  "timestampMs": 3480,
+  "confidence": 0.999805
+ },
+ {
+  "text": "رب",
+  "startMs": 43206.666666666664,
+  "endMs": 43376.666666666664,
+  "timestampMs": 3640,
+  "confidence": 0.999916
+ },
+ {
+  "text": "ائ",
+  "startMs": 43376.666666666664,
+  "endMs": 43546.666666666664,
+  "timestampMs": 3760,
+  "confidence": 0.999523
+ },
+ {
+  "text": "ية",
+  "startMs": 43546.666666666664,
+  "endMs": 43786.666666666664,
+  "timestampMs": 4020,
+  "confidence": 0.999985
+ },
+ {
+  "text": " ولا",
+  "startMs": 43786.666666666664,
+  "endMs": 44116.666666666664,
+  "timestampMs": 4580,
+  "confidence": 0.999453
+ },
+ {
+  "text": " ت",
+  "startMs": 44116.666666666664,
+  "endMs": 44226.666666666664,
+  "timestampMs": 4760,
+  "confidence": 0.999973
+ },
+ {
+  "text": "ت",
+  "startMs": 44226.666666666664,
+  "endMs": 44326.666666666664,
+  "timestampMs": 4880,
+  "confidence": 0.99976
+ },
+ {
+  "text": "رك",
+  "startMs": 44326.666666666664,
+  "endMs": 44536.666666666664,
+  "timestampMs": 5020,
+  "confidence": 0.999914
+ },
+ {
+  "text": " أ",
+  "startMs": 44536.666666666664,
+  "endMs": 44646.666666666664,
+  "timestampMs": 5200,
+  "confidence": 0.994822
+ },
+ {
+  "text": "ث",
+  "startMs": 44646.666666666664,
+  "endMs": 44746.666666666664,
+  "timestampMs": 5340,
+  "confidence": 0.933104
+ },
+ {
+  "text": "را",
+  "startMs": 44746.666666666664,
+  "endMs": 44956.666666666664,
+  "timestampMs": 5480,
+  "confidence": 0.997798
+ },
+ {
+  "text": "ً",
+  "startMs": 44956.666666666664,
+  "endMs": 45056.666666666664,
+  "timestampMs": 5560,
+  "confidence": 0.726792
+ },
+ {
+  "text": " على",
+  "startMs": 45056.666666666664,
+  "endMs": 45386.666666666664,
+  "timestampMs": 5760,
+  "confidence": 0.999758
+ },
+ {
+  "text": " الأ",
+  "startMs": 45386.666666666664,
+  "endMs": 45716.666666666664,
+  "timestampMs": 5880,
+  "confidence": 0.999731
+ },
+ {
+  "text": "ج",
+  "startMs": 45716.666666666664,
+  "endMs": 45906.666666666664,
+  "timestampMs": 6020,
+  "confidence": 0.999922
+ },
+ {
+  "text": "ه",
+  "startMs": 45906.666666666664,
+  "endMs": 45916.666666666664,
+  "timestampMs": 6080,
+  "confidence": 0.999969
+ },
+ {
+  "text": "ز",
+  "startMs": 45916.666666666664,
+  "endMs": 46016.666666666664,
+  "timestampMs": 6180,
+  "confidence": 0.999817
+ },
+ {
+  "text": "ة",
+  "startMs": 46016.666666666664,
+  "endMs": 46206.666666666664,
+  "timestampMs": 6300,
+  "confidence": 0.999901
+ },
+ {
+  "text": " لا",
+  "startMs": 46206.666666666664,
+  "endMs": 46466.666666666664,
+  "timestampMs": 6880,
+  "confidence": 0.999794
+ },
+ {
+  "text": " تم",
+  "startMs": 46466.666666666664,
+  "endMs": 46746.666666666664,
+  "timestampMs": 7100,
+  "confidence": 0.998009
+ },
+ {
+  "text": "س",
+  "startMs": 46746.666666666664,
+  "endMs": 46796.666666666664,
+  "timestampMs": 7200,
+  "confidence": 0.99995
+ },
+ {
+  "text": "ك",
+  "startMs": 46796.666666666664,
+  "endMs": 46906.666666666664,
+  "timestampMs": 7320,
+  "confidence": 0.999952
+ },
+ {
+  "text": " الب",
+  "startMs": 46906.666666666664,
+  "endMs": 47286.666666666664,
+  "timestampMs": 7520,
+  "confidence": 0.999752
+ },
+ {
+  "text": "وق",
+  "startMs": 47286.666666666664,
+  "endMs": 47526.666666666664,
+  "timestampMs": 7740,
+  "confidence": 0.997369
+ },
+ {
+  "text": " و",
+  "startMs": 47526.666666666664,
+  "endMs": 47616.666666666664,
+  "timestampMs": 8200,
+  "confidence": 0.999817
+ },
+ {
+  "text": "ان",
+  "startMs": 47616.666666666664,
+  "endMs": 47806.666666666664,
+  "timestampMs": 8300,
+  "confidence": 0.99847
+ },
+ {
+  "text": "ت",
+  "startMs": 47806.666666666664,
+  "endMs": 47896.666666666664,
+  "timestampMs": 8400,
+  "confidence": 0.999756
+ },
+ {
+  "text": "ب",
+  "startMs": 47896.666666666664,
+  "endMs": 47986.666666666664,
+  "timestampMs": 8540,
+  "confidence": 0.999676
+ },
+ {
+  "text": "ه",
+  "startMs": 47986.666666666664,
+  "endMs": 48076.666666666664,
+  "timestampMs": 8640,
+  "confidence": 0.999828
+ },
+ {
+  "text": " في",
+  "startMs": 48076.666666666664,
+  "endMs": 48266.666666666664,
+  "timestampMs": 8780,
+  "confidence": 0.999956
+ },
+ {
+  "text": " الأ",
+  "startMs": 48266.666666666664,
+  "endMs": 48616.666666666664,
+  "timestampMs": 8920,
+  "confidence": 0.999634
+ },
+ {
+  "text": "ما",
+  "startMs": 48616.666666666664,
+  "endMs": 48736.666666666664,
+  "timestampMs": 9060,
+  "confidence": 0.999594
+ },
+ {
+  "text": "كن",
+  "startMs": 48736.666666666664,
+  "endMs": 48956.666666666664,
+  "timestampMs": 9280,
+  "confidence": 0.999931
+ },
+ {
+  "text": " الم",
+  "startMs": 48956.666666666664,
+  "endMs": 49206.666666666664,
+  "timestampMs": 9460,
+  "confidence": 0.999939
+ },
+ {
+  "text": "غ",
+  "startMs": 49206.666666666664,
+  "endMs": 49296.666666666664,
+  "timestampMs": 9580,
+  "confidence": 0.998988
+ },
+ {
+  "text": "ل",
+  "startMs": 49296.666666666664,
+  "endMs": 49386.666666666664,
+  "timestampMs": 9660,
+  "confidence": 0.999855
+ },
+ {
+  "text": "قة",
+  "startMs": 49386.666666666664,
+  "endMs": 49626.666666666664,
+  "timestampMs": 9840,
+  "confidence": 0.999283
+ },
+ {
+  "text": "ط",
+  "startMs": 50713.333333333336,
+  "endMs": 50723.333333333336,
+  "timestampMs": 140,
+  "confidence": 0.995047
+ },
+ {
+  "text": "ف",
+  "startMs": 50723.333333333336,
+  "endMs": 50903.333333333336,
+  "timestampMs": 280,
+  "confidence": 0.998727
+ },
+ {
+  "text": "ا",
+  "startMs": 50903.333333333336,
+  "endMs": 50903.333333333336,
+  "timestampMs": 400,
+  "confidence": 0.991612
+ },
+ {
+  "text": "ية",
+  "startMs": 50903.333333333336,
+  "endMs": 51083.333333333336,
+  "timestampMs": 520,
+  "confidence": 0.987782
+ },
+ {
+  "text": " الب",
+  "startMs": 51083.333333333336,
+  "endMs": 51353.333333333336,
+  "timestampMs": 740,
+  "confidence": 0.996354
+ },
+ {
+  "text": "ود",
+  "startMs": 51353.333333333336,
+  "endMs": 51533.333333333336,
+  "timestampMs": 900,
+  "confidence": 0.975024
+ },
+ {
+  "text": "رة",
+  "startMs": 51533.333333333336,
+  "endMs": 51713.333333333336,
+  "timestampMs": 1020,
+  "confidence": 0.997919
+ },
+ {
+  "text": " مت",
+  "startMs": 51713.333333333336,
+  "endMs": 51893.333333333336,
+  "timestampMs": 1240,
+  "confidence": 0.988418
+ },
+ {
+  "text": "عد",
+  "startMs": 51893.333333333336,
+  "endMs": 52073.333333333336,
+  "timestampMs": 1480,
+  "confidence": 0.999857
+ },
+ {
+  "text": "دة",
+  "startMs": 52073.333333333336,
+  "endMs": 52253.333333333336,
+  "timestampMs": 1680,
+  "confidence": 0.99243
+ },
+ {
+  "text": " الأ",
+  "startMs": 52253.333333333336,
+  "endMs": 52523.333333333336,
+  "timestampMs": 1860,
+  "confidence": 0.993473
+ },
+ {
+  "text": "غ",
+  "startMs": 52523.333333333336,
+  "endMs": 52613.333333333336,
+  "timestampMs": 1980,
+  "confidence": 0.999462
+ },
+ {
+  "text": "ر",
+  "startMs": 52613.333333333336,
+  "endMs": 52703.333333333336,
+  "timestampMs": 2060,
+  "confidence": 0.997522
+ },
+ {
+  "text": "اض",
+  "startMs": 52703.333333333336,
+  "endMs": 52873.333333333336,
+  "timestampMs": 2240,
+  "confidence": 0.985893
+ },
+ {
+  "text": "،",
+  "startMs": 52873.333333333336,
+  "endMs": 53283.333333333336,
+  "timestampMs": 2400,
+  "confidence": 0.211474
+ },
+ {
+  "text": " ت",
+  "startMs": 53283.333333333336,
+  "endMs": 53293.333333333336,
+  "timestampMs": 2700,
+  "confidence": 0.981594
+ },
+ {
+  "text": "صل",
+  "startMs": 53293.333333333336,
+  "endMs": 53673.333333333336,
+  "timestampMs": 2900,
+  "confidence": 0.999411
+ },
+ {
+  "text": "ح",
+  "startMs": 53673.333333333336,
+  "endMs": 53863.333333333336,
+  "timestampMs": 3020,
+  "confidence": 0.999628
+ },
+ {
+  "text": " لل",
+  "startMs": 53863.333333333336,
+  "endMs": 54453.333333333336,
+  "timestampMs": 3140,
+  "confidence": 0.9835
+ },
+ {
+  "text": "أ",
+  "startMs": 54453.333333333336,
+  "endMs": 54493.333333333336,
+  "timestampMs": 3260,
+  "confidence": 0.999691
+ },
+ {
+  "text": "ص",
+  "startMs": 54493.333333333336,
+  "endMs": 54643.333333333336,
+  "timestampMs": 3360,
+  "confidence": 0.999203
+ },
+ {
+  "text": "نا",
+  "startMs": 54643.333333333336,
+  "endMs": 55033.333333333336,
+  "timestampMs": 3500,
+  "confidence": 0.999786
+ },
+ {
+  "text": "ف",
+  "startMs": 55033.333333333336,
+  "endMs": 55223.333333333336,
+  "timestampMs": 3680,
+  "confidence": 0.999613
+ },
+ {
+  "text": " A",
+  "startMs": 55223.333333333336,
+  "endMs": 55323.333333333336,
+  "timestampMs": 4080,
+  "confidence": 0.998154
+ },
+ {
+  "text": " و",
+  "startMs": 55323.333333333336,
+  "endMs": 55593.333333333336,
+  "timestampMs": 4460,
+  "confidence": 0.82519
+ },
+ {
+  "text": "B",
+  "startMs": 55593.333333333336,
+  "endMs": 55613.333333333336,
+  "timestampMs": 4720,
+  "confidence": 0.634397
+ },
+ {
+  "text": " و",
+  "startMs": 55613.333333333336,
+  "endMs": 55813.333333333336,
+  "timestampMs": 5120,
+  "confidence": 0.713932
+ },
+ {
+  "text": "C",
+  "startMs": 55813.333333333336,
+  "endMs": 56513.333333333336,
+  "timestampMs": 5300,
+  "confidence": 0.980941
+ },
+ {
+  "text": "،",
+  "startMs": 56513.333333333336,
+  "endMs": 56533.333333333336,
+  "timestampMs": 5640,
+  "confidence": 0.768642
+ },
+ {
+  "text": " لكن",
+  "startMs": 56533.333333333336,
+  "endMs": 56813.333333333336,
+  "timestampMs": 6280,
+  "confidence": 0.971345
+ },
+ {
+  "text": " ب",
+  "startMs": 56813.333333333336,
+  "endMs": 56913.333333333336,
+  "timestampMs": 6640,
+  "confidence": 0.999247
+ },
+ {
+  "text": "ق",
+  "startMs": 56913.333333333336,
+  "endMs": 56993.333333333336,
+  "timestampMs": 6780,
+  "confidence": 0.996257
+ },
+ {
+  "text": "ا",
+  "startMs": 56993.333333333336,
+  "endMs": 57143.333333333336,
+  "timestampMs": 6880,
+  "confidence": 0.840037
+ },
+ {
+  "text": "يا",
+  "startMs": 57143.333333333336,
+  "endMs": 57363.333333333336,
+  "timestampMs": 6980,
+  "confidence": 0.999193
+ },
+ {
+  "text": "ها",
+  "startMs": 57363.333333333336,
+  "endMs": 57473.333333333336,
+  "timestampMs": 7160,
+  "confidence": 0.999842
+ },
+ {
+  "text": " ت",
+  "startMs": 57473.333333333336,
+  "endMs": 57573.333333333336,
+  "timestampMs": 7340,
+  "confidence": 0.999952
+ },
+ {
+  "text": "ض",
+  "startMs": 57573.333333333336,
+  "endMs": 57663.333333333336,
+  "timestampMs": 7480,
+  "confidence": 0.995254
+ },
+ {
+  "text": "ر",
+  "startMs": 57663.333333333336,
+  "endMs": 57753.333333333336,
+  "timestampMs": 7600,
+  "confidence": 0.999636
+ },
+ {
+  "text": " الأ",
+  "startMs": 57753.333333333336,
+  "endMs": 58083.333333333336,
+  "timestampMs": 7780,
+  "confidence": 0.99624
+ },
+ {
+  "text": "ج",
+  "startMs": 58083.333333333336,
+  "endMs": 58143.333333333336,
+  "timestampMs": 7920,
+  "confidence": 0.999939
+ },
+ {
+  "text": "ه",
+  "startMs": 58143.333333333336,
+  "endMs": 58233.333333333336,
+  "timestampMs": 7980,
+  "confidence": 0.999962
+ },
+ {
+  "text": "ز",
+  "startMs": 58233.333333333336,
+  "endMs": 58323.333333333336,
+  "timestampMs": 8060,
+  "confidence": 0.999401
+ },
+ {
+  "text": "ة",
+  "startMs": 58323.333333333336,
+  "endMs": 58413.333333333336,
+  "timestampMs": 8180,
+  "confidence": 0.999985
+ },
+ {
+  "text": " الإ",
+  "startMs": 58413.333333333336,
+  "endMs": 58713.333333333336,
+  "timestampMs": 8340,
+  "confidence": 0.986654
+ },
+ {
+  "text": "لك",
+  "startMs": 58713.333333333336,
+  "endMs": 58903.333333333336,
+  "timestampMs": 8500,
+  "confidence": 0.99962
+ },
+ {
+  "text": "ت",
+  "startMs": 58903.333333333336,
+  "endMs": 58993.333333333336,
+  "timestampMs": 8560,
+  "confidence": 0.999939
+ },
+ {
+  "text": "ر",
+  "startMs": 58993.333333333336,
+  "endMs": 59183.333333333336,
+  "timestampMs": 8640,
+  "confidence": 0.9996
+ },
+ {
+  "text": "ون",
+  "startMs": 59183.333333333336,
+  "endMs": 59273.333333333336,
+  "timestampMs": 8760,
+  "confidence": 0.999321
+ },
+ {
+  "text": "ية",
+  "startMs": 59273.333333333336,
+  "endMs": 59613.333333333336,
+  "timestampMs": 8960,
+  "confidence": 0.99999
+ },
+ {
+  "text": ".",
+  "startMs": 59613.333333333336,
+  "endMs": 59613.333333333336,
+  "timestampMs": 8960,
+  "confidence": 0.754124
+ },
+ {
+  "text": "ط",
+  "startMs": 60626.666666666664,
+  "endMs": 60666.666666666664,
+  "timestampMs": 120,
+  "confidence": 0.982953
+ },
+ {
+  "text": "ف",
+  "startMs": 60666.666666666664,
+  "endMs": 60826.666666666664,
+  "timestampMs": 260,
+  "confidence": 0.998793
+ },
+ {
+  "text": "ا",
+  "startMs": 60826.666666666664,
+  "endMs": 60866.666666666664,
+  "timestampMs": 380,
+  "confidence": 0.987055
+ },
+ {
+  "text": "ية",
+  "startMs": 60866.666666666664,
+  "endMs": 61076.666666666664,
+  "timestampMs": 500,
+  "confidence": 0.997843
+ },
+ {
+  "text": " الص",
+  "startMs": 61076.666666666664,
+  "endMs": 61396.666666666664,
+  "timestampMs": 720,
+  "confidence": 0.76258
+ },
+ {
+  "text": "ين",
+  "startMs": 61396.666666666664,
+  "endMs": 61606.666666666664,
+  "timestampMs": 820,
+  "confidence": 0.460145
+ },
+ {
+  "text": "ف",
+  "startMs": 61606.666666666664,
+  "endMs": 61706.666666666664,
+  "timestampMs": 920,
+  "confidence": 0.92377
+ },
+ {
+  "text": " د",
+  "startMs": 61706.666666666664,
+  "endMs": 61846.666666666664,
+  "timestampMs": 1060,
+  "confidence": 0.932235
+ },
+ {
+  "text": "ي",
+  "startMs": 61846.666666666664,
+  "endMs": 61906.666666666664,
+  "timestampMs": 1180,
+  "confidence": 0.995832
+ },
+ {
+  "text": " م",
+  "startMs": 61906.666666666664,
+  "endMs": 62076.666666666664,
+  "timestampMs": 1400,
+  "confidence": 0.991229
+ },
+ {
+  "text": "خ",
+  "startMs": 62076.666666666664,
+  "endMs": 62106.666666666664,
+  "timestampMs": 1540,
+  "confidence": 0.999674
+ },
+ {
+  "text": "ص",
+  "startMs": 62106.666666666664,
+  "endMs": 62236.666666666664,
+  "timestampMs": 1700,
+  "confidence": 0.999924
+ },
+ {
+  "text": "ص",
+  "startMs": 62236.666666666664,
+  "endMs": 62306.666666666664,
+  "timestampMs": 1860,
+  "confidence": 0.999882
+ },
+ {
+  "text": "ة",
+  "startMs": 62306.666666666664,
+  "endMs": 62436.666666666664,
+  "timestampMs": 1980,
+  "confidence": 0.999916
+ },
+ {
+  "text": " ل",
+  "startMs": 62436.666666666664,
+  "endMs": 62506.666666666664,
+  "timestampMs": 2100,
+  "confidence": 0.996928
+ },
+ {
+  "text": "ح",
+  "startMs": 62506.666666666664,
+  "endMs": 62606.666666666664,
+  "timestampMs": 2240,
+  "confidence": 0.99975
+ },
+ {
+  "text": "ر",
+  "startMs": 62606.666666666664,
+  "endMs": 62796.666666666664,
+  "timestampMs": 2360,
+  "confidence": 0.999971
+ },
+ {
+  "text": "ائ",
+  "startMs": 62796.666666666664,
+  "endMs": 62916.666666666664,
+  "timestampMs": 2480,
+  "confidence": 0.999527
+ },
+ {
+  "text": "ق",
+  "startMs": 62916.666666666664,
+  "endMs": 63016.666666666664,
+  "timestampMs": 2600,
+  "confidence": 0.999943
+ },
+ {
+  "text": " الم",
+  "startMs": 63016.666666666664,
+  "endMs": 63336.666666666664,
+  "timestampMs": 2800,
+  "confidence": 0.999357
+ },
+ {
+  "text": "ع",
+  "startMs": 63336.666666666664,
+  "endMs": 63436.666666666664,
+  "timestampMs": 2920,
+  "confidence": 0.999636
+ },
+ {
+  "text": "اد",
+  "startMs": 63436.666666666664,
+  "endMs": 63646.666666666664,
+  "timestampMs": 3100,
+  "confidence": 0.998898
+ },
+ {
+  "text": "ن",
+  "startMs": 63646.666666666664,
+  "endMs": 63746.666666666664,
+  "timestampMs": 3200,
+  "confidence": 0.99608
+ },
+ {
+  "text": " ف",
+  "startMs": 63746.666666666664,
+  "endMs": 63866.666666666664,
+  "timestampMs": 3380,
+  "confidence": 0.999361
+ },
+ {
+  "text": "قط",
+  "startMs": 63866.666666666664,
+  "endMs": 64226.666666666664,
+  "timestampMs": 3640,
+  "confidence": 0.999849
+ },
+ {
+  "text": ".",
+  "startMs": 64226.666666666664,
+  "endMs": 64226.666666666664,
+  "timestampMs": 3640,
+  "confidence": 0.471653
+ },
+ {
+  "text": "ط",
+  "startMs": 67646.66666666666,
+  "endMs": 67646.66666666666,
+  "timestampMs": 140,
+  "confidence": 0.987984
+ },
+ {
+  "text": "ف",
+  "startMs": 67646.66666666666,
+  "endMs": 67836.66666666666,
+  "timestampMs": 300,
+  "confidence": 0.999314
+ },
+ {
+  "text": "ا",
+  "startMs": 67836.66666666666,
+  "endMs": 67866.66666666666,
+  "timestampMs": 420,
+  "confidence": 0.997491
+ },
+ {
+  "text": "ية",
+  "startMs": 67866.66666666666,
+  "endMs": 68016.66666666666,
+  "timestampMs": 560,
+  "confidence": 0.997628
+ },
+ {
+  "text": " الك",
+  "startMs": 68016.66666666666,
+  "endMs": 68346.66666666666,
+  "timestampMs": 780,
+  "confidence": 0.993365
+ },
+ {
+  "text": "يم",
+  "startMs": 68346.66666666666,
+  "endMs": 68476.66666666666,
+  "timestampMs": 940,
+  "confidence": 0.999367
+ },
+ {
+  "text": "ي",
+  "startMs": 68476.66666666666,
+  "endMs": 68566.66666666666,
+  "timestampMs": 1060,
+  "confidence": 0.999319
+ },
+ {
+  "text": "ائ",
+  "startMs": 68566.66666666666,
+  "endMs": 68746.66666666666,
+  "timestampMs": 1140,
+  "confidence": 0.995387
+ },
+ {
+  "text": "ي",
+  "startMs": 68746.66666666666,
+  "endMs": 68836.66666666666,
+  "timestampMs": 1280,
+  "confidence": 0.977484
+ },
+ {
+  "text": " الر",
+  "startMs": 68836.66666666666,
+  "endMs": 69206.66666666666,
+  "timestampMs": 1480,
+  "confidence": 0.998527
+ },
+ {
+  "text": "ط",
+  "startMs": 69206.66666666666,
+  "endMs": 69206.66666666666,
+  "timestampMs": 1640,
+  "confidence": 0.999519
+ },
+ {
+  "text": "ب",
+  "startMs": 69206.66666666666,
+  "endMs": 69366.66666666666,
+  "timestampMs": 1780,
+  "confidence": 0.999695
+ },
+ {
+  "text": " ل",
+  "startMs": 69366.66666666666,
+  "endMs": 69486.66666666666,
+  "timestampMs": 2000,
+  "confidence": 0.970686
+ },
+ {
+  "text": "ح",
+  "startMs": 69486.66666666666,
+  "endMs": 69596.66666666666,
+  "timestampMs": 2140,
+  "confidence": 0.999863
+ },
+ {
+  "text": "ر",
+  "startMs": 69596.66666666666,
+  "endMs": 69706.66666666666,
+  "timestampMs": 2300,
+  "confidence": 0.999964
+ },
+ {
+  "text": "ائ",
+  "startMs": 69706.66666666666,
+  "endMs": 69936.66666666666,
+  "timestampMs": 2400,
+  "confidence": 0.998849
+ },
+ {
+  "text": "ق",
+  "startMs": 69936.66666666666,
+  "endMs": 70106.66666666666,
+  "timestampMs": 2540,
+  "confidence": 0.999628
+ },
+ {
+  "text": " ز",
+  "startMs": 70106.66666666666,
+  "endMs": 70166.66666666666,
+  "timestampMs": 2720,
+  "confidence": 0.995959
+ },
+ {
+  "text": "ي",
+  "startMs": 70166.66666666666,
+  "endMs": 70276.66666666666,
+  "timestampMs": 2820,
+  "confidence": 0.999741
+ },
+ {
+  "text": "وت",
+  "startMs": 70276.66666666666,
+  "endMs": 70526.66666666666,
+  "timestampMs": 2960,
+  "confidence": 0.990722
+ },
+ {
+  "text": " الط",
+  "startMs": 70526.66666666666,
+  "endMs": 70866.66666666666,
+  "timestampMs": 3160,
+  "confidence": 0.998925
+ },
+ {
+  "text": "ب",
+  "startMs": 70866.66666666666,
+  "endMs": 70966.66666666666,
+  "timestampMs": 3320,
+  "confidence": 0.995818
+ },
+ {
+  "text": "خ",
+  "startMs": 70966.66666666666,
+  "endMs": 71166.66666666666,
+  "timestampMs": 3480,
+  "confidence": 0.998658
+ },
+ {
+  "text": "هذا",
+  "startMs": 74626.66666666666,
+  "endMs": 74886.66666666666,
+  "timestampMs": 260,
+  "confidence": 0.998921
+ },
+ {
+  "text": " الج",
+  "startMs": 74886.66666666666,
+  "endMs": 75206.66666666666,
+  "timestampMs": 460,
+  "confidence": 0.999802
+ },
+ {
+  "text": "د",
+  "startMs": 75206.66666666666,
+  "endMs": 75306.66666666666,
+  "timestampMs": 580,
+  "confidence": 0.99931
+ },
+ {
+  "text": "ول",
+  "startMs": 75306.66666666666,
+  "endMs": 75546.66666666666,
+  "timestampMs": 800,
+  "confidence": 0.998353
+ },
+ {
+  "text": " ي",
+  "startMs": 75546.66666666666,
+  "endMs": 75616.66666666666,
+  "timestampMs": 1060,
+  "confidence": 0.997173
+ },
+ {
+  "text": "ل",
+  "startMs": 75616.66666666666,
+  "endMs": 75716.66666666666,
+  "timestampMs": 1180,
+  "confidence": 0.999584
+ },
+ {
+  "text": "خ",
+  "startMs": 75716.66666666666,
+  "endMs": 75876.66666666666,
+  "timestampMs": 1300,
+  "confidence": 0.999699
+ },
+ {
+  "text": "ص",
+  "startMs": 75876.66666666666,
+  "endMs": 75916.66666666666,
+  "timestampMs": 1440,
+  "confidence": 0.998287
+ },
+ {
+  "text": " الط",
+  "startMs": 75916.66666666666,
+  "endMs": 76236.66666666666,
+  "timestampMs": 1640,
+  "confidence": 0.99426
+ },
+ {
+  "text": "ف",
+  "startMs": 76236.66666666666,
+  "endMs": 76396.66666666666,
+  "timestampMs": 1840,
+  "confidence": 0.99947
+ },
+ {
+  "text": "ا",
+  "startMs": 76396.66666666666,
+  "endMs": 76436.66666666666,
+  "timestampMs": 1980,
+  "confidence": 0.999123
+ },
+ {
+  "text": "ية",
+  "startMs": 76436.66666666666,
+  "endMs": 76696.66666666666,
+  "timestampMs": 2120,
+  "confidence": 0.999634
+ },
+ {
+  "text": " الم",
+  "startMs": 76696.66666666666,
+  "endMs": 76966.66666666666,
+  "timestampMs": 2340,
+  "confidence": 0.997956
+ },
+ {
+  "text": "نا",
+  "startMs": 76966.66666666666,
+  "endMs": 77206.66666666666,
+  "timestampMs": 2480,
+  "confidence": 0.999878
+ },
+ {
+  "text": "سب",
+  "startMs": 77206.66666666666,
+  "endMs": 77386.66666666666,
+  "timestampMs": 2760,
+  "confidence": 0.999783
+ },
+ {
+  "text": "ة",
+  "startMs": 77386.66666666666,
+  "endMs": 77476.66666666666,
+  "timestampMs": 2880,
+  "confidence": 0.999668
+ },
+ {
+  "text": " ل",
+  "startMs": 77476.66666666666,
+  "endMs": 77586.66666666666,
+  "timestampMs": 3040,
+  "confidence": 0.99713
+ },
+ {
+  "text": "كل",
+  "startMs": 77586.66666666666,
+  "endMs": 77796.66666666666,
+  "timestampMs": 3340,
+  "confidence": 0.999636
+ },
+ {
+  "text": " ص",
+  "startMs": 77796.66666666666,
+  "endMs": 77896.66666666666,
+  "timestampMs": 3540,
+  "confidence": 0.998931
+ },
+ {
+  "text": "ن",
+  "startMs": 77896.66666666666,
+  "endMs": 78086.66666666666,
+  "timestampMs": 3600,
+  "confidence": 0.998471
+ },
+ {
+  "text": "ف",
+  "startMs": 78086.66666666666,
+  "endMs": 78096.66666666666,
+  "timestampMs": 3700,
+  "confidence": 0.994932
+ },
+ {
+  "text": " ح",
+  "startMs": 78096.66666666666,
+  "endMs": 78196.66666666666,
+  "timestampMs": 3860,
+  "confidence": 0.997666
+ },
+ {
+  "text": "ري",
+  "startMs": 78196.66666666666,
+  "endMs": 78416.66666666666,
+  "timestampMs": 4020,
+  "confidence": 0.999918
+ },
+ {
+  "text": "ق",
+  "startMs": 78416.66666666666,
+  "endMs": 78506.66666666666,
+  "timestampMs": 4200,
+  "confidence": 0.99963
+ },
+ {
+  "text": ".",
+  "startMs": 78506.66666666666,
+  "endMs": 78786.66666666666,
+  "timestampMs": 4200,
+  "confidence": 0.73051
+ },
+ {
+  "text": "ط",
+  "startMs": 85646.66666666666,
+  "endMs": 85666.66666666666,
+  "timestampMs": 160,
+  "confidence": 0.996595
+ },
+ {
+  "text": "ري",
+  "startMs": 85666.66666666666,
+  "endMs": 85816.66666666666,
+  "timestampMs": 280,
+  "confidence": 0.999859
+ },
+ {
+  "text": "قة",
+  "startMs": 85816.66666666666,
+  "endMs": 85986.66666666666,
+  "timestampMs": 480,
+  "confidence": 0.99983
+ },
+ {
+  "text": " الا",
+  "startMs": 85986.66666666666,
+  "endMs": 86316.66666666666,
+  "timestampMs": 640,
+  "confidence": 0.981985
+ },
+ {
+  "text": "ست",
+  "startMs": 86316.66666666666,
+  "endMs": 86426.66666666666,
+  "timestampMs": 760,
+  "confidence": 0.999956
+ },
+ {
+  "text": "خ",
+  "startMs": 86426.66666666666,
+  "endMs": 86486.66666666666,
+  "timestampMs": 880,
+  "confidence": 0.999794
+ },
+ {
+  "text": "د",
+  "startMs": 86486.66666666666,
+  "endMs": 86566.66666666666,
+  "timestampMs": 980,
+  "confidence": 0.999832
+ },
+ {
+  "text": "ام",
+  "startMs": 86566.66666666666,
+  "endMs": 86766.66666666666,
+  "timestampMs": 1180,
+  "confidence": 0.999676
+ },
+ {
+  "text": " أ",
+  "startMs": 86766.66666666666,
+  "endMs": 87046.66666666666,
+  "timestampMs": 1860,
+  "confidence": 0.983868
+ },
+ {
+  "text": "ول",
+  "startMs": 87046.66666666666,
+  "endMs": 87626.66666666666,
+  "timestampMs": 2080,
+  "confidence": 0.999907
+ },
+ {
+  "text": "ا",
+  "startMs": 87626.66666666666,
+  "endMs": 87896.66666666666,
+  "timestampMs": 2240,
+  "confidence": 0.993496
+ },
+ {
+  "text": "ً",
+  "startMs": 87896.66666666666,
+  "endMs": 88186.66666666666,
+  "timestampMs": 2480,
+  "confidence": 0.810952
+ },
+ {
+  "text": "،",
+  "startMs": 88186.66666666666,
+  "endMs": 88446.66666666666,
+  "timestampMs": 2480,
+  "confidence": 0.522604
+ },
+ {
+  "text": " اس",
+  "startMs": 88446.66666666666,
+  "endMs": 88526.66666666666,
+  "timestampMs": 2800,
+  "confidence": 0.855748
+ },
+ {
+  "text": "ح",
+  "startMs": 88526.66666666666,
+  "endMs": 88546.66666666666,
+  "timestampMs": 2940,
+  "confidence": 0.999611
+ },
+ {
+  "text": "ب",
+  "startMs": 88546.66666666666,
+  "endMs": 88606.66666666666,
+  "timestampMs": 3040,
+  "confidence": 0.999457
+ },
+ {
+  "text": " م",
+  "startMs": 88606.66666666666,
+  "endMs": 88686.66666666666,
+  "timestampMs": 3160,
+  "confidence": 0.940773
+ },
+ {
+  "text": "سم",
+  "startMs": 88686.66666666666,
+  "endMs": 88846.66666666666,
+  "timestampMs": 3320,
+  "confidence": 0.990526
+ },
+ {
+  "text": "ار",
+  "startMs": 88846.66666666666,
+  "endMs": 88996.66666666666,
+  "timestampMs": 3500,
+  "confidence": 0.999386
+ },
+ {
+  "text": " الأ",
+  "startMs": 88996.66666666666,
+  "endMs": 89336.66666666666,
+  "timestampMs": 3660,
+  "confidence": 0.9985
+ },
+ {
+  "text": "م",
+  "startMs": 89336.66666666666,
+  "endMs": 89426.66666666666,
+  "timestampMs": 3800,
+  "confidence": 0.999777
+ },
+ {
+  "text": "ان",
+  "startMs": 89426.66666666666,
+  "endMs": 89546.66666666666,
+  "timestampMs": 3960,
+  "confidence": 0.999853
+ },
+ {
+  "text": "ث",
+  "startMs": 91686.66666666666,
+  "endMs": 91686.66666666666,
+  "timestampMs": 180,
+  "confidence": 0.986634
+ },
+ {
+  "text": "ان",
+  "startMs": 91686.66666666666,
+  "endMs": 91926.66666666666,
+  "timestampMs": 340,
+  "confidence": 0.999805
+ },
+ {
+  "text": "يا",
+  "startMs": 91926.66666666666,
+  "endMs": 92136.66666666666,
+  "timestampMs": 500,
+  "confidence": 0.996765
+ },
+ {
+  "text": "ً",
+  "startMs": 92136.66666666666,
+  "endMs": 92406.66666666666,
+  "timestampMs": 1060,
+  "confidence": 0.756398
+ },
+ {
+  "text": "،",
+  "startMs": 92406.66666666666,
+  "endMs": 92646.66666666666,
+  "timestampMs": 1120,
+  "confidence": 0.725301
+ },
+ {
+  "text": " وج",
+  "startMs": 92646.66666666666,
+  "endMs": 92646.66666666666,
+  "timestampMs": 1300,
+  "confidence": 0.924435
+ },
+ {
+  "text": "ه",
+  "startMs": 92646.66666666666,
+  "endMs": 92766.66666666666,
+  "timestampMs": 1440,
+  "confidence": 0.994177
+ },
+ {
+  "text": " الف",
+  "startMs": 92766.66666666666,
+  "endMs": 93196.66666666666,
+  "timestampMs": 1620,
+  "confidence": 0.998616
+ },
+ {
+  "text": "و",
+  "startMs": 93196.66666666666,
+  "endMs": 93246.66666666666,
+  "timestampMs": 1780,
+  "confidence": 0.992837
+ },
+ {
+  "text": "ه",
+  "startMs": 93246.66666666666,
+  "endMs": 93366.66666666666,
+  "timestampMs": 1940,
+  "confidence": 0.999296
+ },
+ {
+  "text": "ة",
+  "startMs": 93366.66666666666,
+  "endMs": 93486.66666666666,
+  "timestampMs": 2100,
+  "confidence": 0.99752
+ },
+ {
+  "text": " إلى",
+  "startMs": 93486.66666666666,
+  "endMs": 93846.66666666666,
+  "timestampMs": 2340,
+  "confidence": 0.998843
+ },
+ {
+  "text": " ق",
+  "startMs": 93846.66666666666,
+  "endMs": 93966.66666666666,
+  "timestampMs": 2560,
+  "confidence": 0.999704
+ },
+ {
+  "text": "ا",
+  "startMs": 93966.66666666666,
+  "endMs": 94086.66666666666,
+  "timestampMs": 2680,
+  "confidence": 0.999907
+ },
+ {
+  "text": "عد",
+  "startMs": 94086.66666666666,
+  "endMs": 94326.66666666666,
+  "timestampMs": 2800,
+  "confidence": 0.999918
+ },
+ {
+  "text": "ة",
+  "startMs": 94326.66666666666,
+  "endMs": 94516.66666666666,
+  "timestampMs": 2960,
+  "confidence": 0.999989
+ },
+ {
+  "text": " الله",
+  "startMs": 94516.66666666666,
+  "endMs": 94936.66666666666,
+  "timestampMs": 3200,
+  "confidence": 0.989714
+ },
+ {
+  "text": "ب",
+  "startMs": 94936.66666666666,
+  "endMs": 95046.66666666666,
+  "timestampMs": 3400,
+  "confidence": 0.998511
+ },
+ {
+  "text": " من",
+  "startMs": 95046.66666666666,
+  "endMs": 95286.66666666666,
+  "timestampMs": 3580,
+  "confidence": 0.998567
+ },
+ {
+  "text": " مس",
+  "startMs": 95286.66666666666,
+  "endMs": 95526.66666666666,
+  "timestampMs": 3860,
+  "confidence": 0.999687
+ },
+ {
+  "text": "اف",
+  "startMs": 95526.66666666666,
+  "endMs": 95766.66666666666,
+  "timestampMs": 4060,
+  "confidence": 0.999962
+ },
+ {
+  "text": "ة",
+  "startMs": 95766.66666666666,
+  "endMs": 95916.66666666666,
+  "timestampMs": 4220,
+  "confidence": 0.999981
+ },
+ {
+  "text": " آ",
+  "startMs": 95916.66666666666,
+  "endMs": 96006.66666666666,
+  "timestampMs": 4460,
+  "confidence": 0.999472
+ },
+ {
+  "text": "من",
+  "startMs": 96006.66666666666,
+  "endMs": 96236.66666666666,
+  "timestampMs": 4660,
+  "confidence": 0.999647
+ },
+ {
+  "text": "ة",
+  "startMs": 96236.66666666666,
+  "endMs": 96796.66666666666,
+  "timestampMs": 4800,
+  "confidence": 0.999962
+ },
+ {
+  "text": "،",
+  "startMs": 96796.66666666666,
+  "endMs": 96806.66666666666,
+  "timestampMs": 5020,
+  "confidence": 0.729038
+ },
+ {
+  "text": " و",
+  "startMs": 96806.66666666666,
+  "endMs": 96896.66666666666,
+  "timestampMs": 5300,
+  "confidence": 0.671155
+ },
+ {
+  "text": "اج",
+  "startMs": 96896.66666666666,
+  "endMs": 97066.66666666666,
+  "timestampMs": 5440,
+  "confidence": 0.999182
+ },
+ {
+  "text": "عل",
+  "startMs": 97066.66666666666,
+  "endMs": 97266.66666666666,
+  "timestampMs": 5600,
+  "confidence": 0.999336
+ },
+ {
+  "text": " ط",
+  "startMs": 97266.66666666666,
+  "endMs": 97326.66666666666,
+  "timestampMs": 5760,
+  "confidence": 0.999371
+ },
+ {
+  "text": "ري",
+  "startMs": 97326.66666666666,
+  "endMs": 97556.66666666666,
+  "timestampMs": 5880,
+  "confidence": 0.999966
+ },
+ {
+  "text": "ق",
+  "startMs": 97556.66666666666,
+  "endMs": 97576.66666666666,
+  "timestampMs": 6000,
+  "confidence": 0.99887
+ },
+ {
+  "text": " الخ",
+  "startMs": 97576.66666666666,
+  "endMs": 97836.66666666666,
+  "timestampMs": 6200,
+  "confidence": 0.999333
+ },
+ {
+  "text": "ر",
+  "startMs": 97836.66666666666,
+  "endMs": 97916.66666666666,
+  "timestampMs": 6340,
+  "confidence": 0.99979
+ },
+ {
+  "text": "وج",
+  "startMs": 97916.66666666666,
+  "endMs": 98086.66666666666,
+  "timestampMs": 6480,
+  "confidence": 0.999987
+ },
+ {
+  "text": " خ",
+  "startMs": 98086.66666666666,
+  "endMs": 98166.66666666666,
+  "timestampMs": 6660,
+  "confidence": 0.999939
+ },
+ {
+  "text": "لف",
+  "startMs": 98166.66666666666,
+  "endMs": 98396.66666666666,
+  "timestampMs": 6820,
+  "confidence": 0.999647
+ },
+ {
+  "text": "ك",
+  "startMs": 98396.66666666666,
+  "endMs": 98416.66666666666,
+  "timestampMs": 7060,
+  "confidence": 0.999956
+ },
+ {
+  "text": ".",
+  "startMs": 98416.66666666666,
+  "endMs": 98646.66666666666,
+  "timestampMs": 7060,
+  "confidence": 0.725142
+ },
+ {
+  "text": "ث",
+  "startMs": 99666.66666666666,
+  "endMs": 99736.66666666666,
+  "timestampMs": 200,
+  "confidence": 0.968916
+ },
+ {
+  "text": "ال",
+  "startMs": 99736.66666666666,
+  "endMs": 100076.66666666666,
+  "timestampMs": 300,
+  "confidence": 0.999784
+ },
+ {
+  "text": "ث",
+  "startMs": 100076.66666666666,
+  "endMs": 100416.66666666666,
+  "timestampMs": 440,
+  "confidence": 0.999903
+ },
+ {
+  "text": "ا",
+  "startMs": 100416.66666666666,
+  "endMs": 100606.66666666666,
+  "timestampMs": 620,
+  "confidence": 0.954006
+ },
+ {
+  "text": "ً",
+  "startMs": 100606.66666666666,
+  "endMs": 100636.66666666666,
+  "timestampMs": 860,
+  "confidence": 0.577796
+ },
+ {
+  "text": "،",
+  "startMs": 100636.66666666666,
+  "endMs": 100706.66666666666,
+  "timestampMs": 1080,
+  "confidence": 0.499312
+ },
+ {
+  "text": " ا",
+  "startMs": 100706.66666666666,
+  "endMs": 100806.66666666666,
+  "timestampMs": 1140,
+  "confidence": 0.96658
+ },
+ {
+  "text": "ض",
+  "startMs": 100806.66666666666,
+  "endMs": 100906.66666666666,
+  "timestampMs": 1240,
+  "confidence": 0.999828
+ },
+ {
+  "text": "غ",
+  "startMs": 100906.66666666666,
+  "endMs": 101006.66666666666,
+  "timestampMs": 1340,
+  "confidence": 0.999754
+ },
+ {
+  "text": "ط",
+  "startMs": 101006.66666666666,
+  "endMs": 101106.66666666666,
+  "timestampMs": 1460,
+  "confidence": 0.999859
+ },
+ {
+  "text": " الم",
+  "startMs": 101106.66666666666,
+  "endMs": 101416.66666666666,
+  "timestampMs": 1660,
+  "confidence": 0.996774
+ },
+ {
+  "text": "ق",
+  "startMs": 101416.66666666666,
+  "endMs": 101516.66666666666,
+  "timestampMs": 1800,
+  "confidence": 0.998898
+ },
+ {
+  "text": "ب",
+  "startMs": 101516.66666666666,
+  "endMs": 101616.66666666666,
+  "timestampMs": 1900,
+  "confidence": 0.999691
+ },
+ {
+  "text": "ض",
+  "startMs": 101616.66666666666,
+  "endMs": 101716.66666666666,
+  "timestampMs": 2020,
+  "confidence": 0.999811
+ },
+ {
+  "text": " ب",
+  "startMs": 101716.66666666666,
+  "endMs": 101856.66666666666,
+  "timestampMs": 2180,
+  "confidence": 0.895791
+ },
+ {
+  "text": "ث",
+  "startMs": 101856.66666666666,
+  "endMs": 101916.66666666666,
+  "timestampMs": 2340,
+  "confidence": 0.996537
+ },
+ {
+  "text": "ب",
+  "startMs": 101916.66666666666,
+  "endMs": 102016.66666666666,
+  "timestampMs": 2460,
+  "confidence": 0.999592
+ },
+ {
+  "text": "ات",
+  "startMs": 102016.66666666666,
+  "endMs": 102276.66666666666,
+  "timestampMs": 2720,
+  "confidence": 0.99666
+ },
+ {
+  "text": ".",
+  "startMs": 102276.66666666666,
+  "endMs": 102306.66666666666,
+  "timestampMs": 2720,
+  "confidence": 0.671448
+ },
+ {
+  "text": "ر",
+  "startMs": 105606.66666666666,
+  "endMs": 105696.66666666666,
+  "timestampMs": 180,
+  "confidence": 0.97433
+ },
+ {
+  "text": "اب",
+  "startMs": 105696.66666666666,
+  "endMs": 105956.66666666666,
+  "timestampMs": 320,
+  "confidence": 0.999624
+ },
+ {
+  "text": "ع",
+  "startMs": 105956.66666666666,
+  "endMs": 106096.66666666666,
+  "timestampMs": 440,
+  "confidence": 0.998527
+ },
+ {
+  "text": "ا",
+  "startMs": 106096.66666666666,
+  "endMs": 106356.66666666666,
+  "timestampMs": 600,
+  "confidence": 0.981847
+ },
+ {
+  "text": " ح",
+  "startMs": 106356.66666666666,
+  "endMs": 106626.66666666666,
+  "timestampMs": 1140,
+  "confidence": 0.318366
+ },
+ {
+  "text": "رك",
+  "startMs": 106626.66666666666,
+  "endMs": 106686.66666666666,
+  "timestampMs": 1420,
+  "confidence": 0.990936
+ },
+ {
+  "text": " الف",
+  "startMs": 106686.66666666666,
+  "endMs": 107026.66666666666,
+  "timestampMs": 1640,
+  "confidence": 0.998011
+ },
+ {
+  "text": "و",
+  "startMs": 107026.66666666666,
+  "endMs": 107196.66666666666,
+  "timestampMs": 1800,
+  "confidence": 0.99141
+ },
+ {
+  "text": "ه",
+  "startMs": 107196.66666666666,
+  "endMs": 107286.66666666666,
+  "timestampMs": 1940,
+  "confidence": 0.998833
+ },
+ {
+  "text": "ة",
+  "startMs": 107286.66666666666,
+  "endMs": 107416.66666666666,
+  "timestampMs": 2060,
+  "confidence": 0.997122
+ },
+ {
+  "text": " ي",
+  "startMs": 107416.66666666666,
+  "endMs": 107616.66666666666,
+  "timestampMs": 2220,
+  "confidence": 0.998011
+ },
+ {
+  "text": "م",
+  "startMs": 107616.66666666666,
+  "endMs": 107676.66666666666,
+  "timestampMs": 2360,
+  "confidence": 0.999918
+ },
+ {
+  "text": "ي",
+  "startMs": 107676.66666666666,
+  "endMs": 107806.66666666666,
+  "timestampMs": 2440,
+  "confidence": 0.992964
+ },
+ {
+  "text": "نا",
+  "startMs": 107806.66666666666,
+  "endMs": 108076.66666666666,
+  "timestampMs": 2580,
+  "confidence": 0.99717
+ },
+ {
+  "text": " و",
+  "startMs": 108076.66666666666,
+  "endMs": 108196.66666666666,
+  "timestampMs": 2760,
+  "confidence": 0.898728
+ },
+ {
+  "text": "ي",
+  "startMs": 108196.66666666666,
+  "endMs": 108336.66666666666,
+  "timestampMs": 2860,
+  "confidence": 0.995752
+ },
+ {
+  "text": "س",
+  "startMs": 108336.66666666666,
+  "endMs": 108546.66666666666,
+  "timestampMs": 3020,
+  "confidence": 0.999899
+ },
+ {
+  "text": "ار",
+  "startMs": 108546.66666666666,
+  "endMs": 108736.66666666666,
+  "timestampMs": 3200,
+  "confidence": 0.999733
+ },
+ {
+  "text": "ا",
+  "startMs": 108736.66666666666,
+  "endMs": 109056.66666666666,
+  "timestampMs": 3320,
+  "confidence": 0.999548
+ },
+ {
+  "text": " ح",
+  "startMs": 109056.66666666666,
+  "endMs": 109056.66666666666,
+  "timestampMs": 3620,
+  "confidence": 0.980941
+ },
+ {
+  "text": "تى",
+  "startMs": 109056.66666666666,
+  "endMs": 109386.66666666666,
+  "timestampMs": 3880,
+  "confidence": 0.999508
+ },
+ {
+  "text": " ي",
+  "startMs": 109386.66666666666,
+  "endMs": 109396.66666666666,
+  "timestampMs": 4060,
+  "confidence": 0.99967
+ },
+ {
+  "text": "ن",
+  "startMs": 109396.66666666666,
+  "endMs": 109506.66666666666,
+  "timestampMs": 4140,
+  "confidence": 0.996947
+ },
+ {
+  "text": "ط",
+  "startMs": 109506.66666666666,
+  "endMs": 109616.66666666666,
+  "timestampMs": 4240,
+  "confidence": 0.999903
+ },
+ {
+  "text": "ف",
+  "startMs": 109616.66666666666,
+  "endMs": 109776.66666666666,
+  "timestampMs": 4380,
+  "confidence": 0.955728
+ },
+ {
+  "text": "ئ",
+  "startMs": 109776.66666666666,
+  "endMs": 109836.66666666666,
+  "timestampMs": 4460,
+  "confidence": 0.996109
+ },
+ {
+  "text": " الح",
+  "startMs": 109836.66666666666,
+  "endMs": 110176.66666666666,
+  "timestampMs": 4640,
+  "confidence": 0.999327
+ },
+ {
+  "text": "ري",
+  "startMs": 110176.66666666666,
+  "endMs": 110416.66666666666,
+  "timestampMs": 4800,
+  "confidence": 0.999847
+ },
+ {
+  "text": "ق",
+  "startMs": 110416.66666666666,
+  "endMs": 110556.66666666666,
+  "timestampMs": 5000,
+  "confidence": 0.999937
+ },
+ {
+  "text": " ث",
+  "startMs": 110556.66666666666,
+  "endMs": 110936.66666666666,
+  "timestampMs": 5440,
+  "confidence": 0.682232
+ },
+ {
+  "text": "م",
+  "startMs": 110936.66666666666,
+  "endMs": 110966.66666666666,
+  "timestampMs": 5560,
+  "confidence": 0.999886
+ },
+ {
+  "text": " ر",
+  "startMs": 110966.66666666666,
+  "endMs": 111116.66666666666,
+  "timestampMs": 5740,
+  "confidence": 0.98907
+ },
+ {
+  "text": "ا",
+  "startMs": 111116.66666666666,
+  "endMs": 111286.66666666666,
+  "timestampMs": 5820,
+  "confidence": 0.999817
+ },
+ {
+  "text": "ق",
+  "startMs": 111286.66666666666,
+  "endMs": 111456.66666666666,
+  "timestampMs": 5900,
+  "confidence": 0.999809
+ },
+ {
+  "text": "ب",
+  "startMs": 111456.66666666666,
+  "endMs": 111616.66666666666,
+  "timestampMs": 6040,
+  "confidence": 0.999222
+ },
+ {
+  "text": "ه",
+  "startMs": 111616.66666666666,
+  "endMs": 111846.66666666666,
+  "timestampMs": 6180,
+  "confidence": 0.997881
+ },
+ {
+  "text": "الخ",
+  "startMs": 112750,
+  "endMs": 112990,
+  "timestampMs": 260,
+  "confidence": 0.997754
+ },
+ {
+  "text": "ط",
+  "startMs": 112990,
+  "endMs": 113080,
+  "timestampMs": 400,
+  "confidence": 0.999943
+ },
+ {
+  "text": "أ",
+  "startMs": 113080,
+  "endMs": 113170,
+  "timestampMs": 480,
+  "confidence": 0.998872
+ },
+ {
+  "text": " الش",
+  "startMs": 113170,
+  "endMs": 113460,
+  "timestampMs": 700,
+  "confidence": 0.999458
+ },
+ {
+  "text": "ائ",
+  "startMs": 113460,
+  "endMs": 113650,
+  "timestampMs": 920,
+  "confidence": 0.999056
+ },
+ {
+  "text": "ع",
+  "startMs": 113650,
+  "endMs": 113750,
+  "timestampMs": 1080,
+  "confidence": 0.999969
+ },
+ {
+  "text": " هو",
+  "startMs": 113750,
+  "endMs": 114010,
+  "timestampMs": 1400,
+  "confidence": 0.990135
+ },
+ {
+  "text": " است",
+  "startMs": 114010,
+  "endMs": 114290,
+  "timestampMs": 1600,
+  "confidence": 0.998487
+ },
+ {
+  "text": "خ",
+  "startMs": 114290,
+  "endMs": 114310,
+  "timestampMs": 1720,
+  "confidence": 0.99984
+ },
+ {
+  "text": "د",
+  "startMs": 114310,
+  "endMs": 114400,
+  "timestampMs": 1820,
+  "confidence": 0.999346
+ },
+ {
+  "text": "ام",
+  "startMs": 114400,
+  "endMs": 114590,
+  "timestampMs": 1980,
+  "confidence": 0.999949
+ },
+ {
+  "text": " الم",
+  "startMs": 114590,
+  "endMs": 114880,
+  "timestampMs": 2220,
+  "confidence": 0.99968
+ },
+ {
+  "text": "اء",
+  "startMs": 114880,
+  "endMs": 115140,
+  "timestampMs": 2360,
+  "confidence": 0.999962
+ },
+ {
+  "text": " على",
+  "startMs": 115140,
+  "endMs": 115360,
+  "timestampMs": 2620,
+  "confidence": 0.997603
+ },
+ {
+  "text": " مع",
+  "startMs": 115360,
+  "endMs": 115550,
+  "timestampMs": 2840,
+  "confidence": 0.994078
+ },
+ {
+  "text": "دة",
+  "startMs": 115550,
+  "endMs": 115770,
+  "timestampMs": 3040,
+  "confidence": 0.989742
+ },
+ {
+  "text": " ك",
+  "startMs": 115770,
+  "endMs": 115830,
+  "timestampMs": 3260,
+  "confidence": 0.996858
+ },
+ {
+  "text": "ه",
+  "startMs": 115830,
+  "endMs": 115930,
+  "timestampMs": 3340,
+  "confidence": 0.99987
+ },
+ {
+  "text": "رب",
+  "startMs": 115930,
+  "endMs": 116110,
+  "timestampMs": 3520,
+  "confidence": 0.999861
+ },
+ {
+  "text": "ائ",
+  "startMs": 116110,
+  "endMs": 116300,
+  "timestampMs": 3680,
+  "confidence": 0.999481
+ },
+ {
+  "text": "ية",
+  "startMs": 116300,
+  "endMs": 116490,
+  "timestampMs": 3920,
+  "confidence": 0.999945
+ },
+ {
+  "text": " ت",
+  "startMs": 116490,
+  "endMs": 116580,
+  "timestampMs": 4120,
+  "confidence": 0.997799
+ },
+ {
+  "text": "حت",
+  "startMs": 116580,
+  "endMs": 116770,
+  "timestampMs": 4280,
+  "confidence": 0.999941
+ },
+ {
+  "text": " التي",
+  "startMs": 116770,
+  "endMs": 117160,
+  "timestampMs": 4560,
+  "confidence": 0.994529
+ },
+ {
+  "text": "ار",
+  "startMs": 117160,
+  "endMs": 117520,
+  "timestampMs": 4800,
+  "confidence": 0.999053
+ },
+ {
+  "text": " الت",
+  "startMs": 117520,
+  "endMs": 117940,
+  "timestampMs": 5540,
+  "confidence": 0.999096
+ },
+ {
+  "text": "ص",
+  "startMs": 117940,
+  "endMs": 118220,
+  "timestampMs": 5700,
+  "confidence": 0.999977
+ },
+ {
+  "text": "رف",
+  "startMs": 118220,
+  "endMs": 118360,
+  "timestampMs": 5880,
+  "confidence": 0.999539
+ },
+ {
+  "text": " الص",
+  "startMs": 118360,
+  "endMs": 118830,
+  "timestampMs": 6080,
+  "confidence": 0.998892
+ },
+ {
+  "text": "ح",
+  "startMs": 118830,
+  "endMs": 118920,
+  "timestampMs": 6220,
+  "confidence": 0.999975
+ },
+ {
+  "text": "ي",
+  "startMs": 118920,
+  "endMs": 119110,
+  "timestampMs": 6320,
+  "confidence": 0.999926
+ },
+ {
+  "text": "ح",
+  "startMs": 119110,
+  "endMs": 119220,
+  "timestampMs": 6480,
+  "confidence": 0.999943
+ },
+ {
+  "text": " ط",
+  "startMs": 119220,
+  "endMs": 119320,
+  "timestampMs": 6940,
+  "confidence": 0.74975
+ },
+ {
+  "text": "ف",
+  "startMs": 119320,
+  "endMs": 119420,
+  "timestampMs": 7140,
+  "confidence": 0.999466
+ },
+ {
+  "text": "ا",
+  "startMs": 119420,
+  "endMs": 119520,
+  "timestampMs": 7260,
+  "confidence": 0.998746
+ },
+ {
+  "text": "ية",
+  "startMs": 119520,
+  "endMs": 119720,
+  "timestampMs": 7400,
+  "confidence": 0.997478
+ },
+ {
+  "text": " ث",
+  "startMs": 119720,
+  "endMs": 119820,
+  "timestampMs": 7580,
+  "confidence": 0.991787
+ },
+ {
+  "text": "ان",
+  "startMs": 119820,
+  "endMs": 120020,
+  "timestampMs": 7740,
+  "confidence": 0.999804
+ },
+ {
+  "text": "ي",
+  "startMs": 120020,
+  "endMs": 120120,
+  "timestampMs": 7800,
+  "confidence": 0.996187
+ },
+ {
+  "text": " أ",
+  "startMs": 120120,
+  "endMs": 120220,
+  "timestampMs": 7840,
+  "confidence": 0.949892
+ },
+ {
+  "text": "ك",
+  "startMs": 120220,
+  "endMs": 120320,
+  "timestampMs": 7940,
+  "confidence": 0.998835
+ },
+ {
+  "text": "س",
+  "startMs": 120320,
+  "endMs": 120420,
+  "timestampMs": 8000,
+  "confidence": 0.999561
+ },
+ {
+  "text": "يد",
+  "startMs": 120420,
+  "endMs": 120620,
+  "timestampMs": 8100,
+  "confidence": 0.999409
+ },
+ {
+  "text": " الك",
+  "startMs": 120620,
+  "endMs": 120920,
+  "timestampMs": 8300,
+  "confidence": 0.999844
+ },
+ {
+  "text": "رب",
+  "startMs": 120920,
+  "endMs": 121120,
+  "timestampMs": 8480,
+  "confidence": 0.998251
+ },
+ {
+  "text": "ون",
+  "startMs": 121120,
+  "endMs": 121320,
+  "timestampMs": 8700,
+  "confidence": 0.999832
+ },
+ {
+  "text": " أو",
+  "startMs": 121320,
+  "endMs": 121590,
+  "timestampMs": 9040,
+  "confidence": 0.999462
+ },
+ {
+  "text": " الب",
+  "startMs": 121590,
+  "endMs": 121820,
+  "timestampMs": 9260,
+  "confidence": 0.999889
+ },
+ {
+  "text": "ود",
+  "startMs": 121820,
+  "endMs": 122020,
+  "timestampMs": 9420,
+  "confidence": 0.999731
+ },
+ {
+  "text": "رة",
+  "startMs": 122020,
+  "endMs": 122300,
+  "timestampMs": 9580,
+  "confidence": 0.998515
+ },
+ {
+  "text": "س",
+  "startMs": 123840,
+  "endMs": 123840,
+  "timestampMs": 180,
+  "confidence": 0.964051
+ },
+ {
+  "text": "ؤ",
+  "startMs": 123840,
+  "endMs": 123970,
+  "timestampMs": 300,
+  "confidence": 0.994721
+ },
+ {
+  "text": "ال",
+  "startMs": 123970,
+  "endMs": 124300,
+  "timestampMs": 540,
+  "confidence": 0.99996
+ },
+ {
+  "text": "،",
+  "startMs": 124300,
+  "endMs": 124370,
+  "timestampMs": 720,
+  "confidence": 0.541212
+ },
+ {
+  "text": " ح",
+  "startMs": 124370,
+  "endMs": 124720,
+  "timestampMs": 1100,
+  "confidence": 0.98982
+ },
+ {
+  "text": "ري",
+  "startMs": 124720,
+  "endMs": 124780,
+  "timestampMs": 1260,
+  "confidence": 0.999784
+ },
+ {
+  "text": "ق",
+  "startMs": 124780,
+  "endMs": 124860,
+  "timestampMs": 1420,
+  "confidence": 0.999931
+ },
+ {
+  "text": " في",
+  "startMs": 124860,
+  "endMs": 125100,
+  "timestampMs": 1660,
+  "confidence": 0.976749
+ },
+ {
+  "text": " لو",
+  "startMs": 125100,
+  "endMs": 125340,
+  "timestampMs": 1880,
+  "confidence": 0.998748
+ },
+ {
+  "text": "ح",
+  "startMs": 125340,
+  "endMs": 125460,
+  "timestampMs": 2020,
+  "confidence": 0.99963
+ },
+ {
+  "text": "ة",
+  "startMs": 125460,
+  "endMs": 125580,
+  "timestampMs": 2120,
+  "confidence": 0.999981
+ },
+ {
+  "text": " ك",
+  "startMs": 125580,
+  "endMs": 125700,
+  "timestampMs": 2320,
+  "confidence": 0.99481
+ },
+ {
+  "text": "ه",
+  "startMs": 125700,
+  "endMs": 125820,
+  "timestampMs": 2420,
+  "confidence": 0.999798
+ },
+ {
+  "text": "رب",
+  "startMs": 125820,
+  "endMs": 126060,
+  "timestampMs": 2580,
+  "confidence": 0.999832
+ },
+ {
+  "text": "ائ",
+  "startMs": 126060,
+  "endMs": 126300,
+  "timestampMs": 2740,
+  "confidence": 0.99964
+ },
+ {
+  "text": "ية",
+  "startMs": 126300,
+  "endMs": 126540,
+  "timestampMs": 3020,
+  "confidence": 0.999861
+ },
+ {
+  "text": " ت",
+  "startMs": 126540,
+  "endMs": 126660,
+  "timestampMs": 3280,
+  "confidence": 0.998072
+ },
+ {
+  "text": "حت",
+  "startMs": 126660,
+  "endMs": 126930,
+  "timestampMs": 3440,
+  "confidence": 0.999924
+ },
+ {
+  "text": " التي",
+  "startMs": 126930,
+  "endMs": 127390,
+  "timestampMs": 3720,
+  "confidence": 0.993951
+ },
+ {
+  "text": "ار",
+  "startMs": 127390,
+  "endMs": 128220,
+  "timestampMs": 4000,
+  "confidence": 0.993508
+ },
+ {
+  "text": "؟",
+  "startMs": 128220,
+  "endMs": 128240,
+  "timestampMs": 4220,
+  "confidence": 0.575981
+ },
+ {
+  "text": " أي",
+  "startMs": 128240,
+  "endMs": 128460,
+  "timestampMs": 4640,
+  "confidence": 0.601373
+ },
+ {
+  "text": " ط",
+  "startMs": 128460,
+  "endMs": 128660,
+  "timestampMs": 4800,
+  "confidence": 0.998759
+ },
+ {
+  "text": "ف",
+  "startMs": 128660,
+  "endMs": 128680,
+  "timestampMs": 4980,
+  "confidence": 0.999649
+ },
+ {
+  "text": "ا",
+  "startMs": 128680,
+  "endMs": 128770,
+  "timestampMs": 5100,
+  "confidence": 0.999361
+ },
+ {
+  "text": "ية",
+  "startMs": 128770,
+  "endMs": 128990,
+  "timestampMs": 5240,
+  "confidence": 0.999266
+ },
+ {
+  "text": " ت",
+  "startMs": 128990,
+  "endMs": 129110,
+  "timestampMs": 5460,
+  "confidence": 0.999192
+ },
+ {
+  "text": "خت",
+  "startMs": 129110,
+  "endMs": 129310,
+  "timestampMs": 5560,
+  "confidence": 0.999796
+ },
+ {
+  "text": "ار",
+  "startMs": 129310,
+  "endMs": 129520,
+  "timestampMs": 5860,
+  "confidence": 0.999926
+ },
+ {
+  "text": "؟",
+  "startMs": 129520,
+  "endMs": 129700,
+  "timestampMs": 5980,
+  "confidence": 0.994712
+ },
+ {
+  "text": "ت",
+  "startMs": 135800,
+  "endMs": 135840,
+  "timestampMs": 140,
+  "confidence": 0.964711
+ },
+ {
+  "text": "ذ",
+  "startMs": 135840,
+  "endMs": 135980,
+  "timestampMs": 260,
+  "confidence": 0.999176
+ },
+ {
+  "text": "كر",
+  "startMs": 135980,
+  "endMs": 136400,
+  "timestampMs": 560,
+  "confidence": 0.999354
+ },
+ {
+  "text": " ا",
+  "startMs": 136400,
+  "endMs": 136400,
+  "timestampMs": 1160,
+  "confidence": 0.410959
+ },
+ {
+  "text": "ع",
+  "startMs": 136400,
+  "endMs": 136770,
+  "timestampMs": 1260,
+  "confidence": 0.999958
+ },
+ {
+  "text": "رف",
+  "startMs": 136770,
+  "endMs": 136770,
+  "timestampMs": 1420,
+  "confidence": 0.999918
+ },
+ {
+  "text": " ص",
+  "startMs": 136770,
+  "endMs": 136890,
+  "timestampMs": 1580,
+  "confidence": 0.999314
+ },
+ {
+  "text": "ن",
+  "startMs": 136890,
+  "endMs": 137010,
+  "timestampMs": 1660,
+  "confidence": 0.99575
+ },
+ {
+  "text": "ف",
+  "startMs": 137010,
+  "endMs": 137150,
+  "timestampMs": 1760,
+  "confidence": 0.999933
+ },
+ {
+  "text": " الح",
+  "startMs": 137150,
+  "endMs": 137510,
+  "timestampMs": 1940,
+  "confidence": 0.998123
+ },
+ {
+  "text": "ري",
+  "startMs": 137510,
+  "endMs": 137760,
+  "timestampMs": 2080,
+  "confidence": 0.999661
+ },
+ {
+  "text": "ق",
+  "startMs": 137760,
+  "endMs": 137900,
+  "timestampMs": 2220,
+  "confidence": 0.998618
+ },
+ {
+  "text": " أ",
+  "startMs": 137900,
+  "endMs": 138000,
+  "timestampMs": 2380,
+  "confidence": 0.891791
+ },
+ {
+  "text": "ول",
+  "startMs": 138000,
+  "endMs": 138250,
+  "timestampMs": 2600,
+  "confidence": 0.999935
+ },
+ {
+  "text": "ا",
+  "startMs": 138250,
+  "endMs": 138760,
+  "timestampMs": 2720,
+  "confidence": 0.998329
+ },
+ {
+  "text": " ولا",
+  "startMs": 138760,
+  "endMs": 138790,
+  "timestampMs": 3300,
+  "confidence": 0.748927
+ },
+ {
+  "text": " م",
+  "startMs": 138790,
+  "endMs": 138890,
+  "timestampMs": 3520,
+  "confidence": 0.98568
+ },
+ {
+  "text": "اء",
+  "startMs": 138890,
+  "endMs": 139090,
+  "timestampMs": 3660,
+  "confidence": 0.999945
+ },
+ {
+  "text": " على",
+  "startMs": 139090,
+  "endMs": 139380,
+  "timestampMs": 3880,
+  "confidence": 0.999512
+ },
+ {
+  "text": " الك",
+  "startMs": 139380,
+  "endMs": 139720,
+  "timestampMs": 4060,
+  "confidence": 0.999731
+ },
+ {
+  "text": "ه",
+  "startMs": 139720,
+  "endMs": 139810,
+  "timestampMs": 4140,
+  "confidence": 0.99992
+ },
+ {
+  "text": "رب",
+  "startMs": 139810,
+  "endMs": 140010,
+  "timestampMs": 4320,
+  "confidence": 0.999426
+ },
+ {
+  "text": "اء",
+  "startMs": 140010,
+  "endMs": 140230,
+  "timestampMs": 4500,
+  "confidence": 0.998298
+ },
+ {
+  "text": " و",
+  "startMs": 140230,
+  "endMs": 140440,
+  "timestampMs": 4880,
+  "confidence": 0.498616
+ },
+ {
+  "text": "إ",
+  "startMs": 140440,
+  "endMs": 140520,
+  "timestampMs": 5000,
+  "confidence": 0.975913
+ },
+ {
+  "text": "ذا",
+  "startMs": 140520,
+  "endMs": 140650,
+  "timestampMs": 5100,
+  "confidence": 0.999872
+ },
+ {
+  "text": " لم",
+  "startMs": 140650,
+  "endMs": 140860,
+  "timestampMs": 5300,
+  "confidence": 0.999098
+ },
+ {
+  "text": " ي",
+  "startMs": 140860,
+  "endMs": 140960,
+  "timestampMs": 5420,
+  "confidence": 0.999165
+ },
+ {
+  "text": "ن",
+  "startMs": 140960,
+  "endMs": 141060,
+  "timestampMs": 5460,
+  "confidence": 0.996004
+ },
+ {
+  "text": "ط",
+  "startMs": 141060,
+  "endMs": 141210,
+  "timestampMs": 5540,
+  "confidence": 0.999887
+ },
+ {
+  "text": "ف",
+  "startMs": 141210,
+  "endMs": 141260,
+  "timestampMs": 5660,
+  "confidence": 0.922657
+ },
+ {
+  "text": "ئ",
+  "startMs": 141260,
+  "endMs": 141360,
+  "timestampMs": 5720,
+  "confidence": 0.994531
+ },
+ {
+  "text": " الح",
+  "startMs": 141360,
+  "endMs": 141680,
+  "timestampMs": 5880,
+  "confidence": 0.999192
+ },
+ {
+  "text": "ري",
+  "startMs": 141680,
+  "endMs": 141920,
+  "timestampMs": 6060,
+  "confidence": 0.999975
+ },
+ {
+  "text": "ق",
+  "startMs": 141920,
+  "endMs": 141980,
+  "timestampMs": 6240,
+  "confidence": 0.999992
+ },
+ {
+  "text": " ف",
+  "startMs": 141980,
+  "endMs": 142270,
+  "timestampMs": 6600,
+  "confidence": 0.997763
+ },
+ {
+  "text": "ان",
+  "startMs": 142270,
+  "endMs": 142300,
+  "timestampMs": 6720,
+  "confidence": 0.99879
+ },
+ {
+  "text": "س",
+  "startMs": 142300,
+  "endMs": 142400,
+  "timestampMs": 6860,
+  "confidence": 0.999413
+ },
+ {
+  "text": "ح",
+  "startMs": 142400,
+  "endMs": 142530,
+  "timestampMs": 7000,
+  "confidence": 0.999628
+ },
+ {
+  "text": "ب",
+  "startMs": 142530,
+  "endMs": 142610,
+  "timestampMs": 7160,
+  "confidence": 0.999844
+ },
+ {
+  "text": " وأ",
+  "startMs": 142610,
+  "endMs": 142910,
+  "timestampMs": 7460,
+  "confidence": 0.989889
+ },
+ {
+  "text": "ط",
+  "startMs": 142910,
+  "endMs": 142910,
+  "timestampMs": 7620,
+  "confidence": 0.999643
+ },
+ {
+  "text": "ل",
+  "startMs": 142910,
+  "endMs": 143010,
+  "timestampMs": 7680,
+  "confidence": 0.999811
+ },
+ {
+  "text": "ق",
+  "startMs": 143010,
+  "endMs": 143150,
+  "timestampMs": 7780,
+  "confidence": 0.999907
+ },
+ {
+  "text": " الإ",
+  "startMs": 143150,
+  "endMs": 143480,
+  "timestampMs": 7920,
+  "confidence": 0.951052
+ },
+ {
+  "text": "ن",
+  "startMs": 143480,
+  "endMs": 143530,
+  "timestampMs": 8040,
+  "confidence": 0.998015
+ },
+ {
+  "text": "ذ",
+  "startMs": 143530,
+  "endMs": 143630,
+  "timestampMs": 8140,
+  "confidence": 0.99963
+ },
+ {
+  "text": "ار",
+  "startMs": 143630,
+  "endMs": 144020,
+  "timestampMs": 8300,
+  "confidence": 0.999956
+ }
+]

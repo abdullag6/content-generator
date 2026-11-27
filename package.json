@@ -1,0 +1,38 @@
+{
+  "name": "content-generator",
+  "version": "0.1.0",
+  "description": "قالب Remotion لفيديوهات تدريب السلامة في محطات توليد الكهرباء (Flat 2D، عربي RTL)",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "validate": "node scripts/validate-episode.mjs",
+    "render": "node scripts/render-episode.mjs",
+    "still": "node scripts/render-episode.mjs --still",
+    "lipsync": "node scripts/lipsync.mjs",
+    "captions": "node scripts/captions.mjs",
+    "setup:whisper": "node scripts/setup-whisper.mjs",
+    "lint": "tsc --noEmit",
+    "tts": "tools\\kokoro\\.venv\\Scripts\\python.exe scripts/kokoro_tts.py"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/captions": "4.0.529",
+    "@remotion/cli": "4.0.529",
+    "@remotion/google-fonts": "4.0.529",
+    "@remotion/install-whisper-cpp": "4.0.529",
+    "@remotion/media-utils": "4.0.529",
+    "@remotion/three": "4.0.529",
+    "@remotion/transitions": "4.0.529",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.529",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,2347 @@
+[
+ {
+  "text": "In",
+  "startMs": 70,
+  "endMs": 160,
+  "timestampMs": 160,
+  "confidence": 0.98293
+ },
+ {
+  "text": " this",
+  "startMs": 160,
+  "endMs": 480,
+  "timestampMs": 300,
+  "confidence": 0.998186
+ },
+ {
+  "text": " lesson",
+  "startMs": 480,
+  "endMs": 1130,
+  "timestampMs": 780,
+  "confidence": 0.998464
+ },
+ {
+  "text": ",",
+  "startMs": 1130,
+  "endMs": 1140,
+  "timestampMs": 1100,
+  "confidence": 0.789005
+ },
+ {
+  "text": " we",
+  "startMs": 1140,
+  "endMs": 1290,
+  "timestampMs": 1200,
+  "confidence": 0.991032
+ },
+ {
+  "text": " cover",
+  "startMs": 1290,
+  "endMs": 1700,
+  "timestampMs": 1400,
+  "confidence": 0.991004
+ },
+ {
+  "text": " the",
+  "startMs": 1700,
+  "endMs": 1940,
+  "timestampMs": 1640,
+  "confidence": 0.996487
+ },
+ {
+  "text": " classes",
+  "startMs": 1940,
+  "endMs": 2510,
+  "timestampMs": 1920,
+  "confidence": 0.992754
+ },
+ {
+  "text": " of",
+  "startMs": 2510,
+  "endMs": 2660,
+  "timestampMs": 2240,
+  "confidence": 0.996917
+ },
+ {
+  "text": " fire",
+  "startMs": 2660,
+  "endMs": 3200,
+  "timestampMs": 2560,
+  "confidence": 0.618097
+ },
+ {
+  "text": ",",
+  "startMs": 3200,
+  "endMs": 3280,
+  "timestampMs": 3200,
+  "confidence": 0.840816
+ },
+ {
+  "text": " the",
+  "startMs": 3280,
+  "endMs": 3380,
+  "timestampMs": 3320,
+  "confidence": 0.61565
+ },
+ {
+  "text": " right",
+  "startMs": 3380,
+  "endMs": 3680,
+  "timestampMs": 3520,
+  "confidence": 0.975686
+ },
+ {
+  "text": " extingu",
+  "startMs": 3680,
+  "endMs": 4100,
+  "timestampMs": 3960,
+  "confidence": 0.852881
+ },
+ {
+  "text": "isher",
+  "startMs": 4100,
+  "endMs": 4390,
+  "timestampMs": 4320,
+  "confidence": 0.997866
+ },
+ {
+  "text": " for",
+  "startMs": 4390,
+  "endMs": 4640,
+  "timestampMs": 4500,
+  "confidence": 0.96927
+ },
+ {
+  "text": " each",
+  "startMs": 4640,
+  "endMs": 4800,
+  "timestampMs": 4720,
+  "confidence": 0.980711
+ },
+ {
+  "text": " class",
+  "startMs": 4800,
+  "endMs": 5360,
+  "timestampMs": 5120,
+  "confidence": 0.978276
+ },
+ {
+  "text": " and",
+  "startMs": 5360,
+  "endMs": 5520,
+  "timestampMs": 5500,
+  "confidence": 0.524205
+ },
+ {
+  "text": " how",
+  "startMs": 5520,
+  "endMs": 5680,
+  "timestampMs": 5680,
+  "confidence": 0.715791
+ },
+ {
+  "text": " to",
+  "startMs": 5680,
+  "endMs": 5880,
+  "timestampMs": 5880,
+  "confidence": 0.974451
+ },
+ {
+  "text": " use",
+  "startMs": 5880,
+  "endMs": 6180,
+  "timestampMs": 6180,
+  "confidence": 0.996386
+ },
+ {
+  "text": " it",
+  "startMs": 6180,
+  "endMs": 6500,
+  "timestampMs": 6340,
+  "confidence": 0.999306
+ },
+ {
+  "text": ".",
+  "startMs": 6500,
+  "endMs": 6500,
+  "timestampMs": 6480,
+  "confidence": 0.950728
+ },
+ {
+  "text": "Fires",
+  "startMs": 7463.333333333333,
+  "endMs": 7783.333333333333,
+  "timestampMs": 320,
+  "confidence": 0.613338
+ },
+ {
+  "text": " are",
+  "startMs": 7783.333333333333,
+  "endMs": 8053.333333333333,
+  "timestampMs": 660,
+  "confidence": 0.998527
+ },
+ {
+  "text": " grouped",
+  "startMs": 8053.333333333333,
+  "endMs": 8743.333333333332,
+  "timestampMs": 920,
+  "confidence": 0.998934
+ },
+ {
+  "text": " into",
+  "startMs": 8743.333333333332,
+  "endMs": 9073.333333333332,
+  "timestampMs": 1200,
+  "confidence": 0.996683
+ },
+ {
+  "text": " five",
+  "startMs": 9073.333333333332,
+  "endMs": 9403.333333333332,
+  "timestampMs": 1580,
+  "confidence": 0.822945
+ },
+ {
+  "text": " classes",
+  "startMs": 9403.333333333332,
+  "endMs": 10073.333333333332,
+  "timestampMs": 2140,
+  "confidence": 0.996727
+ },
+ {
+  "text": ".",
+  "startMs": 10073.333333333332,
+  "endMs": 10073.333333333332,
+  "timestampMs": 2700,
+  "confidence": 0.892881
+ },
+ {
+  "text": " Class",
+  "startMs": 10073.333333333332,
+  "endMs": 10483.333333333332,
+  "timestampMs": 2920,
+  "confidence": 0.975485
+ },
+ {
+  "text": " A",
+  "startMs": 10483.333333333332,
+  "endMs": 10563.333333333332,
+  "timestampMs": 3260,
+  "confidence": 0.959988
+ },
+ {
+  "text": " is",
+  "startMs": 10563.333333333332,
+  "endMs": 10723.333333333332,
+  "timestampMs": 3380,
+  "confidence": 0.995896
+ },
+ {
+  "text": " ordinary",
+  "startMs": 10723.333333333332,
+  "endMs": 11483.333333333332,
+  "timestampMs": 3800,
+  "confidence": 0.986216
+ },
+ {
+  "text": " combust",
+  "startMs": 11483.333333333332,
+  "endMs": 11973.333333333332,
+  "timestampMs": 4300,
+  "confidence": 0.996108
+ },
+ {
+  "text": "ibles",
+  "startMs": 11973.333333333332,
+  "endMs": 12353.333333333332,
+  "timestampMs": 4680,
+  "confidence": 0.975403
+ },
+ {
+  "text": ".",
+  "startMs": 12353.333333333332,
+  "endMs": 12673.333333333332,
+  "timestampMs": 5240,
+  "confidence": 0.940455
+ },
+ {
+  "text": " Class",
+  "startMs": 12673.333333333332,
+  "endMs": 13153.333333333332,
+  "timestampMs": 5480,
+  "confidence": 0.998426
+ },
+ {
+  "text": " B",
+  "startMs": 13153.333333333332,
+  "endMs": 13243.333333333332,
+  "timestampMs": 5940,
+  "confidence": 0.997811
+ },
+ {
+  "text": " is",
+  "startMs": 13243.333333333332,
+  "endMs": 13423.333333333332,
+  "timestampMs": 6260,
+  "confidence": 0.998812
+ },
+ {
+  "text": " fl",
+  "startMs": 13423.333333333332,
+  "endMs": 13623.333333333332,
+  "timestampMs": 6540,
+  "confidence": 0.993938
+ },
+ {
+  "text": "amm",
+  "startMs": 13623.333333333332,
+  "endMs": 13913.333333333332,
+  "timestampMs": 6680,
+  "confidence": 0.997861
+ },
+ {
+  "text": "able",
+  "startMs": 13913.333333333332,
+  "endMs": 14293.333333333332,
+  "timestampMs": 6820,
+  "confidence": 0.999091
+ },
+ {
+  "text": " liquids",
+  "startMs": 14293.333333333332,
+  "endMs": 14953.333333333332,
+  "timestampMs": 7180,
+  "confidence": 0.999367
+ },
+ {
+  "text": " and",
+  "startMs": 14953.333333333332,
+  "endMs": 15463.333333333332,
+  "timestampMs": 7520,
+  "confidence": 0.966195
+ },
+ {
+  "text": " gases",
+  "startMs": 15463.333333333332,
+  "endMs": 15733.333333333332,
+  "timestampMs": 7820,
+  "confidence": 0.966414
+ },
+ {
+  "text": ".",
+  "startMs": 15733.333333333332,
+  "endMs": 16073.333333333332,
+  "timestampMs": 8700,
+  "confidence": 0.983736
+ },
+ {
+  "text": " Class",
+  "startMs": 16073.333333333332,
+  "endMs": 16533.333333333332,
+  "timestampMs": 8880,
+  "confidence": 0.99924
+ },
+ {
+  "text": " C",
+  "startMs": 16533.333333333332,
+  "endMs": 16623.333333333332,
+  "timestampMs": 9360,
+  "confidence": 0.996681
+ },
+ {
+  "text": " is",
+  "startMs": 16623.333333333332,
+  "endMs": 16803.333333333332,
+  "timestampMs": 9700,
+  "confidence": 0.999205
+ },
+ {
+  "text": " energ",
+  "startMs": 16803.333333333332,
+  "endMs": 17263.333333333332,
+  "timestampMs": 10020,
+  "confidence": 0.998879
+ },
+ {
+  "text": "ized",
+  "startMs": 17263.333333333332,
+  "endMs": 17623.333333333332,
+  "timestampMs": 10520,
+  "confidence": 0.996671
+ },
+ {
+  "text": " electrical",
+  "startMs": 17623.333333333332,
+  "endMs": 18863.333333333332,
+  "timestampMs": 10880,
+  "confidence": 0.993752
+ },
+ {
+  "text": " equipment",
+  "startMs": 18863.333333333332,
+  "endMs": 19373.333333333332,
+  "timestampMs": 11600,
+  "confidence": 0.999861
+ },
+ {
+  "text": ".",
+  "startMs": 19373.333333333332,
+  "endMs": 19673.333333333332,
+  "timestampMs": 12340,
+  "confidence": 0.929821
+ },
+ {
+  "text": " Class",
+  "startMs": 19673.333333333332,
+  "endMs": 20203.333333333332,
+  "timestampMs": 12480,
+  "confidence": 0.999043
+ },
+ {
+  "text": " D",
+  "startMs": 20203.333333333332,
+  "endMs": 20303.333333333332,
+  "timestampMs": 12900,
+  "confidence": 0.99659
+ },
+ {
+  "text": " is",
+  "startMs": 20303.333333333332,
+  "endMs": 20513.333333333332,
+  "timestampMs": 13320,
+  "confidence": 0.999527
+ },
+ {
+  "text": " combust",
+  "startMs": 20513.333333333332,
+  "endMs": 21253.333333333332,
+  "timestampMs": 13580,
+  "confidence": 0.99863
+ },
+ {
+  "text": "ible",
+  "startMs": 21253.333333333332,
+  "endMs": 21663.333333333332,
+  "timestampMs": 14000,
+  "confidence": 0.98275
+ },
+ {
+  "text": " metals",
+  "startMs": 21663.333333333332,
+  "endMs": 22353.333333333332,
+  "timestampMs": 14280,
+  "confidence": 0.999226
+ },
+ {
+  "text": ",",
+  "startMs": 22353.333333333332,
+  "endMs": 22353.333333333332,
+  "timestampMs": 14920,
+  "confidence": 0.392824
+ },
+ {
+  "text": " and",
+  "startMs": 22353.333333333332,
+  "endMs": 22633.333333333332,
+  "timestampMs": 15120,
+  "confidence": 0.998944
+ },
+ {
+  "text": " class",
+  "startMs": 22633.333333333332,
+  "endMs": 23103.333333333332,
+  "timestampMs": 15320,
+  "confidence": 0.889619
+ },
+ {
+  "text": " K",
+  "startMs": 23103.333333333332,
+  "endMs": 23193.333333333332,
+  "timestampMs": 15720,
+  "confidence": 0.994285
+ },
+ {
+  "text": " is",
+  "startMs": 23193.333333333332,
+  "endMs": 23423.333333333332,
+  "timestampMs": 16080,
+  "confidence": 0.998519
+ },
+ {
+  "text": " cooking",
+  "startMs": 23423.333333333332,
+  "endMs": 24093.333333333332,
+  "timestampMs": 16380,
+  "confidence": 0.99895
+ },
+ {
+  "text": " oils",
+  "startMs": 24093.333333333332,
+  "endMs": 24423.333333333332,
+  "timestampMs": 16840,
+  "confidence": 0.995101
+ },
+ {
+  "text": " and",
+  "startMs": 24423.333333333332,
+  "endMs": 24703.333333333332,
+  "timestampMs": 17240,
+  "confidence": 0.994573
+ },
+ {
+  "text": " fats",
+  "startMs": 24703.333333333332,
+  "endMs": 25143.333333333332,
+  "timestampMs": 17540,
+  "confidence": 0.998422
+ },
+ {
+  "text": ".",
+  "startMs": 25143.333333333332,
+  "endMs": 25393.333333333332,
+  "timestampMs": 17880,
+  "confidence": 0.985426
+ },
+ {
+  "text": "Water",
+  "startMs": 26156.666666666668,
+  "endMs": 26496.666666666668,
+  "timestampMs": 240,
+  "confidence": 0.955967
+ },
+ {
+  "text": " extingu",
+  "startMs": 26496.666666666668,
+  "endMs": 27096.666666666668,
+  "timestampMs": 600,
+  "confidence": 0.994474
+ },
+ {
+  "text": "ishers",
+  "startMs": 27096.666666666668,
+  "endMs": 27606.666666666668,
+  "timestampMs": 1120,
+  "confidence": 0.998876
+ },
+ {
+  "text": " are",
+  "startMs": 27606.666666666668,
+  "endMs": 27856.666666666668,
+  "timestampMs": 1400,
+  "confidence": 0.995309
+ },
+ {
+  "text": " for",
+  "startMs": 27856.666666666668,
+  "endMs": 28106.666666666668,
+  "timestampMs": 1560,
+  "confidence": 0.997699
+ },
+ {
+  "text": " class",
+  "startMs": 28106.666666666668,
+  "endMs": 28536.666666666668,
+  "timestampMs": 1920,
+  "confidence": 0.982456
+ },
+ {
+  "text": " of",
+  "startMs": 28536.666666666668,
+  "endMs": 28706.666666666668,
+  "timestampMs": 2140,
+  "confidence": 0.770203
+ },
+ {
+  "text": " fires",
+  "startMs": 28706.666666666668,
+  "endMs": 29126.666666666668,
+  "timestampMs": 2520,
+  "confidence": 0.99187
+ },
+ {
+  "text": " only",
+  "startMs": 29126.666666666668,
+  "endMs": 29766.666666666668,
+  "timestampMs": 2940,
+  "confidence": 0.99099
+ },
+ {
+  "text": ".",
+  "startMs": 29766.666666666668,
+  "endMs": 29766.666666666668,
+  "timestampMs": 3960,
+  "confidence": 0.880545
+ },
+ {
+  "text": " Never",
+  "startMs": 29766.666666666668,
+  "endMs": 30196.666666666668,
+  "timestampMs": 3960,
+  "confidence": 0.99804
+ },
+ {
+  "text": " use",
+  "startMs": 30196.666666666668,
+  "endMs": 30446.666666666668,
+  "timestampMs": 4200,
+  "confidence": 0.998182
+ },
+ {
+  "text": " them",
+  "startMs": 30446.666666666668,
+  "endMs": 30786.666666666668,
+  "timestampMs": 4520,
+  "confidence": 0.999737
+ },
+ {
+  "text": " on",
+  "startMs": 30786.666666666668,
+  "endMs": 30956.666666666668,
+  "timestampMs": 4700,
+  "confidence": 0.990363
+ },
+ {
+  "text": " electrical",
+  "startMs": 30956.666666666668,
+  "endMs": 31816.666666666668,
+  "timestampMs": 5120,
+  "confidence": 0.990094
+ },
+ {
+  "text": " or",
+  "startMs": 31816.666666666668,
+  "endMs": 32076.666666666668,
+  "timestampMs": 5580,
+  "confidence": 0.992754
+ },
+ {
+  "text": " oil",
+  "startMs": 32076.666666666668,
+  "endMs": 32236.666666666668,
+  "timestampMs": 5900,
+  "confidence": 0.995918
+ },
+ {
+  "text": " fires",
+  "startMs": 32236.666666666668,
+  "endMs": 32666.666666666668,
+  "timestampMs": 6440,
+  "confidence": 0.996324
+ },
+ {
+  "text": ".",
+  "startMs": 32666.666666666668,
+  "endMs": 32966.66666666667,
+  "timestampMs": 6840,
+  "confidence": 0.976876
+ },
+ {
+  "text": "foam",
+  "startMs": 34206.666666666664,
+  "endMs": 34406.666666666664,
+  "timestampMs": 240,
+  "confidence": 0.39629
+ },
+ {
+  "text": " works",
+  "startMs": 34406.666666666664,
+  "endMs": 34846.666666666664,
+  "timestampMs": 720,
+  "confidence": 0.997535
+ },
+ {
+  "text": " on",
+  "startMs": 34846.666666666664,
+  "endMs": 35006.666666666664,
+  "timestampMs": 960,
+  "confidence": 0.998369
+ },
+ {
+  "text": " ordinary",
+  "startMs": 35006.666666666664,
+  "endMs": 35696.666666666664,
+  "timestampMs": 1440,
+  "confidence": 0.992398
+ },
+ {
+  "text": " combust",
+  "startMs": 35696.666666666664,
+  "endMs": 36316.666666666664,
+  "timestampMs": 2000,
+  "confidence": 0.991855
+ },
+ {
+  "text": "ibles",
+  "startMs": 36316.666666666664,
+  "endMs": 36766.666666666664,
+  "timestampMs": 2440,
+  "confidence": 0.972683
+ },
+ {
+  "text": " and",
+  "startMs": 36766.666666666664,
+  "endMs": 37026.666666666664,
+  "timestampMs": 2760,
+  "confidence": 0.929126
+ },
+ {
+  "text": " fl",
+  "startMs": 37026.666666666664,
+  "endMs": 37216.666666666664,
+  "timestampMs": 2980,
+  "confidence": 0.991666
+ },
+ {
+  "text": "amm",
+  "startMs": 37216.666666666664,
+  "endMs": 37496.666666666664,
+  "timestampMs": 3120,
+  "confidence": 0.997322
+ },
+ {
+  "text": "able",
+  "startMs": 37496.666666666664,
+  "endMs": 37906.666666666664,
+  "timestampMs": 3240,
+  "confidence": 0.998628
+ },
+ {
+  "text": " liquids",
+  "startMs": 37906.666666666664,
+  "endMs": 38546.666666666664,
+  "timestampMs": 3700,
+  "confidence": 0.992441
+ },
+ {
+  "text": ".",
+  "startMs": 38546.666666666664,
+  "endMs": 38546.666666666664,
+  "timestampMs": 4440,
+  "confidence": 0.745654
+ },
+ {
+  "text": " Do",
+  "startMs": 38546.666666666664,
+  "endMs": 38696.666666666664,
+  "timestampMs": 4560,
+  "confidence": 0.99423
+ },
+ {
+  "text": " not",
+  "startMs": 38696.666666666664,
+  "endMs": 38926.666666666664,
+  "timestampMs": 4780,
+  "confidence": 0.987863
+ },
+ {
+  "text": " use",
+  "startMs": 38926.666666666664,
+  "endMs": 39156.666666666664,
+  "timestampMs": 5160,
+  "confidence": 0.999611
+ },
+ {
+  "text": " it",
+  "startMs": 39156.666666666664,
+  "endMs": 39326.666666666664,
+  "timestampMs": 5400,
+  "confidence": 0.998605
+ },
+ {
+  "text": " on",
+  "startMs": 39326.666666666664,
+  "endMs": 39456.666666666664,
+  "timestampMs": 5540,
+  "confidence": 0.997432
+ },
+ {
+  "text": " energ",
+  "startMs": 39456.666666666664,
+  "endMs": 39836.666666666664,
+  "timestampMs": 5800,
+  "confidence": 0.997151
+ },
+ {
+  "text": "ized",
+  "startMs": 39836.666666666664,
+  "endMs": 40126.666666666664,
+  "timestampMs": 6260,
+  "confidence": 0.996582
+ },
+ {
+  "text": " equipment",
+  "startMs": 40126.666666666664,
+  "endMs": 40826.666666666664,
+  "timestampMs": 6660,
+  "confidence": 0.999228
+ },
+ {
+  "text": ".",
+  "startMs": 40826.666666666664,
+  "endMs": 41106.666666666664,
+  "timestampMs": 6960,
+  "confidence": 0.964102
+ },
+ {
+  "text": "Carbon",
+  "startMs": 42086.666666666664,
+  "endMs": 42576.666666666664,
+  "timestampMs": 180,
+  "confidence": 0.957288
+ },
+ {
+  "text": " dioxide",
+  "startMs": 42576.666666666664,
+  "endMs": 43176.666666666664,
+  "timestampMs": 720,
+  "confidence": 0.990014
+ },
+ {
+  "text": " is",
+  "startMs": 43176.666666666664,
+  "endMs": 43346.666666666664,
+  "timestampMs": 1460,
+  "confidence": 0.996955
+ },
+ {
+  "text": " for",
+  "startMs": 43346.666666666664,
+  "endMs": 43596.666666666664,
+  "timestampMs": 1620,
+  "confidence": 0.992629
+ },
+ {
+  "text": " fl",
+  "startMs": 43596.666666666664,
+  "endMs": 43916.666666666664,
+  "timestampMs": 1900,
+  "confidence": 0.995898
+ },
+ {
+  "text": "amm",
+  "startMs": 43916.666666666664,
+  "endMs": 44016.666666666664,
+  "timestampMs": 2060,
+  "confidence": 0.998403
+ },
+ {
+  "text": "able",
+  "startMs": 44016.666666666664,
+  "endMs": 44356.666666666664,
+  "timestampMs": 2200,
+  "confidence": 0.998458
+ },
+ {
+  "text": " liquids",
+  "startMs": 44356.666666666664,
+  "endMs": 44986.666666666664,
+  "timestampMs": 2680,
+  "confidence": 0.99564
+ },
+ {
+  "text": " and",
+  "startMs": 44986.666666666664,
+  "endMs": 45216.666666666664,
+  "timestampMs": 2980,
+  "confidence": 0.874229
+ },
+ {
+  "text": " electrical",
+  "startMs": 45216.666666666664,
+  "endMs": 46066.666666666664,
+  "timestampMs": 3400,
+  "confidence": 0.987837
+ },
+ {
+  "text": " equipment",
+  "startMs": 46066.666666666664,
+  "endMs": 46736.666666666664,
+  "timestampMs": 3980,
+  "confidence": 0.995133
+ },
+ {
+  "text": ",",
+  "startMs": 46736.666666666664,
+  "endMs": 46816.666666666664,
+  "timestampMs": 4560,
+  "confidence": 0.583104
+ },
+ {
+  "text": " and",
+  "startMs": 46816.666666666664,
+  "endMs": 46986.666666666664,
+  "timestampMs": 4740,
+  "confidence": 0.703821
+ },
+ {
+  "text": " it",
+  "startMs": 46986.666666666664,
+  "endMs": 47096.666666666664,
+  "timestampMs": 4840,
+  "confidence": 0.974485
+ },
+ {
+  "text": " leaves",
+  "startMs": 47096.666666666664,
+  "endMs": 47446.666666666664,
+  "timestampMs": 5020,
+  "confidence": 0.994085
+ },
+ {
+  "text": " no",
+  "startMs": 47446.666666666664,
+  "endMs": 47586.666666666664,
+  "timestampMs": 5420,
+  "confidence": 0.991291
+ },
+ {
+  "text": " residue",
+  "startMs": 47586.666666666664,
+  "endMs": 48766.666666666664,
+  "timestampMs": 5740,
+  "confidence": 0.920622
+ },
+ {
+  "text": ".",
+  "startMs": 48766.666666666664,
+  "endMs": 48766.666666666664,
+  "timestampMs": 6760,
+  "confidence": 0.976431
+ },
+ {
+  "text": " Don",
+  "startMs": 48766.666666666664,
+  "endMs": 49006.666666666664,
+  "timestampMs": 6860,
+  "confidence": 0.985618
+ },
+ {
+  "text": "'t",
+  "startMs": 49006.666666666664,
+  "endMs": 49166.666666666664,
+  "timestampMs": 6980,
+  "confidence": 0.997739
+ },
+ {
+  "text": " hold",
+  "startMs": 49166.666666666664,
+  "endMs": 49486.666666666664,
+  "timestampMs": 7180,
+  "confidence": 0.998894
+ },
+ {
+  "text": " the",
+  "startMs": 49486.666666666664,
+  "endMs": 49726.666666666664,
+  "timestampMs": 7360,
+  "confidence": 0.996831
+ },
+ {
+  "text": " horn",
+  "startMs": 49726.666666666664,
+  "endMs": 50046.666666666664,
+  "timestampMs": 7720,
+  "confidence": 0.997396
+ },
+ {
+  "text": " and",
+  "startMs": 50046.666666666664,
+  "endMs": 50286.666666666664,
+  "timestampMs": 7960,
+  "confidence": 0.937076
+ },
+ {
+  "text": " take",
+  "startMs": 50286.666666666664,
+  "endMs": 50616.666666666664,
+  "timestampMs": 8200,
+  "confidence": 0.99795
+ },
+ {
+  "text": " care",
+  "startMs": 50616.666666666664,
+  "endMs": 50926.666666666664,
+  "timestampMs": 8560,
+  "confidence": 0.998658
+ },
+ {
+  "text": " in",
+  "startMs": 50926.666666666664,
+  "endMs": 51086.666666666664,
+  "timestampMs": 8780,
+  "confidence": 0.993401
+ },
+ {
+  "text": " enclosed",
+  "startMs": 51086.666666666664,
+  "endMs": 51736.666666666664,
+  "timestampMs": 9060,
+  "confidence": 0.998938
+ },
+ {
+  "text": " spaces",
+  "startMs": 51736.666666666664,
+  "endMs": 52266.666666666664,
+  "timestampMs": 9820,
+  "confidence": 0.997287
+ },
+ {
+  "text": ".",
+  "startMs": 52266.666666666664,
+  "endMs": 52266.666666666664,
+  "timestampMs": 10180,
+  "confidence": 0.897741
+ },
+ {
+  "text": "Mult",
+  "startMs": 53193.33333333333,
+  "endMs": 53423.33333333333,
+  "timestampMs": 200,
+  "confidence": 0.236421
+ },
+ {
+  "text": "ip",
+  "startMs": 53423.33333333333,
+  "endMs": 53563.33333333333,
+  "timestampMs": 420,
+  "confidence": 0.951392
+ },
+ {
+  "text": "ur",
+  "startMs": 53563.33333333333,
+  "endMs": 53773.33333333333,
+  "timestampMs": 540,
+  "confidence": 0.98846
+ },
+ {
+  "text": "pose",
+  "startMs": 53773.33333333333,
+  "endMs": 54023.33333333333,
+  "timestampMs": 760,
+  "confidence": 0.944165
+ },
+ {
+  "text": " dry",
+  "startMs": 54023.33333333333,
+  "endMs": 54203.33333333333,
+  "timestampMs": 1020,
+  "confidence": 0.577272
+ },
+ {
+  "text": " chemical",
+  "startMs": 54203.33333333333,
+  "endMs": 54783.33333333333,
+  "timestampMs": 1500,
+  "confidence": 0.969193
+ },
+ {
+  "text": " covers",
+  "startMs": 54783.33333333333,
+  "endMs": 55283.33333333333,
+  "timestampMs": 1960,
+  "confidence": 0.940395
+ },
+ {
+  "text": " classes",
+  "startMs": 55283.33333333333,
+  "endMs": 55883.33333333333,
+  "timestampMs": 2200,
+  "confidence": 0.959503
+ },
+ {
+  "text": " A",
+  "startMs": 55883.33333333333,
+  "endMs": 56013.33333333333,
+  "timestampMs": 2880,
+  "confidence": 0.871106
+ },
+ {
+  "text": ",",
+  "startMs": 56013.33333333333,
+  "endMs": 56403.33333333333,
+  "timestampMs": 3180,
+  "confidence": 0.979157
+ },
+ {
+  "text": " B",
+  "startMs": 56403.33333333333,
+  "endMs": 56533.33333333333,
+  "timestampMs": 3440,
+  "confidence": 0.972801
+ },
+ {
+  "text": ",",
+  "startMs": 56533.33333333333,
+  "endMs": 56913.33333333333,
+  "timestampMs": 3800,
+  "confidence": 0.727953
+ },
+ {
+  "text": " and",
+  "startMs": 56913.33333333333,
+  "endMs": 58013.33333333333,
+  "timestampMs": 3880,
+  "confidence": 0.960855
+ },
+ {
+  "text": " C",
+  "startMs": 58013.33333333333,
+  "endMs": 58013.33333333333,
+  "timestampMs": 4120,
+  "confidence": 0.986647
+ },
+ {
+  "text": ".",
+  "startMs": 58013.33333333333,
+  "endMs": 58013.33333333333,
+  "timestampMs": 4940,
+  "confidence": 0.594203
+ },
+ {
+  "text": " But",
+  "startMs": 58013.33333333333,
+  "endMs": 58303.33333333333,
+  "timestampMs": 5000,
+  "confidence": 0.998426
+ },
+ {
+  "text": " its",
+  "startMs": 58303.33333333333,
+  "endMs": 58653.33333333333,
+  "timestampMs": 5100,
+  "confidence": 0.901144
+ },
+ {
+  "text": " residue",
+  "startMs": 58653.33333333333,
+  "endMs": 59293.33333333333,
+  "timestampMs": 5560,
+  "confidence": 0.99477
+ },
+ {
+  "text": " can",
+  "startMs": 59293.33333333333,
+  "endMs": 59583.33333333333,
+  "timestampMs": 5880,
+  "confidence": 0.999561
+ },
+ {
+  "text": " damage",
+  "startMs": 59583.33333333333,
+  "endMs": 60163.33333333333,
+  "timestampMs": 6360,
+  "confidence": 0.999333
+ },
+ {
+  "text": " electronics",
+  "startMs": 60163.33333333333,
+  "endMs": 61293.33333333333,
+  "timestampMs": 6900,
+  "confidence": 0.997801
+ },
+ {
+  "text": ".",
+  "startMs": 61293.33333333333,
+  "endMs": 61533.33333333333,
+  "timestampMs": 7440,
+  "confidence": 0.991028
+ },
+ {
+  "text": "Class",
+  "startMs": 61489.99999999999,
+  "endMs": 61889.99999999999,
+  "timestampMs": 220,
+  "confidence": 0.988979
+ },
+ {
+  "text": " D",
+  "startMs": 61889.99999999999,
+  "endMs": 61959.99999999999,
+  "timestampMs": 600,
+  "confidence": 0.937979
+ },
+ {
+  "text": " dry",
+  "startMs": 61959.99999999999,
+  "endMs": 62239.99999999999,
+  "timestampMs": 920,
+  "confidence": 0.437204
+ },
+ {
+  "text": " powder",
+  "startMs": 62239.99999999999,
+  "endMs": 62779.99999999999,
+  "timestampMs": 1300,
+  "confidence": 0.990927
+ },
+ {
+  "text": " is",
+  "startMs": 62779.99999999999,
+  "endMs": 63199.99999999999,
+  "timestampMs": 1880,
+  "confidence": 0.975227
+ },
+ {
+  "text": " for",
+  "startMs": 63199.99999999999,
+  "endMs": 63259.99999999999,
+  "timestampMs": 2140,
+  "confidence": 0.995623
+ },
+ {
+  "text": " combust",
+  "startMs": 63259.99999999999,
+  "endMs": 63909.99999999999,
+  "timestampMs": 2480,
+  "confidence": 0.989484
+ },
+ {
+  "text": "ible",
+  "startMs": 63909.99999999999,
+  "endMs": 64279.99999999999,
+  "timestampMs": 2780,
+  "confidence": 0.981656
+ },
+ {
+  "text": " metal",
+  "startMs": 64279.99999999999,
+  "endMs": 64749.99999999999,
+  "timestampMs": 3060,
+  "confidence": 0.996862
+ },
+ {
+  "text": " fires",
+  "startMs": 64749.99999999999,
+  "endMs": 65219.99999999999,
+  "timestampMs": 3500,
+  "confidence": 0.980609
+ },
+ {
+  "text": " only",
+  "startMs": 65219.99999999999,
+  "endMs": 65680,
+  "timestampMs": 4080,
+  "confidence": 0.986762
+ },
+ {
+  "text": ".",
+  "startMs": 65680,
+  "endMs": 66400,
+  "timestampMs": 4260,
+  "confidence": 0.952837
+ },
+ {
+  "text": "Wet",
+  "startMs": 68449.99999999999,
+  "endMs": 68729.99999999999,
+  "timestampMs": 200,
+  "confidence": 0.849755
+ },
+ {
+  "text": " chemical",
+  "startMs": 68729.99999999999,
+  "endMs": 69309.99999999999,
+  "timestampMs": 520,
+  "confidence": 0.955234
+ },
+ {
+  "text": " extingu",
+  "startMs": 69309.99999999999,
+  "endMs": 69879.99999999999,
+  "timestampMs": 1020,
+  "confidence": 0.994347
+ },
+ {
+  "text": "ishers",
+  "startMs": 69879.99999999999,
+  "endMs": 70439.99999999999,
+  "timestampMs": 1620,
+  "confidence": 0.999145
+ },
+ {
+  "text": " are",
+  "startMs": 70439.99999999999,
+  "endMs": 70579.99999999999,
+  "timestampMs": 2080,
+  "confidence": 0.943205
+ },
+ {
+  "text": " made",
+  "startMs": 70579.99999999999,
+  "endMs": 70909.99999999999,
+  "timestampMs": 2320,
+  "confidence": 0.991025
+ },
+ {
+  "text": " for",
+  "startMs": 70909.99999999999,
+  "endMs": 71059.99999999999,
+  "timestampMs": 2520,
+  "confidence": 0.983455
+ },
+ {
+  "text": " cooking",
+  "startMs": 71059.99999999999,
+  "endMs": 71589.99999999999,
+  "timestampMs": 2860,
+  "confidence": 0.985846
+ },
+ {
+  "text": " oil",
+  "startMs": 71589.99999999999,
+  "endMs": 71839.99999999999,
+  "timestampMs": 3140,
+  "confidence": 0.99196
+ },
+ {
+  "text": " fires",
+  "startMs": 71839.99999999999,
+  "endMs": 72179.99999999999,
+  "timestampMs": 3640,
+  "confidence": 0.972226
+ },
+ {
+  "text": ".",
+  "startMs": 72179.99999999999,
+  "endMs": 72439.99999999999,
+  "timestampMs": 4020,
+  "confidence": 0.970389
+ },
+ {
+  "text": "This",
+  "startMs": 75479.99999999999,
+  "endMs": 75779.99999999999,
+  "timestampMs": 180,
+  "confidence": 0.932243
+ },
+ {
+  "text": " chart",
+  "startMs": 75779.99999999999,
+  "endMs": 76249.99999999999,
+  "timestampMs": 480,
+  "confidence": 0.991111
+ },
+ {
+  "text": " sums",
+  "startMs": 76249.99999999999,
+  "endMs": 76839.99999999999,
+  "timestampMs": 780,
+  "confidence": 0.956257
+ },
+ {
+  "text": " up",
+  "startMs": 76839.99999999999,
+  "endMs": 76939.99999999999,
+  "timestampMs": 1160,
+  "confidence": 0.999211
+ },
+ {
+  "text": " which",
+  "startMs": 76939.99999999999,
+  "endMs": 77149.99999999999,
+  "timestampMs": 1600,
+  "confidence": 0.555078
+ },
+ {
+  "text": " extingu",
+  "startMs": 77149.99999999999,
+  "endMs": 77589.99999999999,
+  "timestampMs": 2000,
+  "confidence": 0.973385
+ },
+ {
+  "text": "isher",
+  "startMs": 77589.99999999999,
+  "endMs": 77909.99999999999,
+  "timestampMs": 2400,
+  "confidence": 0.960888
+ },
+ {
+  "text": " to",
+  "startMs": 77909.99999999999,
+  "endMs": 78119.99999999999,
+  "timestampMs": 2620,
+  "confidence": 0.880778
+ },
+ {
+  "text": " use",
+  "startMs": 78119.99999999999,
+  "endMs": 78439.99999999999,
+  "timestampMs": 2880,
+  "confidence": 0.99756
+ },
+ {
+  "text": " on",
+  "startMs": 78439.99999999999,
+  "endMs": 78709.99999999999,
+  "timestampMs": 3140,
+  "confidence": 0.951052
+ },
+ {
+  "text": " each",
+  "startMs": 78709.99999999999,
+  "endMs": 78919.99999999999,
+  "timestampMs": 3400,
+  "confidence": 0.985214
+ },
+ {
+  "text": " class",
+  "startMs": 78919.99999999999,
+  "endMs": 79259.99999999999,
+  "timestampMs": 3740,
+  "confidence": 0.978474
+ },
+ {
+  "text": " of",
+  "startMs": 79259.99999999999,
+  "endMs": 79529.99999999999,
+  "timestampMs": 3980,
+  "confidence": 0.988172
+ },
+ {
+  "text": " fire",
+  "startMs": 79529.99999999999,
+  "endMs": 79679.99999999999,
+  "timestampMs": 4360,
+  "confidence": 0.966517
+ },
+ {
+  "text": ".",
+  "startMs": 79679.99999999999,
+  "endMs": 79899.99999999999,
+  "timestampMs": 4480,
+  "confidence": 0.964757
+ },
+ {
+  "text": "To",
+  "startMs": 86439.99999999999,
+  "endMs": 86549.99999999999,
+  "timestampMs": 120,
+  "confidence": 0.917954
+ },
+ {
+  "text": " use",
+  "startMs": 86549.99999999999,
+  "endMs": 86779.99999999999,
+  "timestampMs": 400,
+  "confidence": 0.99839
+ },
+ {
+  "text": " it",
+  "startMs": 86779.99999999999,
+  "endMs": 86929.99999999999,
+  "timestampMs": 560,
+  "confidence": 0.997052
+ },
+ {
+  "text": ",",
+  "startMs": 86929.99999999999,
+  "endMs": 87079.99999999999,
+  "timestampMs": 600,
+  "confidence": 0.851033
+ },
+ {
+  "text": " remember",
+  "startMs": 87079.99999999999,
+  "endMs": 87689.99999999999,
+  "timestampMs": 820,
+  "confidence": 0.973692
+ },
+ {
+  "text": " pass",
+  "startMs": 87689.99999999999,
+  "endMs": 88239.99999999999,
+  "timestampMs": 1220,
+  "confidence": 0.68876
+ },
+ {
+  "text": ".",
+  "startMs": 88239.99999999999,
+  "endMs": 88239.99999999999,
+  "timestampMs": 1860,
+  "confidence": 0.678701
+ },
+ {
+  "text": " First",
+  "startMs": 88239.99999999999,
+  "endMs": 88629.99999999999,
+  "timestampMs": 2180,
+  "confidence": 0.994002
+ },
+ {
+  "text": ",",
+  "startMs": 88629.99999999999,
+  "endMs": 88779.99999999999,
+  "timestampMs": 2180,
+  "confidence": 0.809897
+ },
+ {
+  "text": " pull",
+  "startMs": 88779.99999999999,
+  "endMs": 89099.99999999999,
+  "timestampMs": 2520,
+  "confidence": 0.996126
+ },
+ {
+  "text": " the",
+  "startMs": 89099.99999999999,
+  "endMs": 89339.99999999999,
+  "timestampMs": 2680,
+  "confidence": 0.999123
+ },
+ {
+  "text": " pin",
+  "startMs": 89339.99999999999,
+  "endMs": 89589.99999999999,
+  "timestampMs": 2900,
+  "confidence": 0.981938
+ },
+ {
+  "text": ".",
+  "startMs": 89589.99999999999,
+  "endMs": 89799.99999999999,
+  "timestampMs": 3240,
+  "confidence": 0.98218
+ },
+ {
+  "text": "Second",
+  "startMs": 92469.99999999999,
+  "endMs": 92899.99999999999,
+  "timestampMs": 360,
+  "confidence": 0.89116
+ },
+ {
+  "text": ",",
+  "startMs": 92899.99999999999,
+  "endMs": 93059.99999999999,
+  "timestampMs": 600,
+  "confidence": 0.862024
+ },
+ {
+  "text": " aim",
+  "startMs": 93059.99999999999,
+  "endMs": 93309.99999999999,
+  "timestampMs": 720,
+  "confidence": 0.988513
+ },
+ {
+  "text": " the",
+  "startMs": 93309.99999999999,
+  "endMs": 93559.99999999999,
+  "timestampMs": 940,
+  "confidence": 0.997683
+ },
+ {
+  "text": " nozzle",
+  "startMs": 93559.99999999999,
+  "endMs": 94079.99999999999,
+  "timestampMs": 1260,
+  "confidence": 0.980787
+ },
+ {
+  "text": " at",
+  "startMs": 94079.99999999999,
+  "endMs": 94239.99999999999,
+  "timestampMs": 1640,
+  "confidence": 0.992182
+ },
+ {
+  "text": " the",
+  "startMs": 94239.99999999999,
+  "endMs": 94469.99999999999,
+  "timestampMs": 1700,
+  "confidence": 0.997649
+ },
+ {
+  "text": " base",
+  "startMs": 94469.99999999999,
+  "endMs": 94829.99999999999,
+  "timestampMs": 1980,
+  "confidence": 0.997042
+ },
+ {
+  "text": " of",
+  "startMs": 94829.99999999999,
+  "endMs": 94959.99999999999,
+  "timestampMs": 2160,
+  "confidence": 0.994448
+ },
+ {
+  "text": " the",
+  "startMs": 94959.99999999999,
+  "endMs": 95209.99999999999,
+  "timestampMs": 2260,
+  "confidence": 0.99597
+ },
+ {
+  "text": " fire",
+  "startMs": 95209.99999999999,
+  "endMs": 95679.99999999999,
+  "timestampMs": 2680,
+  "confidence": 0.990857
+ },
+ {
+  "text": " from",
+  "startMs": 95679.99999999999,
+  "endMs": 95859.99999999999,
+  "timestampMs": 3320,
+  "confidence": 0.602656
+ },
+ {
+  "text": " a",
+  "startMs": 95859.99999999999,
+  "endMs": 95919.99999999999,
+  "timestampMs": 3420,
+  "confidence": 0.990618
+ },
+ {
+  "text": " safe",
+  "startMs": 95919.99999999999,
+  "endMs": 96269.99999999999,
+  "timestampMs": 3640,
+  "confidence": 0.993876
+ },
+ {
+  "text": " distance",
+  "startMs": 96269.99999999999,
+  "endMs": 97119.99999999999,
+  "timestampMs": 4160,
+  "confidence": 0.984916
+ },
+ {
+  "text": " with",
+  "startMs": 97119.99999999999,
+  "endMs": 97209.99999999999,
+  "timestampMs": 4780,
+  "confidence": 0.831235
+ },
+ {
+  "text": " your",
+  "startMs": 97209.99999999999,
+  "endMs": 97499.99999999999,
+  "timestampMs": 4940,
+  "confidence": 0.990543
+ },
+ {
+  "text": " exit",
+  "startMs": 97499.99999999999,
+  "endMs": 97899.99999999999,
+  "timestampMs": 5300,
+  "confidence": 0.955062
+ },
+ {
+  "text": " behind",
+  "startMs": 97899.99999999999,
+  "endMs": 98389.99999999999,
+  "timestampMs": 5740,
+  "confidence": 0.921083
+ },
+ {
+  "text": " you",
+  "startMs": 98389.99999999999,
+  "endMs": 98439.99999999999,
+  "timestampMs": 6060,
+  "confidence": 0.933538
+ },
+ {
+  "text": ".",
+  "startMs": 98439.99999999999,
+  "endMs": 98479.99999999999,
+  "timestampMs": 6060,
+  "confidence": 0.934154
+ },
+ {
+  "text": "Third",
+  "startMs": 99586.66666666666,
+  "endMs": 99736.66666666666,
+  "timestampMs": 280,
+  "confidence": 0.924732
+ },
+ {
+  "text": ",",
+  "startMs": 99736.66666666666,
+  "endMs": 99826.66666666666,
+  "timestampMs": 460,
+  "confidence": 0.927709
+ },
+ {
+  "text": " squeeze",
+  "startMs": 99826.66666666666,
+  "endMs": 100216.66666666666,
+  "timestampMs": 660,
+  "confidence": 0.992161
+ },
+ {
+  "text": " the",
+  "startMs": 100216.66666666666,
+  "endMs": 100376.66666666666,
+  "timestampMs": 900,
+  "confidence": 0.998127
+ },
+ {
+  "text": " handle",
+  "startMs": 100376.66666666666,
+  "endMs": 100696.66666666666,
+  "timestampMs": 1160,
+  "confidence": 0.960704
+ },
+ {
+  "text": " steadily",
+  "startMs": 100696.66666666666,
+  "endMs": 101126.66666666666,
+  "timestampMs": 1500,
+  "confidence": 0.936036
+ },
+ {
+  "text": ".",
+  "startMs": 101126.66666666666,
+  "endMs": 101326.66666666666,
+  "timestampMs": 1500,
+  "confidence": 0.986353
+ },
+ {
+  "text": "Fourth",
+  "startMs": 105606.66666666666,
+  "endMs": 105966.66666666666,
+  "timestampMs": 340,
+  "confidence": 0.68878
+ },
+ {
+  "text": ",",
+  "startMs": 105966.66666666666,
+  "endMs": 106046.66666666666,
+  "timestampMs": 380,
+  "confidence": 0.573192
+ },
+ {
+  "text": " sweep",
+  "startMs": 106046.66666666666,
+  "endMs": 106416.66666666666,
+  "timestampMs": 720,
+  "confidence": 0.997513
+ },
+ {
+  "text": " from",
+  "startMs": 106416.66666666666,
+  "endMs": 106706.66666666666,
+  "timestampMs": 1000,
+  "confidence": 0.995511
+ },
+ {
+  "text": " side",
+  "startMs": 106706.66666666666,
+  "endMs": 106996.66666666666,
+  "timestampMs": 1260,
+  "confidence": 0.998439
+ },
+ {
+  "text": " to",
+  "startMs": 106996.66666666666,
+  "endMs": 107136.66666666666,
+  "timestampMs": 1460,
+  "confidence": 0.97249
+ },
+ {
+  "text": " side",
+  "startMs": 107136.66666666666,
+  "endMs": 107466.66666666666,
+  "timestampMs": 1900,
+  "confidence": 0.999308
+ },
+ {
+  "text": " until",
+  "startMs": 107466.66666666666,
+  "endMs": 107906.66666666666,
+  "timestampMs": 2080,
+  "confidence": 0.9283
+ },
+ {
+  "text": " the",
+  "startMs": 107906.66666666666,
+  "endMs": 108166.66666666666,
+  "timestampMs": 2280,
+  "confidence": 0.997301
+ },
+ {
+  "text": " fire",
+  "startMs": 108166.66666666666,
+  "endMs": 108516.66666666666,
+  "timestampMs": 2580,
+  "confidence": 0.995498
+ },
+ {
+  "text": " is",
+  "startMs": 108516.66666666666,
+  "endMs": 108666.66666666666,
+  "timestampMs": 2880,
+  "confidence": 0.997904
+ },
+ {
+  "text": " out",
+  "startMs": 108666.66666666666,
+  "endMs": 109146.66666666666,
+  "timestampMs": 3120,
+  "confidence": 0.998845
+ },
+ {
+  "text": ",",
+  "startMs": 109146.66666666666,
+  "endMs": 109206.66666666666,
+  "timestampMs": 3840,
+  "confidence": 0.201213
+ },
+ {
+  "text": " then",
+  "startMs": 109206.66666666666,
+  "endMs": 109356.66666666666,
+  "timestampMs": 3840,
+  "confidence": 0.874718
+ },
+ {
+  "text": " keep",
+  "startMs": 109356.66666666666,
+  "endMs": 109566.66666666666,
+  "timestampMs": 4100,
+  "confidence": 0.991875
+ },
+ {
+  "text": " watching",
+  "startMs": 109566.66666666666,
+  "endMs": 110026.66666666666,
+  "timestampMs": 4640,
+  "confidence": 0.994687
+ },
+ {
+  "text": " it",
+  "startMs": 110026.66666666666,
+  "endMs": 110086.66666666666,
+  "timestampMs": 4780,
+  "confidence": 0.994611
+ },
+ {
+  "text": ".",
+  "startMs": 110086.66666666666,
+  "endMs": 110266.66666666666,
+  "timestampMs": 4780,
+  "confidence": 0.916061
+ },
+ {
+  "text": "A",
+  "startMs": 112546.66666666666,
+  "endMs": 112586.66666666666,
+  "timestampMs": 180,
+  "confidence": 0.928736
+ },
+ {
+  "text": " common",
+  "startMs": 112586.66666666666,
+  "endMs": 113016.66666666666,
+  "timestampMs": 440,
+  "confidence": 0.999333
+ },
+ {
+  "text": " mistake",
+  "startMs": 113016.66666666666,
+  "endMs": 113566.66666666666,
+  "timestampMs": 1020,
+  "confidence": 0.998921
+ },
+ {
+  "text": " is",
+  "startMs": 113566.66666666666,
+  "endMs": 113726.66666666666,
+  "timestampMs": 1300,
+  "confidence": 0.996362
+ },
+ {
+  "text": " spraying",
+  "startMs": 113726.66666666666,
+  "endMs": 114356.66666666666,
+  "timestampMs": 1560,
+  "confidence": 0.994802
+ },
+ {
+  "text": " water",
+  "startMs": 114356.66666666666,
+  "endMs": 114786.66666666666,
+  "timestampMs": 2160,
+  "confidence": 0.994662
+ },
+ {
+  "text": " on",
+  "startMs": 114786.66666666666,
+  "endMs": 114946.66666666666,
+  "timestampMs": 2500,
+  "confidence": 0.983459
+ },
+ {
+  "text": " energ",
+  "startMs": 114946.66666666666,
+  "endMs": 115366.66666666666,
+  "timestampMs": 2780,
+  "confidence": 0.990847
+ },
+ {
+  "text": "ized",
+  "startMs": 115366.66666666666,
+  "endMs": 115696.66666666666,
+  "timestampMs": 3180,
+  "confidence": 0.991266
+ },
+ {
+  "text": " equipment",
+  "startMs": 115696.66666666666,
+  "endMs": 116796.66666666666,
+  "timestampMs": 3620,
+  "confidence": 0.998786
+ },
+ {
+  "text": ".",
+  "startMs": 116796.66666666666,
+  "endMs": 116886.66666666666,
+  "timestampMs": 4440,
+  "confidence": 0.965501
+ },
+ {
+  "text": " The",
+  "startMs": 116886.66666666666,
+  "endMs": 117196.66666666666,
+  "timestampMs": 4560,
+  "confidence": 0.997331
+ },
+ {
+  "text": " right",
+  "startMs": 117196.66666666666,
+  "endMs": 117706.66666666666,
+  "timestampMs": 4760,
+  "confidence": 0.998176
+ },
+ {
+  "text": " way",
+  "startMs": 117706.66666666666,
+  "endMs": 118126.66666666666,
+  "timestampMs": 5040,
+  "confidence": 0.973873
+ },
+ {
+  "text": " is",
+  "startMs": 118126.66666666666,
+  "endMs": 118216.66666666666,
+  "timestampMs": 5380,
+  "confidence": 0.997141
+ },
+ {
+  "text": " a",
+  "startMs": 118216.66666666666,
+  "endMs": 118416.66666666666,
+  "timestampMs": 5500,
+  "confidence": 0.976919
+ },
+ {
+  "text": " carbon",
+  "startMs": 118416.66666666666,
+  "endMs": 118936.66666666666,
+  "timestampMs": 5880,
+  "confidence": 0.995687
+ },
+ {
+  "text": " dioxide",
+  "startMs": 118936.66666666666,
+  "endMs": 119686.66666666666,
+  "timestampMs": 6320,
+  "confidence": 0.98917
+ },
+ {
+  "text": " or",
+  "startMs": 119686.66666666666,
+  "endMs": 120186.66666666666,
+  "timestampMs": 7440,
+  "confidence": 0.709634
+ },
+ {
+  "text": " dry",
+  "startMs": 120186.66666666666,
+  "endMs": 120366.66666666666,
+  "timestampMs": 7960,
+  "confidence": 0.949992
+ },
+ {
+  "text": " chemical",
+  "startMs": 120366.66666666666,
+  "endMs": 121406.66666666666,
+  "timestampMs": 8560,
+  "confidence": 0.986455
+ },
+ {
+  "text": " extingu",
+  "startMs": 121406.66666666666,
+  "endMs": 121536.66666666666,
+  "timestampMs": 9060,
+  "confidence": 0.984273
+ },
+ {
+  "text": "isher",
+  "startMs": 121536.66666666666,
+  "endMs": 121926.66666666666,
+  "timestampMs": 9520,
+  "confidence": 0.998347
+ },
+ {
+  "text": ".",
+  "startMs": 121926.66666666666,
+  "endMs": 122186.66666666666,
+  "timestampMs": 9660,
+  "confidence": 0.983211
+ },
+ {
+  "text": "Quick",
+  "startMs": 123526.66666666666,
+  "endMs": 123886.66666666666,
+  "timestampMs": 200,
+  "confidence": 0.874661
+ },
+ {
+  "text": " question",
+  "startMs": 123886.66666666666,
+  "endMs": 124746.66666666666,
+  "timestampMs": 680,
+  "confidence": 0.945017
+ },
+ {
+  "text": ",",
+  "startMs": 124746.66666666666,
+  "endMs": 124786.66666666666,
+  "timestampMs": 1300,
+  "confidence": 0.308588
+ },
+ {
+  "text": " an",
+  "startMs": 124786.66666666666,
+  "endMs": 124886.66666666666,
+  "timestampMs": 1400,
+  "confidence": 0.84322
+ },
+ {
+  "text": " energ",
+  "startMs": 124886.66666666666,
+  "endMs": 125256.66666666666,
+  "timestampMs": 1660,
+  "confidence": 0.992818
+ },
+ {
+  "text": "ized",
+  "startMs": 125256.66666666666,
+  "endMs": 125546.66666666666,
+  "timestampMs": 2180,
+  "confidence": 0.986466
+ },
+ {
+  "text": " electrical",
+  "startMs": 125546.66666666666,
+  "endMs": 126376.66666666666,
+  "timestampMs": 2380,
+  "confidence": 0.981747
+ },
+ {
+  "text": " panel",
+  "startMs": 126376.66666666666,
+  "endMs": 126806.66666666666,
+  "timestampMs": 3140,
+  "confidence": 0.983675
+ },
+ {
+  "text": " is",
+  "startMs": 126806.66666666666,
+  "endMs": 127126.66666666666,
+  "timestampMs": 3440,
+  "confidence": 0.896034
+ },
+ {
+  "text": " on",
+  "startMs": 127126.66666666666,
+  "endMs": 127446.66666666666,
+  "timestampMs": 3600,
+  "confidence": 0.992424
+ },
+ {
+  "text": " fire",
+  "startMs": 127446.66666666666,
+  "endMs": 128146.66666666666,
+  "timestampMs": 4060,
+  "confidence": 0.977792
+ },
+ {
+  "text": ",",
+  "startMs": 128146.66666666666,
+  "endMs": 128166.66666666666,
+  "timestampMs": 4520,
+  "confidence": 0.65741
+ },
+ {
+  "text": " which",
+  "startMs": 128166.66666666666,
+  "endMs": 128346.66666666666,
+  "timestampMs": 4760,
+  "confidence": 0.62872
+ },
+ {
+  "text": " extingu",
+  "startMs": 128346.66666666666,
+  "endMs": 128766.66666666666,
+  "timestampMs": 5120,
+  "confidence": 0.9569
+ },
+ {
+  "text": "isher",
+  "startMs": 128766.66666666666,
+  "endMs": 129066.66666666666,
+  "timestampMs": 5540,
+  "confidence": 0.990317
+ },
+ {
+  "text": " do",
+  "startMs": 129066.66666666666,
+  "endMs": 129186.66666666666,
+  "timestampMs": 5760,
+  "confidence": 0.971614
+ },
+ {
+  "text": " you",
+  "startMs": 129186.66666666666,
+  "endMs": 129516.66666666666,
+  "timestampMs": 5920,
+  "confidence": 0.983794
+ },
+ {
+  "text": " choose",
+  "startMs": 129516.66666666666,
+  "endMs": 130016.66666666666,
+  "timestampMs": 6380,
+  "confidence": 0.96883
+ },
+ {
+  "text": "?",
+  "startMs": 130016.66666666666,
+  "endMs": 130266.66666666666,
+  "timestampMs": 6740,
+  "confidence": 0.729963
+ },
+ {
+  "text": "Remember",
+  "startMs": 135506.66666666663,
+  "endMs": 136296.66666666663,
+  "timestampMs": 340,
+  "confidence": 0.955299
+ },
+ {
+  "text": ",",
+  "startMs": 136296.66666666663,
+  "endMs": 136316.66666666663,
+  "timestampMs": 680,
+  "confidence": 0.773023
+ },
+ {
+  "text": " know",
+  "startMs": 136316.66666666663,
+  "endMs": 136666.66666666663,
+  "timestampMs": 980,
+  "confidence": 0.970412
+ },
+ {
+  "text": " the",
+  "startMs": 136666.66666666663,
+  "endMs": 136886.66666666663,
+  "timestampMs": 1140,
+  "confidence": 0.999314
+ },
+ {
+  "text": " class",
+  "startMs": 136886.66666666663,
+  "endMs": 137306.66666666663,
+  "timestampMs": 1360,
+  "confidence": 0.95868
+ },
+ {
+  "text": " of",
+  "startMs": 137306.66666666663,
+  "endMs": 137476.66666666663,
+  "timestampMs": 1580,
+  "confidence": 0.994805
+ },
+ {
+  "text": " fire",
+  "startMs": 137476.66666666663,
+  "endMs": 137896.66666666663,
+  "timestampMs": 1900,
+  "confidence": 0.984876
+ },
+ {
+  "text": " first",
+  "startMs": 137896.66666666663,
+  "endMs": 138526.66666666663,
+  "timestampMs": 2320,
+  "confidence": 0.996143
+ },
+ {
+  "text": ".",
+  "startMs": 138526.66666666663,
+  "endMs": 138526.66666666663,
+  "timestampMs": 3160,
+  "confidence": 0.729647
+ },
+ {
+  "text": " No",
+  "startMs": 138526.66666666663,
+  "endMs": 138746.66666666663,
+  "timestampMs": 3200,
+  "confidence": 0.444572
+ },
+ {
+  "text": " water",
+  "startMs": 138746.66666666663,
+  "endMs": 139376.66666666663,
+  "timestampMs": 3660,
+  "confidence": 0.999563
+ },
+ {
+  "text": " on",
+  "startMs": 139376.66666666663,
+  "endMs": 139506.66666666663,
+  "timestampMs": 3940,
+  "confidence": 0.998656
+ },
+ {
+  "text": " electrical",
+  "startMs": 139506.66666666663,
+  "endMs": 140586.66666666663,
+  "timestampMs": 4320,
+  "confidence": 0.995607
+ },
+ {
+  "text": " fires",
+  "startMs": 140586.66666666663,
+  "endMs": 141186.66666666663,
+  "timestampMs": 4940,
+  "confidence": 0.998584
+ },
+ {
+  "text": ".",
+  "startMs": 141186.66666666663,
+  "endMs": 141186.66666666663,
+  "timestampMs": 5780,
+  "confidence": 0.6698
+ },
+ {
+  "text": " And",
+  "startMs": 141186.66666666663,
+  "endMs": 141386.66666666663,
+  "timestampMs": 5800,
+  "confidence": 0.997369
+ },
+ {
+  "text": " if",
+  "startMs": 141386.66666666663,
+  "endMs": 141516.66666666663,
+  "timestampMs": 5900,
+  "confidence": 0.99117
+ },
+ {
+  "text": " the",
+  "startMs": 141516.66666666663,
+  "endMs": 141706.66666666663,
+  "timestampMs": 6040,
+  "confidence": 0.997858
+ },
+ {
+  "text": " fire",
+  "startMs": 141706.66666666663,
+  "endMs": 142036.66666666663,
+  "timestampMs": 6400,
+  "confidence": 0.999287
+ },
+ {
+  "text": " doesn",
+  "startMs": 142036.66666666663,
+  "endMs": 142316.66666666663,
+  "timestampMs": 6660,
+  "confidence": 0.998338
+ },
+ {
+  "text": "'t",
+  "startMs": 142316.66666666663,
+  "endMs": 142456.66666666663,
+  "timestampMs": 6800,
+  "confidence": 0.999786
+ },
+ {
+  "text": " go",
+  "startMs": 142456.66666666663,
+  "endMs": 142576.66666666663,
+  "timestampMs": 6960,
+  "confidence": 0.99415
+ },
+ {
+  "text": " out",
+  "startMs": 142576.66666666663,
+  "endMs": 142766.66666666663,
+  "timestampMs": 7240,
+  "confidence": 0.99943
+ },
+ {
+  "text": ",",
+  "startMs": 142766.66666666663,
+  "endMs": 142946.66666666663,
+  "timestampMs": 7420,
+  "confidence": 0.972142
+ },
+ {
+  "text": " get",
+  "startMs": 142946.66666666663,
+  "endMs": 143166.66666666663,
+  "timestampMs": 7560,
+  "confidence": 0.772946
+ },
+ {
+  "text": " out",
+  "startMs": 143166.66666666663,
+  "endMs": 143386.66666666663,
+  "timestampMs": 7780,
+  "confidence": 0.996177
+ },
+ {
+  "text": " and",
+  "startMs": 143386.66666666663,
+  "endMs": 144266.66666666663,
+  "timestampMs": 7980,
+  "confidence": 0.893094
+ },
+ {
+  "text": " raise",
+  "startMs": 144266.66666666663,
+  "endMs": 144386.66666666663,
+  "timestampMs": 8240,
+  "confidence": 0.995215
+ },
+ {
+  "text": " the",
+  "startMs": 144386.66666666663,
+  "endMs": 144756.66666666663,
+  "timestampMs": 8560,
+  "confidence": 0.990652
+ },
+ {
+  "text": " alarm",
+  "startMs": 144756.66666666663,
+  "endMs": 145386.66666666663,
+  "timestampMs": 8940,
+  "confidence": 0.999127
+ },
+ {
+  "text": ".",
+  "startMs": 145386.66666666663,
+  "endMs": 145786.66666666663,
+  "timestampMs": 9240,
+  "confidence": 0.98692
+ }
+]

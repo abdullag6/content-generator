@@ -1,0 +1,13 @@
+{
+  "name": "content-generator",
+  "owner": {
+    "name": "Content Generator"
+  },
+  "plugins": [
+    {
+      "name": "content-generator",
+      "source": "./plugin",
+      "description": "إنيميشن تدريبي للسلامة في محطات الكهرباء"
+    }
+  ]
+}

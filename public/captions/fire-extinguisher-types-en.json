@@ -1,0 +1,1864 @@
+[
+ {
+  "text": "In",
+  "startMs": 70,
+  "endMs": 160,
+  "timestampMs": 115,
+  "confidence": 1
+ },
+ {
+  "text": " this",
+  "startMs": 160,
+  "endMs": 480,
+  "timestampMs": 320,
+  "confidence": 1
+ },
+ {
+  "text": " lesson,",
+  "startMs": 480,
+  "endMs": 1140,
+  "timestampMs": 810,
+  "confidence": 1
+ },
+ {
+  "text": " we",
+  "startMs": 1140,
+  "endMs": 1290,
+  "timestampMs": 1215,
+  "confidence": 1
+ },
+ {
+  "text": " cover",
+  "startMs": 1290,
+  "endMs": 1700,
+  "timestampMs": 1495,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 1700,
+  "endMs": 1940,
+  "timestampMs": 1820,
+  "confidence": 1
+ },
+ {
+  "text": " classes",
+  "startMs": 1940,
+  "endMs": 2510,
+  "timestampMs": 2225,
+  "confidence": 1
+ },
+ {
+  "text": " of",
+  "startMs": 2510,
+  "endMs": 2660,
+  "timestampMs": 2585,
+  "confidence": 1
+ },
+ {
+  "text": " fire,",
+  "startMs": 2660,
+  "endMs": 3280,
+  "timestampMs": 2970,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 3280,
+  "endMs": 3380,
+  "timestampMs": 3330,
+  "confidence": 1
+ },
+ {
+  "text": " right",
+  "startMs": 3380,
+  "endMs": 3680,
+  "timestampMs": 3530,
+  "confidence": 1
+ },
+ {
+  "text": " extinguisher",
+  "startMs": 3680,
+  "endMs": 4390,
+  "timestampMs": 4035,
+  "confidence": 1
+ },
+ {
+  "text": " for",
+  "startMs": 4390,
+  "endMs": 4640,
+  "timestampMs": 4515,
+  "confidence": 1
+ },
+ {
+  "text": " each",
+  "startMs": 4640,
+  "endMs": 4800,
+  "timestampMs": 4720,
+  "confidence": 1
+ },
+ {
+  "text": " class,",
+  "startMs": 4800,
+  "endMs": 5360,
+  "timestampMs": 5080,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 5360,
+  "endMs": 5520,
+  "timestampMs": 5440,
+  "confidence": 1
+ },
+ {
+  "text": " how",
+  "startMs": 5520,
+  "endMs": 5680,
+  "timestampMs": 5600,
+  "confidence": 1
+ },
+ {
+  "text": " to",
+  "startMs": 5680,
+  "endMs": 5880,
+  "timestampMs": 5780,
+  "confidence": 1
+ },
+ {
+  "text": " use",
+  "startMs": 5880,
+  "endMs": 6180,
+  "timestampMs": 6030,
+  "confidence": 1
+ },
+ {
+  "text": " it.",
+  "startMs": 6180,
+  "endMs": 6500,
+  "timestampMs": 6340,
+  "confidence": 1
+ },
+ {
+  "text": "Fires",
+  "startMs": 7463,
+  "endMs": 7783,
+  "timestampMs": 7623,
+  "confidence": 1
+ },
+ {
+  "text": " are",
+  "startMs": 7783,
+  "endMs": 8053,
+  "timestampMs": 7918,
+  "confidence": 1
+ },
+ {
+  "text": " grouped",
+  "startMs": 8053,
+  "endMs": 8743,
+  "timestampMs": 8398,
+  "confidence": 1
+ },
+ {
+  "text": " into",
+  "startMs": 8743,
+  "endMs": 9073,
+  "timestampMs": 8908,
+  "confidence": 1
+ },
+ {
+  "text": " five",
+  "startMs": 9073,
+  "endMs": 9403,
+  "timestampMs": 9238,
+  "confidence": 1
+ },
+ {
+  "text": " classes.",
+  "startMs": 9403,
+  "endMs": 10073,
+  "timestampMs": 9738,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 10073,
+  "endMs": 10483,
+  "timestampMs": 10278,
+  "confidence": 1
+ },
+ {
+  "text": " A",
+  "startMs": 10483,
+  "endMs": 10563,
+  "timestampMs": 10523,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 10563,
+  "endMs": 10723,
+  "timestampMs": 10643,
+  "confidence": 1
+ },
+ {
+  "text": " ordinary",
+  "startMs": 10723,
+  "endMs": 11483,
+  "timestampMs": 11103,
+  "confidence": 1
+ },
+ {
+  "text": " combustibles.",
+  "startMs": 11483,
+  "endMs": 12673,
+  "timestampMs": 12078,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 12673,
+  "endMs": 13153,
+  "timestampMs": 12913,
+  "confidence": 1
+ },
+ {
+  "text": " B",
+  "startMs": 13153,
+  "endMs": 13243,
+  "timestampMs": 13198,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 13243,
+  "endMs": 13423,
+  "timestampMs": 13333,
+  "confidence": 1
+ },
+ {
+  "text": " flammable",
+  "startMs": 13423,
+  "endMs": 14293,
+  "timestampMs": 13858,
+  "confidence": 1
+ },
+ {
+  "text": " liquids",
+  "startMs": 14293,
+  "endMs": 14953,
+  "timestampMs": 14623,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 14953,
+  "endMs": 15463,
+  "timestampMs": 15208,
+  "confidence": 1
+ },
+ {
+  "text": " gases.",
+  "startMs": 15463,
+  "endMs": 16073,
+  "timestampMs": 15768,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 16073,
+  "endMs": 16533,
+  "timestampMs": 16303,
+  "confidence": 1
+ },
+ {
+  "text": " C",
+  "startMs": 16533,
+  "endMs": 16623,
+  "timestampMs": 16578,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 16623,
+  "endMs": 16803,
+  "timestampMs": 16713,
+  "confidence": 1
+ },
+ {
+  "text": " energized",
+  "startMs": 16803,
+  "endMs": 17623,
+  "timestampMs": 17213,
+  "confidence": 1
+ },
+ {
+  "text": " electrical",
+  "startMs": 17623,
+  "endMs": 18863,
+  "timestampMs": 18243,
+  "confidence": 1
+ },
+ {
+  "text": " equipment.",
+  "startMs": 18863,
+  "endMs": 19673,
+  "timestampMs": 19268,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 19673,
+  "endMs": 20203,
+  "timestampMs": 19938,
+  "confidence": 1
+ },
+ {
+  "text": " D",
+  "startMs": 20203,
+  "endMs": 20303,
+  "timestampMs": 20253,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 20303,
+  "endMs": 20513,
+  "timestampMs": 20408,
+  "confidence": 1
+ },
+ {
+  "text": " combustible",
+  "startMs": 20513,
+  "endMs": 21663,
+  "timestampMs": 21088,
+  "confidence": 1
+ },
+ {
+  "text": " metals.",
+  "startMs": 21663,
+  "endMs": 22353,
+  "timestampMs": 22008,
+  "confidence": 1
+ },
+ {
+  "text": " And",
+  "startMs": 22353,
+  "endMs": 22633,
+  "timestampMs": 22493,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 22633,
+  "endMs": 23103,
+  "timestampMs": 22868,
+  "confidence": 1
+ },
+ {
+  "text": " K",
+  "startMs": 23103,
+  "endMs": 23193,
+  "timestampMs": 23148,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 23193,
+  "endMs": 23423,
+  "timestampMs": 23308,
+  "confidence": 1
+ },
+ {
+  "text": " cooking",
+  "startMs": 23423,
+  "endMs": 24093,
+  "timestampMs": 23758,
+  "confidence": 1
+ },
+ {
+  "text": " oils",
+  "startMs": 24093,
+  "endMs": 24423,
+  "timestampMs": 24258,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 24423,
+  "endMs": 24703,
+  "timestampMs": 24563,
+  "confidence": 1
+ },
+ {
+  "text": " fats.",
+  "startMs": 24703,
+  "endMs": 25393,
+  "timestampMs": 25048,
+  "confidence": 1
+ },
+ {
+  "text": "Water",
+  "startMs": 26157,
+  "endMs": 26497,
+  "timestampMs": 26327,
+  "confidence": 1
+ },
+ {
+  "text": " extinguishers",
+  "startMs": 26497,
+  "endMs": 27607,
+  "timestampMs": 27052,
+  "confidence": 1
+ },
+ {
+  "text": " are",
+  "startMs": 27607,
+  "endMs": 27857,
+  "timestampMs": 27732,
+  "confidence": 1
+ },
+ {
+  "text": " for",
+  "startMs": 27857,
+  "endMs": 28107,
+  "timestampMs": 27982,
+  "confidence": 1
+ },
+ {
+  "text": " Class",
+  "startMs": 28107,
+  "endMs": 28537,
+  "timestampMs": 28322,
+  "confidence": 1
+ },
+ {
+  "text": " A",
+  "startMs": 28537,
+  "endMs": 28707,
+  "timestampMs": 28622,
+  "confidence": 1
+ },
+ {
+  "text": " fires",
+  "startMs": 28707,
+  "endMs": 29127,
+  "timestampMs": 28917,
+  "confidence": 1
+ },
+ {
+  "text": " only.",
+  "startMs": 29127,
+  "endMs": 29767,
+  "timestampMs": 29447,
+  "confidence": 1
+ },
+ {
+  "text": " Never",
+  "startMs": 29767,
+  "endMs": 30197,
+  "timestampMs": 29982,
+  "confidence": 1
+ },
+ {
+  "text": " use",
+  "startMs": 30197,
+  "endMs": 30447,
+  "timestampMs": 30322,
+  "confidence": 1
+ },
+ {
+  "text": " them",
+  "startMs": 30447,
+  "endMs": 30787,
+  "timestampMs": 30617,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 30787,
+  "endMs": 30957,
+  "timestampMs": 30872,
+  "confidence": 1
+ },
+ {
+  "text": " electrical",
+  "startMs": 30957,
+  "endMs": 31817,
+  "timestampMs": 31387,
+  "confidence": 1
+ },
+ {
+  "text": " or",
+  "startMs": 31817,
+  "endMs": 32077,
+  "timestampMs": 31947,
+  "confidence": 1
+ },
+ {
+  "text": " oil",
+  "startMs": 32077,
+  "endMs": 32237,
+  "timestampMs": 32157,
+  "confidence": 1
+ },
+ {
+  "text": " fires.",
+  "startMs": 32237,
+  "endMs": 32967,
+  "timestampMs": 32602,
+  "confidence": 1
+ },
+ {
+  "text": "Foam",
+  "startMs": 34207,
+  "endMs": 34407,
+  "timestampMs": 34307,
+  "confidence": 1
+ },
+ {
+  "text": " works",
+  "startMs": 34407,
+  "endMs": 34847,
+  "timestampMs": 34627,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 34847,
+  "endMs": 35007,
+  "timestampMs": 34927,
+  "confidence": 1
+ },
+ {
+  "text": " ordinary",
+  "startMs": 35007,
+  "endMs": 35697,
+  "timestampMs": 35352,
+  "confidence": 1
+ },
+ {
+  "text": " combustibles",
+  "startMs": 35697,
+  "endMs": 36767,
+  "timestampMs": 36232,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 36767,
+  "endMs": 37027,
+  "timestampMs": 36897,
+  "confidence": 1
+ },
+ {
+  "text": " flammable",
+  "startMs": 37027,
+  "endMs": 37907,
+  "timestampMs": 37467,
+  "confidence": 1
+ },
+ {
+  "text": " liquids.",
+  "startMs": 37907,
+  "endMs": 38547,
+  "timestampMs": 38227,
+  "confidence": 1
+ },
+ {
+  "text": " Do",
+  "startMs": 38547,
+  "endMs": 38697,
+  "timestampMs": 38622,
+  "confidence": 1
+ },
+ {
+  "text": " not",
+  "startMs": 38697,
+  "endMs": 38927,
+  "timestampMs": 38812,
+  "confidence": 1
+ },
+ {
+  "text": " use",
+  "startMs": 38927,
+  "endMs": 39157,
+  "timestampMs": 39042,
+  "confidence": 1
+ },
+ {
+  "text": " it",
+  "startMs": 39157,
+  "endMs": 39327,
+  "timestampMs": 39242,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 39327,
+  "endMs": 39457,
+  "timestampMs": 39392,
+  "confidence": 1
+ },
+ {
+  "text": " energized",
+  "startMs": 39457,
+  "endMs": 40127,
+  "timestampMs": 39792,
+  "confidence": 1
+ },
+ {
+  "text": " equipment.",
+  "startMs": 40127,
+  "endMs": 41107,
+  "timestampMs": 40617,
+  "confidence": 1
+ },
+ {
+  "text": "Carbon",
+  "startMs": 42087,
+  "endMs": 42577,
+  "timestampMs": 42332,
+  "confidence": 1
+ },
+ {
+  "text": " dioxide",
+  "startMs": 42577,
+  "endMs": 43177,
+  "timestampMs": 42877,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 43177,
+  "endMs": 43347,
+  "timestampMs": 43262,
+  "confidence": 1
+ },
+ {
+  "text": " for",
+  "startMs": 43347,
+  "endMs": 43597,
+  "timestampMs": 43472,
+  "confidence": 1
+ },
+ {
+  "text": " flammable",
+  "startMs": 43597,
+  "endMs": 44357,
+  "timestampMs": 43977,
+  "confidence": 1
+ },
+ {
+  "text": " liquids",
+  "startMs": 44357,
+  "endMs": 44987,
+  "timestampMs": 44672,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 44987,
+  "endMs": 45217,
+  "timestampMs": 45102,
+  "confidence": 1
+ },
+ {
+  "text": " electrical",
+  "startMs": 45217,
+  "endMs": 46067,
+  "timestampMs": 45642,
+  "confidence": 1
+ },
+ {
+  "text": " equipment,",
+  "startMs": 46067,
+  "endMs": 46817,
+  "timestampMs": 46442,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 46817,
+  "endMs": 46987,
+  "timestampMs": 46902,
+  "confidence": 1
+ },
+ {
+  "text": " it",
+  "startMs": 46987,
+  "endMs": 47097,
+  "timestampMs": 47042,
+  "confidence": 1
+ },
+ {
+  "text": " leaves",
+  "startMs": 47097,
+  "endMs": 47447,
+  "timestampMs": 47272,
+  "confidence": 1
+ },
+ {
+  "text": " no",
+  "startMs": 47447,
+  "endMs": 47587,
+  "timestampMs": 47517,
+  "confidence": 1
+ },
+ {
+  "text": " residue.",
+  "startMs": 47587,
+  "endMs": 48767,
+  "timestampMs": 48177,
+  "confidence": 1
+ },
+ {
+  "text": " Don't",
+  "startMs": 48767,
+  "endMs": 49167,
+  "timestampMs": 48967,
+  "confidence": 1
+ },
+ {
+  "text": " hold",
+  "startMs": 49167,
+  "endMs": 49487,
+  "timestampMs": 49327,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 49487,
+  "endMs": 49727,
+  "timestampMs": 49607,
+  "confidence": 1
+ },
+ {
+  "text": " horn,",
+  "startMs": 49727,
+  "endMs": 50047,
+  "timestampMs": 49887,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 50047,
+  "endMs": 50287,
+  "timestampMs": 50167,
+  "confidence": 1
+ },
+ {
+  "text": " take",
+  "startMs": 50287,
+  "endMs": 50617,
+  "timestampMs": 50452,
+  "confidence": 1
+ },
+ {
+  "text": " care",
+  "startMs": 50617,
+  "endMs": 50927,
+  "timestampMs": 50772,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 50927,
+  "endMs": 51087,
+  "timestampMs": 51007,
+  "confidence": 1
+ },
+ {
+  "text": " enclosed",
+  "startMs": 51087,
+  "endMs": 51737,
+  "timestampMs": 51412,
+  "confidence": 1
+ },
+ {
+  "text": " spaces.",
+  "startMs": 51737,
+  "endMs": 52267,
+  "timestampMs": 52002,
+  "confidence": 1
+ },
+ {
+  "text": "Multipurpose",
+  "startMs": 53193,
+  "endMs": 54023,
+  "timestampMs": 53608,
+  "confidence": 1
+ },
+ {
+  "text": " dry",
+  "startMs": 54023,
+  "endMs": 54203,
+  "timestampMs": 54113,
+  "confidence": 1
+ },
+ {
+  "text": " chemical",
+  "startMs": 54203,
+  "endMs": 54783,
+  "timestampMs": 54493,
+  "confidence": 1
+ },
+ {
+  "text": " covers",
+  "startMs": 54783,
+  "endMs": 55283,
+  "timestampMs": 55033,
+  "confidence": 1
+ },
+ {
+  "text": " Classes",
+  "startMs": 55283,
+  "endMs": 55883,
+  "timestampMs": 55583,
+  "confidence": 1
+ },
+ {
+  "text": " A,",
+  "startMs": 55883,
+  "endMs": 56403,
+  "timestampMs": 56143,
+  "confidence": 1
+ },
+ {
+  "text": " B,",
+  "startMs": 56403,
+  "endMs": 56913,
+  "timestampMs": 56658,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 56913,
+  "endMs": 58013,
+  "timestampMs": 57463,
+  "confidence": 1
+ },
+ {
+  "text": " C,",
+  "startMs": 58013,
+  "endMs": 58013,
+  "timestampMs": 58013,
+  "confidence": 1
+ },
+ {
+  "text": " but",
+  "startMs": 58013,
+  "endMs": 58303,
+  "timestampMs": 58158,
+  "confidence": 1
+ },
+ {
+  "text": " its",
+  "startMs": 58303,
+  "endMs": 58653,
+  "timestampMs": 58478,
+  "confidence": 1
+ },
+ {
+  "text": " residue",
+  "startMs": 58653,
+  "endMs": 59293,
+  "timestampMs": 58973,
+  "confidence": 1
+ },
+ {
+  "text": " can",
+  "startMs": 59293,
+  "endMs": 59583,
+  "timestampMs": 59438,
+  "confidence": 1
+ },
+ {
+  "text": " damage",
+  "startMs": 59583,
+  "endMs": 60163,
+  "timestampMs": 59873,
+  "confidence": 1
+ },
+ {
+  "text": " electronics.",
+  "startMs": 60163,
+  "endMs": 61533,
+  "timestampMs": 60848,
+  "confidence": 1
+ },
+ {
+  "text": "Class",
+  "startMs": 61490,
+  "endMs": 61890,
+  "timestampMs": 61690,
+  "confidence": 1
+ },
+ {
+  "text": " D",
+  "startMs": 61890,
+  "endMs": 61960,
+  "timestampMs": 61925,
+  "confidence": 1
+ },
+ {
+  "text": " dry",
+  "startMs": 61960,
+  "endMs": 62240,
+  "timestampMs": 62100,
+  "confidence": 1
+ },
+ {
+  "text": " powder",
+  "startMs": 62240,
+  "endMs": 62780,
+  "timestampMs": 62510,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 62780,
+  "endMs": 63200,
+  "timestampMs": 62990,
+  "confidence": 1
+ },
+ {
+  "text": " for",
+  "startMs": 63200,
+  "endMs": 63260,
+  "timestampMs": 63230,
+  "confidence": 1
+ },
+ {
+  "text": " combustible",
+  "startMs": 63260,
+  "endMs": 64280,
+  "timestampMs": 63770,
+  "confidence": 1
+ },
+ {
+  "text": " metal",
+  "startMs": 64280,
+  "endMs": 64750,
+  "timestampMs": 64515,
+  "confidence": 1
+ },
+ {
+  "text": " fires",
+  "startMs": 64750,
+  "endMs": 65220,
+  "timestampMs": 64985,
+  "confidence": 1
+ },
+ {
+  "text": " only.",
+  "startMs": 65220,
+  "endMs": 66400,
+  "timestampMs": 65810,
+  "confidence": 1
+ },
+ {
+  "text": "Wet",
+  "startMs": 68450,
+  "endMs": 68730,
+  "timestampMs": 68590,
+  "confidence": 1
+ },
+ {
+  "text": " chemical",
+  "startMs": 68730,
+  "endMs": 69310,
+  "timestampMs": 69020,
+  "confidence": 1
+ },
+ {
+  "text": " extinguishers",
+  "startMs": 69310,
+  "endMs": 70440,
+  "timestampMs": 69875,
+  "confidence": 1
+ },
+ {
+  "text": " are",
+  "startMs": 70440,
+  "endMs": 70580,
+  "timestampMs": 70510,
+  "confidence": 1
+ },
+ {
+  "text": " made",
+  "startMs": 70580,
+  "endMs": 70910,
+  "timestampMs": 70745,
+  "confidence": 1
+ },
+ {
+  "text": " for",
+  "startMs": 70910,
+  "endMs": 71060,
+  "timestampMs": 70985,
+  "confidence": 1
+ },
+ {
+  "text": " cooking",
+  "startMs": 71060,
+  "endMs": 71590,
+  "timestampMs": 71325,
+  "confidence": 1
+ },
+ {
+  "text": " oil",
+  "startMs": 71590,
+  "endMs": 71840,
+  "timestampMs": 71715,
+  "confidence": 1
+ },
+ {
+  "text": " fires.",
+  "startMs": 71840,
+  "endMs": 72440,
+  "timestampMs": 72140,
+  "confidence": 1
+ },
+ {
+  "text": "This",
+  "startMs": 75480,
+  "endMs": 75780,
+  "timestampMs": 75630,
+  "confidence": 1
+ },
+ {
+  "text": " chart",
+  "startMs": 75780,
+  "endMs": 76250,
+  "timestampMs": 76015,
+  "confidence": 1
+ },
+ {
+  "text": " sums",
+  "startMs": 76250,
+  "endMs": 76840,
+  "timestampMs": 76545,
+  "confidence": 1
+ },
+ {
+  "text": " up",
+  "startMs": 76840,
+  "endMs": 76940,
+  "timestampMs": 76890,
+  "confidence": 1
+ },
+ {
+  "text": " which",
+  "startMs": 76940,
+  "endMs": 77150,
+  "timestampMs": 77045,
+  "confidence": 1
+ },
+ {
+  "text": " extinguisher",
+  "startMs": 77150,
+  "endMs": 77910,
+  "timestampMs": 77530,
+  "confidence": 1
+ },
+ {
+  "text": " to",
+  "startMs": 77910,
+  "endMs": 78120,
+  "timestampMs": 78015,
+  "confidence": 1
+ },
+ {
+  "text": " use",
+  "startMs": 78120,
+  "endMs": 78440,
+  "timestampMs": 78280,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 78440,
+  "endMs": 78710,
+  "timestampMs": 78575,
+  "confidence": 1
+ },
+ {
+  "text": " each",
+  "startMs": 78710,
+  "endMs": 78920,
+  "timestampMs": 78815,
+  "confidence": 1
+ },
+ {
+  "text": " class",
+  "startMs": 78920,
+  "endMs": 79260,
+  "timestampMs": 79090,
+  "confidence": 1
+ },
+ {
+  "text": " of",
+  "startMs": 79260,
+  "endMs": 79530,
+  "timestampMs": 79395,
+  "confidence": 1
+ },
+ {
+  "text": " fire.",
+  "startMs": 79530,
+  "endMs": 79900,
+  "timestampMs": 79715,
+  "confidence": 1
+ },
+ {
+  "text": "To",
+  "startMs": 86440,
+  "endMs": 86550,
+  "timestampMs": 86495,
+  "confidence": 1
+ },
+ {
+  "text": " use",
+  "startMs": 86550,
+  "endMs": 86780,
+  "timestampMs": 86665,
+  "confidence": 1
+ },
+ {
+  "text": " it,",
+  "startMs": 86780,
+  "endMs": 87080,
+  "timestampMs": 86930,
+  "confidence": 1
+ },
+ {
+  "text": " remember",
+  "startMs": 87080,
+  "endMs": 87690,
+  "timestampMs": 87385,
+  "confidence": 1
+ },
+ {
+  "text": " PASS.",
+  "startMs": 87690,
+  "endMs": 88240,
+  "timestampMs": 87965,
+  "confidence": 1
+ },
+ {
+  "text": " First,",
+  "startMs": 88240,
+  "endMs": 88780,
+  "timestampMs": 88510,
+  "confidence": 1
+ },
+ {
+  "text": " pull",
+  "startMs": 88780,
+  "endMs": 89100,
+  "timestampMs": 88940,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 89100,
+  "endMs": 89340,
+  "timestampMs": 89220,
+  "confidence": 1
+ },
+ {
+  "text": " pin.",
+  "startMs": 89340,
+  "endMs": 89800,
+  "timestampMs": 89570,
+  "confidence": 1
+ },
+ {
+  "text": "Second,",
+  "startMs": 92470,
+  "endMs": 93060,
+  "timestampMs": 92765,
+  "confidence": 1
+ },
+ {
+  "text": " aim",
+  "startMs": 93060,
+  "endMs": 93310,
+  "timestampMs": 93185,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 93310,
+  "endMs": 93560,
+  "timestampMs": 93435,
+  "confidence": 1
+ },
+ {
+  "text": " nozzle",
+  "startMs": 93560,
+  "endMs": 94080,
+  "timestampMs": 93820,
+  "confidence": 1
+ },
+ {
+  "text": " at",
+  "startMs": 94080,
+  "endMs": 94240,
+  "timestampMs": 94160,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 94240,
+  "endMs": 94470,
+  "timestampMs": 94355,
+  "confidence": 1
+ },
+ {
+  "text": " base",
+  "startMs": 94470,
+  "endMs": 94830,
+  "timestampMs": 94650,
+  "confidence": 1
+ },
+ {
+  "text": " of",
+  "startMs": 94830,
+  "endMs": 94960,
+  "timestampMs": 94895,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 94960,
+  "endMs": 95210,
+  "timestampMs": 95085,
+  "confidence": 1
+ },
+ {
+  "text": " fire,",
+  "startMs": 95210,
+  "endMs": 95680,
+  "timestampMs": 95445,
+  "confidence": 1
+ },
+ {
+  "text": " from",
+  "startMs": 95680,
+  "endMs": 95860,
+  "timestampMs": 95770,
+  "confidence": 1
+ },
+ {
+  "text": " a",
+  "startMs": 95860,
+  "endMs": 95920,
+  "timestampMs": 95890,
+  "confidence": 1
+ },
+ {
+  "text": " safe",
+  "startMs": 95920,
+  "endMs": 96270,
+  "timestampMs": 96095,
+  "confidence": 1
+ },
+ {
+  "text": " distance,",
+  "startMs": 96270,
+  "endMs": 97120,
+  "timestampMs": 96695,
+  "confidence": 1
+ },
+ {
+  "text": " with",
+  "startMs": 97120,
+  "endMs": 97210,
+  "timestampMs": 97165,
+  "confidence": 1
+ },
+ {
+  "text": " your",
+  "startMs": 97210,
+  "endMs": 97500,
+  "timestampMs": 97355,
+  "confidence": 1
+ },
+ {
+  "text": " exit",
+  "startMs": 97500,
+  "endMs": 97900,
+  "timestampMs": 97700,
+  "confidence": 1
+ },
+ {
+  "text": " behind",
+  "startMs": 97900,
+  "endMs": 98390,
+  "timestampMs": 98145,
+  "confidence": 1
+ },
+ {
+  "text": " you.",
+  "startMs": 98390,
+  "endMs": 98480,
+  "timestampMs": 98435,
+  "confidence": 1
+ },
+ {
+  "text": "Third,",
+  "startMs": 99587,
+  "endMs": 99827,
+  "timestampMs": 99707,
+  "confidence": 1
+ },
+ {
+  "text": " squeeze",
+  "startMs": 99827,
+  "endMs": 100217,
+  "timestampMs": 100022,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 100217,
+  "endMs": 100377,
+  "timestampMs": 100297,
+  "confidence": 1
+ },
+ {
+  "text": " handle",
+  "startMs": 100377,
+  "endMs": 100697,
+  "timestampMs": 100537,
+  "confidence": 1
+ },
+ {
+  "text": " steadily.",
+  "startMs": 100697,
+  "endMs": 101327,
+  "timestampMs": 101012,
+  "confidence": 1
+ },
+ {
+  "text": "Fourth,",
+  "startMs": 105607,
+  "endMs": 106047,
+  "timestampMs": 105827,
+  "confidence": 1
+ },
+ {
+  "text": " sweep",
+  "startMs": 106047,
+  "endMs": 106417,
+  "timestampMs": 106232,
+  "confidence": 1
+ },
+ {
+  "text": " from",
+  "startMs": 106417,
+  "endMs": 106707,
+  "timestampMs": 106562,
+  "confidence": 1
+ },
+ {
+  "text": " side",
+  "startMs": 106707,
+  "endMs": 106997,
+  "timestampMs": 106852,
+  "confidence": 1
+ },
+ {
+  "text": " to",
+  "startMs": 106997,
+  "endMs": 107137,
+  "timestampMs": 107067,
+  "confidence": 1
+ },
+ {
+  "text": " side",
+  "startMs": 107137,
+  "endMs": 107467,
+  "timestampMs": 107302,
+  "confidence": 1
+ },
+ {
+  "text": " until",
+  "startMs": 107467,
+  "endMs": 107907,
+  "timestampMs": 107687,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 107907,
+  "endMs": 108167,
+  "timestampMs": 108037,
+  "confidence": 1
+ },
+ {
+  "text": " fire",
+  "startMs": 108167,
+  "endMs": 108517,
+  "timestampMs": 108342,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 108517,
+  "endMs": 108667,
+  "timestampMs": 108592,
+  "confidence": 1
+ },
+ {
+  "text": " out,",
+  "startMs": 108667,
+  "endMs": 109207,
+  "timestampMs": 108937,
+  "confidence": 1
+ },
+ {
+  "text": " then",
+  "startMs": 109207,
+  "endMs": 109357,
+  "timestampMs": 109282,
+  "confidence": 1
+ },
+ {
+  "text": " keep",
+  "startMs": 109357,
+  "endMs": 109567,
+  "timestampMs": 109462,
+  "confidence": 1
+ },
+ {
+  "text": " watching",
+  "startMs": 109567,
+  "endMs": 110027,
+  "timestampMs": 109797,
+  "confidence": 1
+ },
+ {
+  "text": " it.",
+  "startMs": 110027,
+  "endMs": 110267,
+  "timestampMs": 110147,
+  "confidence": 1
+ },
+ {
+  "text": "A",
+  "startMs": 112547,
+  "endMs": 112587,
+  "timestampMs": 112567,
+  "confidence": 1
+ },
+ {
+  "text": " common",
+  "startMs": 112587,
+  "endMs": 113017,
+  "timestampMs": 112802,
+  "confidence": 1
+ },
+ {
+  "text": " mistake",
+  "startMs": 113017,
+  "endMs": 113567,
+  "timestampMs": 113292,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 113567,
+  "endMs": 113727,
+  "timestampMs": 113647,
+  "confidence": 1
+ },
+ {
+  "text": " spraying",
+  "startMs": 113727,
+  "endMs": 114357,
+  "timestampMs": 114042,
+  "confidence": 1
+ },
+ {
+  "text": " water",
+  "startMs": 114357,
+  "endMs": 114787,
+  "timestampMs": 114572,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 114787,
+  "endMs": 114947,
+  "timestampMs": 114867,
+  "confidence": 1
+ },
+ {
+  "text": " energized",
+  "startMs": 114947,
+  "endMs": 115697,
+  "timestampMs": 115322,
+  "confidence": 1
+ },
+ {
+  "text": " equipment.",
+  "startMs": 115697,
+  "endMs": 116887,
+  "timestampMs": 116292,
+  "confidence": 1
+ },
+ {
+  "text": " The",
+  "startMs": 116887,
+  "endMs": 117197,
+  "timestampMs": 117042,
+  "confidence": 1
+ },
+ {
+  "text": " right",
+  "startMs": 117197,
+  "endMs": 117707,
+  "timestampMs": 117452,
+  "confidence": 1
+ },
+ {
+  "text": " way",
+  "startMs": 117707,
+  "endMs": 118127,
+  "timestampMs": 117917,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 118127,
+  "endMs": 118217,
+  "timestampMs": 118172,
+  "confidence": 1
+ },
+ {
+  "text": " a",
+  "startMs": 118217,
+  "endMs": 118417,
+  "timestampMs": 118317,
+  "confidence": 1
+ },
+ {
+  "text": " carbon",
+  "startMs": 118417,
+  "endMs": 118937,
+  "timestampMs": 118677,
+  "confidence": 1
+ },
+ {
+  "text": " dioxide",
+  "startMs": 118937,
+  "endMs": 119687,
+  "timestampMs": 119312,
+  "confidence": 1
+ },
+ {
+  "text": " or",
+  "startMs": 119687,
+  "endMs": 120187,
+  "timestampMs": 119937,
+  "confidence": 1
+ },
+ {
+  "text": " dry",
+  "startMs": 120187,
+  "endMs": 120367,
+  "timestampMs": 120277,
+  "confidence": 1
+ },
+ {
+  "text": " chemical",
+  "startMs": 120367,
+  "endMs": 121407,
+  "timestampMs": 120887,
+  "confidence": 1
+ },
+ {
+  "text": " extinguisher.",
+  "startMs": 121407,
+  "endMs": 122187,
+  "timestampMs": 121797,
+  "confidence": 1
+ },
+ {
+  "text": "Quick",
+  "startMs": 123527,
+  "endMs": 123887,
+  "timestampMs": 123707,
+  "confidence": 1
+ },
+ {
+  "text": " question.",
+  "startMs": 123887,
+  "endMs": 124787,
+  "timestampMs": 124337,
+  "confidence": 1
+ },
+ {
+  "text": " An",
+  "startMs": 124787,
+  "endMs": 124887,
+  "timestampMs": 124837,
+  "confidence": 1
+ },
+ {
+  "text": " energized",
+  "startMs": 124887,
+  "endMs": 125547,
+  "timestampMs": 125217,
+  "confidence": 1
+ },
+ {
+  "text": " electrical",
+  "startMs": 125547,
+  "endMs": 126377,
+  "timestampMs": 125962,
+  "confidence": 1
+ },
+ {
+  "text": " panel",
+  "startMs": 126377,
+  "endMs": 126807,
+  "timestampMs": 126592,
+  "confidence": 1
+ },
+ {
+  "text": " is",
+  "startMs": 126807,
+  "endMs": 127127,
+  "timestampMs": 126967,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 127127,
+  "endMs": 127447,
+  "timestampMs": 127287,
+  "confidence": 1
+ },
+ {
+  "text": " fire.",
+  "startMs": 127447,
+  "endMs": 128167,
+  "timestampMs": 127807,
+  "confidence": 1
+ },
+ {
+  "text": " Which",
+  "startMs": 128167,
+  "endMs": 128347,
+  "timestampMs": 128257,
+  "confidence": 1
+ },
+ {
+  "text": " extinguisher",
+  "startMs": 128347,
+  "endMs": 129067,
+  "timestampMs": 128707,
+  "confidence": 1
+ },
+ {
+  "text": " do",
+  "startMs": 129067,
+  "endMs": 129187,
+  "timestampMs": 129127,
+  "confidence": 1
+ },
+ {
+  "text": " you",
+  "startMs": 129187,
+  "endMs": 129517,
+  "timestampMs": 129352,
+  "confidence": 1
+ },
+ {
+  "text": " choose?",
+  "startMs": 129517,
+  "endMs": 130267,
+  "timestampMs": 129892,
+  "confidence": 1
+ },
+ {
+  "text": "Remember.",
+  "startMs": 135507,
+  "endMs": 136317,
+  "timestampMs": 135912,
+  "confidence": 1
+ },
+ {
+  "text": " Know",
+  "startMs": 136317,
+  "endMs": 136667,
+  "timestampMs": 136492,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 136667,
+  "endMs": 136887,
+  "timestampMs": 136777,
+  "confidence": 1
+ },
+ {
+  "text": " class",
+  "startMs": 136887,
+  "endMs": 137307,
+  "timestampMs": 137097,
+  "confidence": 1
+ },
+ {
+  "text": " of",
+  "startMs": 137307,
+  "endMs": 137477,
+  "timestampMs": 137392,
+  "confidence": 1
+ },
+ {
+  "text": " fire",
+  "startMs": 137477,
+  "endMs": 137897,
+  "timestampMs": 137687,
+  "confidence": 1
+ },
+ {
+  "text": " first.",
+  "startMs": 137897,
+  "endMs": 138527,
+  "timestampMs": 138212,
+  "confidence": 1
+ },
+ {
+  "text": " No",
+  "startMs": 138527,
+  "endMs": 138747,
+  "timestampMs": 138637,
+  "confidence": 1
+ },
+ {
+  "text": " water",
+  "startMs": 138747,
+  "endMs": 139377,
+  "timestampMs": 139062,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 139377,
+  "endMs": 139507,
+  "timestampMs": 139442,
+  "confidence": 1
+ },
+ {
+  "text": " electrical",
+  "startMs": 139507,
+  "endMs": 140587,
+  "timestampMs": 140047,
+  "confidence": 1
+ },
+ {
+  "text": " fires.",
+  "startMs": 140587,
+  "endMs": 141187,
+  "timestampMs": 140887,
+  "confidence": 1
+ },
+ {
+  "text": " And",
+  "startMs": 141187,
+  "endMs": 141387,
+  "timestampMs": 141287,
+  "confidence": 1
+ },
+ {
+  "text": " if",
+  "startMs": 141387,
+  "endMs": 141517,
+  "timestampMs": 141452,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 141517,
+  "endMs": 141707,
+  "timestampMs": 141612,
+  "confidence": 1
+ },
+ {
+  "text": " fire",
+  "startMs": 141707,
+  "endMs": 142037,
+  "timestampMs": 141872,
+  "confidence": 1
+ },
+ {
+  "text": " doesn't",
+  "startMs": 142037,
+  "endMs": 142457,
+  "timestampMs": 142247,
+  "confidence": 1
+ },
+ {
+  "text": " go",
+  "startMs": 142457,
+  "endMs": 142577,
+  "timestampMs": 142517,
+  "confidence": 1
+ },
+ {
+  "text": " out,",
+  "startMs": 142577,
+  "endMs": 142947,
+  "timestampMs": 142762,
+  "confidence": 1
+ },
+ {
+  "text": " get",
+  "startMs": 142947,
+  "endMs": 143167,
+  "timestampMs": 143057,
+  "confidence": 1
+ },
+ {
+  "text": " out",
+  "startMs": 143167,
+  "endMs": 143387,
+  "timestampMs": 143277,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 143387,
+  "endMs": 144267,
+  "timestampMs": 143827,
+  "confidence": 1
+ },
+ {
+  "text": " raise",
+  "startMs": 144267,
+  "endMs": 144387,
+  "timestampMs": 144327,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 144387,
+  "endMs": 144757,
+  "timestampMs": 144572,
+  "confidence": 1
+ },
+ {
+  "text": " alarm.",
+  "startMs": 144757,
+  "endMs": 145787,
+  "timestampMs": 145272,
+  "confidence": 1
+ }
+]

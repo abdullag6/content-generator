@@ -1,0 +1,341 @@
+{
+  "id": "fire-extinguisher-types",
+  "title": "أنواع طفايات الحريق",
+  "procedure": {
+    "ref": "مرجع عام NFPA 10",
+    "revision": "0",
+    "approved": false,
+    "approvedBy": null,
+    "approvedDate": null
+  },
+  "fps": 30,
+  "watermark": false,
+  "scenes": [
+    {
+      "type": "title",
+      "durationSec": 5,
+      "title": "أنواع طفايات الحريق",
+      "subtitle": "الطفاية الصحيحة لكل صنف حريق",
+      "narration": "في هذا الدرس نتعرف على أصناف الحريق، والطفاية المناسبة لكل صنف، وطريقة استخدامها.",
+      "audio": "vo/fire-extinguisher-types/01.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/01.json"
+    },
+    {
+      "type": "fireClasses",
+      "durationSec": 12,
+      "headline": "أصناف الحريق الخمسة",
+      "classes": [
+        {
+          "cls": "A",
+          "name": "مواد صلبة عادية",
+          "examples": "خشب، ورق، قماش، بلاستيك"
+        },
+        {
+          "cls": "B",
+          "name": "سوائل وغازات قابلة للاشتعال",
+          "examples": "ديزل، بنزين، زيوت التشحيم، الغاز"
+        },
+        {
+          "cls": "C",
+          "name": "معدات كهربائية تحت التيار",
+          "examples": "لوحات، محركات، كابلات، محولات"
+        },
+        {
+          "cls": "D",
+          "name": "معادن قابلة للاشتعال",
+          "examples": "مغنيسيوم، صوديوم، ليثيوم"
+        },
+        {
+          "cls": "K",
+          "name": "زيوت ودهون الطبخ",
+          "examples": "المقالي والمطابخ"
+        }
+      ],
+      "narration": "تُصنّف الحرائق إلى خمسة أصناف: A للمواد الصلبة، وB للسوائل والغازات القابلة للاشتعال، وC للمعدات الكهربائية تحت التيار، وD للمعادن، وK لزيوت الطبخ.",
+      "audio": "vo/fire-extinguisher-types/02.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/02.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "water",
+      "name": "طفاية الماء",
+      "suits": [
+        "A"
+      ],
+      "notFor": [
+        "B",
+        "C"
+      ],
+      "note": "ممنوعة على الكهرباء والزيوت: خطر صعق وانتشار الحريق",
+      "noteLevel": "warning",
+      "narration": "طفاية الماء للمواد الصلبة فقط، وممنوعة على الكهرباء والزيوت.",
+      "audio": "vo/fire-extinguisher-types/03.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/03.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "foam",
+      "name": "طفاية الرغوة",
+      "suits": [
+        "A",
+        "B"
+      ],
+      "notFor": [
+        "C"
+      ],
+      "note": "تغطي سطح الوقود السائل وتمنع عودة الاشتعال",
+      "noteLevel": "info",
+      "narration": "طفاية الرغوة للمواد الصلبة والسوائل القابلة للاشتعال، ولا تُستخدم على الكهرباء.",
+      "audio": "vo/fire-extinguisher-types/04.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/04.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 9,
+      "kind": "co2",
+      "name": "طفاية ثاني أكسيد الكربون",
+      "suits": [
+        "B",
+        "C"
+      ],
+      "notFor": [],
+      "note": "لا تمسك البوق أثناء التفريغ (برودة شديدة)، وانتبه لخطر الاختناق في الأماكن المغلقة",
+      "noteLevel": "warning",
+      "narration": "طفاية ثاني أكسيد الكربون للسوائل والمعدات الكهربائية، ولا تترك أثراً على الأجهزة. لا تمسك البوق، وانتبه في الأماكن المغلقة.",
+      "audio": "vo/fire-extinguisher-types/05.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/05.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "abc",
+      "name": "طفاية البودرة الجافة",
+      "suits": [
+        "A",
+        "B",
+        "C"
+      ],
+      "notFor": [
+        "D",
+        "K"
+      ],
+      "note": "الأكثر انتشاراً، لكن بقاياها تضر الأجهزة الإلكترونية الحساسة",
+      "noteLevel": "info",
+      "narration": "طفاية البودرة متعددة الأغراض تصلح للأصناف A وB وC، لكن بقاياها تضر الأجهزة الإلكترونية.",
+      "audio": "vo/fire-extinguisher-types/06.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/06.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 7,
+      "kind": "d",
+      "name": "طفاية المعادن",
+      "suits": [
+        "D"
+      ],
+      "notFor": [
+        "A",
+        "B",
+        "C"
+      ],
+      "note": "مخصصة لحرائق المعادن فقط",
+      "noteLevel": "info",
+      "narration": "طفاية الصنف D مخصصة لحرائق المعادن فقط.",
+      "audio": "vo/fire-extinguisher-types/07.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/07.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 7,
+      "kind": "k",
+      "name": "طفاية الكيميائي الرطب",
+      "suits": [
+        "K"
+      ],
+      "notFor": [
+        "C"
+      ],
+      "note": "لزيوت الطبخ في المطابخ",
+      "noteLevel": "info",
+      "narration": "طفاية الكيميائي الرطب لحرائق زيوت الطبخ.",
+      "audio": "vo/fire-extinguisher-types/08.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/08.json"
+    },
+    {
+      "type": "matrix",
+      "durationSec": 11,
+      "headline": "أي طفاية لأي حريق؟",
+      "rows": [
+        {
+          "kind": "water",
+          "cells": {
+            "A": "yes",
+            "B": "no",
+            "C": "no",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "foam",
+          "cells": {
+            "A": "yes",
+            "B": "yes",
+            "C": "no",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "co2",
+          "cells": {
+            "A": "limited",
+            "B": "yes",
+            "C": "yes",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "abc",
+          "cells": {
+            "A": "yes",
+            "B": "yes",
+            "C": "yes",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "d",
+          "cells": {
+            "A": "no",
+            "B": "no",
+            "C": "no",
+            "D": "yes",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "k",
+          "cells": {
+            "A": "limited",
+            "B": "no",
+            "C": "no",
+            "D": "no",
+            "K": "yes"
+          }
+        }
+      ],
+      "narration": "هذا الجدول يلخص الطفاية المناسبة لكل صنف حريق.",
+      "audio": "vo/fire-extinguisher-types/09.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/09.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 1,
+      "total": 4,
+      "action": "holdExt",
+      "equipment": "bin",
+      "fire": true,
+      "text": "اسحب مسمار الأمان",
+      "detail": "أمسك الطفاية قائمة واسحب المسمار",
+      "signs": [
+        "F001"
+      ],
+      "narration": "طريقة الاستخدام: أولاً، اسحب مسمار الأمان.",
+      "audio": "vo/fire-extinguisher-types/10.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/10.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 2,
+      "total": 4,
+      "action": "holdExt",
+      "equipment": "bin",
+      "fire": true,
+      "text": "وجّه الفوهة إلى قاعدة اللهب",
+      "detail": "من مسافة آمنة، وظهرك نحو طريق الخروج",
+      "narration": "ثانياً، وجّه الفوهة إلى قاعدة اللهب من مسافة آمنة، واجعل طريق الخروج خلفك.",
+      "audio": "vo/fire-extinguisher-types/11.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/11.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 3,
+      "total": 4,
+      "action": "spray",
+      "equipment": "bin",
+      "fire": true,
+      "text": "اضغط المقبض بثبات",
+      "narration": "ثالثاً، اضغط المقبض بثبات.",
+      "audio": "vo/fire-extinguisher-types/12.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/12.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 4,
+      "total": 4,
+      "action": "sweep",
+      "equipment": "bin",
+      "fire": true,
+      "text": "حرّك الفوهة يميناً ويساراً",
+      "detail": "غطِّ قاعدة الحريق حتى ينطفئ، وراقبه بعدها",
+      "narration": "رابعاً، حرّك الفوهة يميناً ويساراً حتى ينطفئ الحريق، ثم راقبه.",
+      "audio": "vo/fire-extinguisher-types/13.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/13.json"
+    },
+    {
+      "type": "wrongRight",
+      "durationSec": 11,
+      "wrong": {
+        "text": "رش الماء على معدة كهربائية تحت التيار: خطر صعق",
+        "action": "water",
+        "sign": "P011"
+      },
+      "right": {
+        "text": "طفاية CO₂ أو بودرة ABC للمعدات الكهربائية",
+        "action": "spray",
+        "sign": "F001"
+      },
+      "narration": "الخطأ الشائع هو استخدام الماء على معدة كهربائية تحت التيار. التصرف الصحيح: طفاية ثاني أكسيد الكربون أو البودرة.",
+      "audio": "vo/fire-extinguisher-types/14.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/14.json"
+    },
+    {
+      "type": "quiz",
+      "durationSec": 12,
+      "question": "حريق في لوحة كهربائية تحت التيار. أي طفاية تختار؟",
+      "options": [
+        "طفاية الماء",
+        "طفاية الرغوة",
+        "طفاية ثاني أكسيد الكربون"
+      ],
+      "answer": 2,
+      "narration": "سؤال: حريق في لوحة كهربائية تحت التيار، أي طفاية تختار؟",
+      "audio": "vo/fire-extinguisher-types/15.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/15.json"
+    },
+    {
+      "type": "summary",
+      "durationSec": 9,
+      "headline": "تذكّر",
+      "points": [
+        "اعرف صنف الحريق قبل اختيار الطفاية",
+        "لا ماء ولا رغوة على الكهرباء",
+        "ثاني أكسيد الكربون للوحات وغرف التحكم",
+        "إذا لم ينطفئ الحريق: انسحب وأطلق الإنذار"
+      ],
+      "narration": "تذكّر: اعرف صنف الحريق أولاً، ولا ماء على الكهرباء، وإذا لم ينطفئ الحريق فانسحب وأطلق الإنذار.",
+      "audio": "vo/fire-extinguisher-types/16.mp3",
+      "lipsync": "lipsync/fire-extinguisher-types/16.json"
+    }
+  ],
+  "captions": "captions/fire-extinguisher-types.json"
+}

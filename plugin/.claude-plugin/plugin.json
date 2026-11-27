@@ -1,0 +1,13 @@
+{
+  "name": "content-generator",
+  "version": "0.1.0",
+  "description": "يحوّل إجراءات السلامة في محطات الكهرباء إلى فيديو إنيميشن تدريبي Flat 2D عربي (Remotion): سيناريو حرفي من الإجراء، بوابة مراجعة السلامة، مشاهد، صوت، مزامنة شفاه، كابشن، رندر.",
+  "keywords": [
+    "safety",
+    "training",
+    "power-plant",
+    "remotion",
+    "arabic",
+    "animation"
+  ]
+}

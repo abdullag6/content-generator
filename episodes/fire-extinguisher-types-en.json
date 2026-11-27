@@ -1,0 +1,347 @@
+{
+  "id": "fire-extinguisher-types-en",
+  "title": "Fire Extinguisher Types",
+  "procedure": {
+    "ref": "NFPA 10 (general reference)",
+    "revision": "0",
+    "approved": false,
+    "approvedBy": null,
+    "approvedDate": null
+  },
+  "fps": 30,
+  "lang": "en",
+  "watermark": false,
+  "scenes": [
+    {
+      "type": "title",
+      "durationSec": 5,
+      "title": "Fire Extinguisher Types",
+      "subtitle": "The right extinguisher for every class of fire",
+      "narration": "In this lesson, we cover the classes of fire, the right extinguisher for each class, and how to use it.",
+      "audio": "vo/fire-extinguisher-types-en/01.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/01.json"
+    },
+    {
+      "type": "fireClasses",
+      "durationSec": 12,
+      "headline": "The five classes of fire",
+      "classes": [
+        {
+          "cls": "A",
+          "name": "Ordinary combustibles",
+          "examples": "Wood, paper, cloth, plastics"
+        },
+        {
+          "cls": "B",
+          "name": "Flammable liquids & gases",
+          "examples": "Diesel, gasoline, lube oil, gas"
+        },
+        {
+          "cls": "C",
+          "name": "Energized electrical equipment",
+          "examples": "Panels, motors, cables, transformers"
+        },
+        {
+          "cls": "D",
+          "name": "Combustible metals",
+          "examples": "Magnesium, sodium, lithium"
+        },
+        {
+          "cls": "K",
+          "name": "Cooking oils & fats",
+          "examples": "Fryers and kitchens"
+        }
+      ],
+      "narration": "Fires are grouped into five classes. Class A is ordinary combustibles. Class B is flammable liquids and gases. Class C is energized electrical equipment. Class D is combustible metals. And Class K is cooking oils and fats.",
+      "audio": "vo/fire-extinguisher-types-en/02.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/02.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "water",
+      "name": "Water",
+      "suits": [
+        "A"
+      ],
+      "notFor": [
+        "B",
+        "C"
+      ],
+      "note": "Never on electrical or oil fires: risk of electric shock and fire spread",
+      "noteLevel": "warning",
+      "narration": "Water extinguishers are for Class A fires only. Never use them on electrical or oil fires.",
+      "audio": "vo/fire-extinguisher-types-en/03.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/03.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "foam",
+      "name": "Foam",
+      "suits": [
+        "A",
+        "B"
+      ],
+      "notFor": [
+        "C"
+      ],
+      "note": "Blankets the fuel surface and helps prevent re-ignition",
+      "noteLevel": "info",
+      "narration": "Foam works on ordinary combustibles and flammable liquids. Do not use it on energized equipment.",
+      "audio": "vo/fire-extinguisher-types-en/04.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/04.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 9,
+      "kind": "co2",
+      "name": "Carbon Dioxide",
+      "suits": [
+        "B",
+        "C"
+      ],
+      "notFor": [],
+      "note": "Don't hold the horn while discharging (extreme cold). Beware of suffocation in enclosed spaces",
+      "noteLevel": "warning",
+      "narration": "Carbon dioxide is for flammable liquids and electrical equipment, and it leaves no residue. Don't hold the horn, and take care in enclosed spaces.",
+      "audio": "vo/fire-extinguisher-types-en/05.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/05.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 8,
+      "kind": "abc",
+      "name": "Dry Chemical",
+      "suits": [
+        "A",
+        "B",
+        "C"
+      ],
+      "notFor": [
+        "D",
+        "K"
+      ],
+      "note": "The most common type, but its residue can damage sensitive electronics",
+      "noteLevel": "info",
+      "narration": "Multipurpose dry chemical covers Classes A, B, and C, but its residue can damage electronics.",
+      "audio": "vo/fire-extinguisher-types-en/06.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/06.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 7,
+      "kind": "d",
+      "name": "Dry Powder",
+      "suits": [
+        "D"
+      ],
+      "notFor": [
+        "A",
+        "B",
+        "C"
+      ],
+      "note": "For combustible metal fires only",
+      "noteLevel": "info",
+      "narration": "Class D dry powder is for combustible metal fires only.",
+      "audio": "vo/fire-extinguisher-types-en/07.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/07.json"
+    },
+    {
+      "type": "extinguisher",
+      "durationSec": 7,
+      "kind": "k",
+      "name": "Wet Chemical",
+      "suits": [
+        "K"
+      ],
+      "notFor": [
+        "C"
+      ],
+      "note": "For cooking oil fires in kitchens",
+      "noteLevel": "info",
+      "narration": "Wet chemical extinguishers are made for cooking oil fires.",
+      "audio": "vo/fire-extinguisher-types-en/08.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/08.json"
+    },
+    {
+      "type": "matrix",
+      "durationSec": 11,
+      "headline": "Which extinguisher for which fire?",
+      "rows": [
+        {
+          "kind": "water",
+          "cells": {
+            "A": "yes",
+            "B": "no",
+            "C": "no",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "foam",
+          "cells": {
+            "A": "yes",
+            "B": "yes",
+            "C": "no",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "co2",
+          "cells": {
+            "A": "limited",
+            "B": "yes",
+            "C": "yes",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "abc",
+          "cells": {
+            "A": "yes",
+            "B": "yes",
+            "C": "yes",
+            "D": "no",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "d",
+          "cells": {
+            "A": "no",
+            "B": "no",
+            "C": "no",
+            "D": "yes",
+            "K": "no"
+          }
+        },
+        {
+          "kind": "k",
+          "cells": {
+            "A": "limited",
+            "B": "no",
+            "C": "no",
+            "D": "no",
+            "K": "yes"
+          }
+        }
+      ],
+      "narration": "This chart sums up which extinguisher to use on each class of fire.",
+      "audio": "vo/fire-extinguisher-types-en/09.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/09.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 1,
+      "total": 4,
+      "action": "holdExt",
+      "equipment": "bin",
+      "fire": true,
+      "text": "Pull the pin",
+      "detail": "Hold the extinguisher upright and pull the safety pin",
+      "signs": [
+        "F001"
+      ],
+      "narration": "To use it, remember PASS. First, pull the pin.",
+      "audio": "vo/fire-extinguisher-types-en/10.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/10.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 2,
+      "total": 4,
+      "action": "holdExt",
+      "equipment": "bin",
+      "fire": true,
+      "text": "Aim at the base of the fire",
+      "detail": "From a safe distance, with your exit behind you",
+      "narration": "Second, aim the nozzle at the base of the fire, from a safe distance, with your exit behind you.",
+      "audio": "vo/fire-extinguisher-types-en/11.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/11.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 6,
+      "index": 3,
+      "total": 4,
+      "action": "spray",
+      "equipment": "bin",
+      "fire": true,
+      "text": "Squeeze the handle",
+      "narration": "Third, squeeze the handle steadily.",
+      "audio": "vo/fire-extinguisher-types-en/12.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/12.json"
+    },
+    {
+      "type": "step",
+      "durationSec": 7,
+      "index": 4,
+      "total": 4,
+      "action": "sweep",
+      "equipment": "bin",
+      "fire": true,
+      "text": "Sweep side to side",
+      "detail": "Cover the base until the fire is out, then watch it",
+      "narration": "Fourth, sweep from side to side until the fire is out, then keep watching it.",
+      "audio": "vo/fire-extinguisher-types-en/13.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/13.json"
+    },
+    {
+      "type": "wrongRight",
+      "durationSec": 11,
+      "wrong": {
+        "text": "Spraying water on energized equipment: electrocution risk",
+        "action": "water",
+        "sign": "P011"
+      },
+      "right": {
+        "text": "Use CO₂ or ABC dry chemical on electrical equipment",
+        "action": "spray",
+        "sign": "F001"
+      },
+      "narration": "A common mistake is spraying water on energized equipment. The right way is a carbon dioxide or dry chemical extinguisher.",
+      "audio": "vo/fire-extinguisher-types-en/14.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/14.json"
+    },
+    {
+      "type": "quiz",
+      "durationSec": 12,
+      "question": "An energized electrical panel is on fire. Which extinguisher do you choose?",
+      "options": [
+        "Water",
+        "Foam",
+        "Carbon dioxide"
+      ],
+      "answer": 2,
+      "narration": "Quick question. An energized electrical panel is on fire. Which extinguisher do you choose?",
+      "audio": "vo/fire-extinguisher-types-en/15.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/15.json"
+    },
+    {
+      "type": "summary",
+      "durationSec": 9,
+      "headline": "Remember",
+      "points": [
+        "Know the class of fire before you choose",
+        "No water or foam on electrical fires",
+        "CO₂ for panels and control rooms",
+        "If it doesn't go out: get out and raise the alarm"
+      ],
+      "narration": "Remember. Know the class of fire first. No water on electrical fires. And if the fire doesn't go out, get out and raise the alarm.",
+      "audio": "vo/fire-extinguisher-types-en/16.wav",
+      "lipsync": "lipsync/fire-extinguisher-types-en/16.json"
+    }
+  ],
+  "voice": {
+    "engine": "kokoro-v1.0",
+    "voice": "am_michael",
+    "speed": 0.95
+  },
+  "captions": "captions/fire-extinguisher-types-en.json"
+}

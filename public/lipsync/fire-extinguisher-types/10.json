@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "soundFile": "out\\tmp\\fire-extinguisher-types\\10.wav",
+    "duration": 4.16
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.11, "value": "B" },
+    { "start": 0.11, "end": 0.16, "value": "F" },
+    { "start": 0.16, "end": 0.23, "value": "C" },
+    { "start": 0.23, "end": 0.30, "value": "B" },
+    { "start": 0.30, "end": 0.37, "value": "D" },
+    { "start": 0.37, "end": 0.51, "value": "F" },
+    { "start": 0.51, "end": 0.86, "value": "B" },
+    { "start": 0.86, "end": 1.00, "value": "C" },
+    { "start": 1.00, "end": 1.07, "value": "E" },
+    { "start": 1.07, "end": 1.21, "value": "A" },
+    { "start": 1.21, "end": 1.31, "value": "B" },
+    { "start": 1.31, "end": 1.38, "value": "C" },
+    { "start": 1.38, "end": 1.66, "value": "X" },
+    { "start": 1.66, "end": 1.78, "value": "B" },
+    { "start": 1.78, "end": 1.85, "value": "F" },
+    { "start": 1.85, "end": 1.99, "value": "H" },
+    { "start": 1.99, "end": 2.20, "value": "C" },
+    { "start": 2.20, "end": 2.41, "value": "B" },
+    { "start": 2.41, "end": 2.63, "value": "X" },
+    { "start": 2.63, "end": 2.80, "value": "B" },
+    { "start": 2.80, "end": 2.94, "value": "C" },
+    { "start": 2.94, "end": 3.14, "value": "A" },
+    { "start": 3.14, "end": 3.26, "value": "B" },
+    { "start": 3.26, "end": 3.35, "value": "A" },
+    { "start": 3.35, "end": 3.47, "value": "C" },
+    { "start": 3.47, "end": 3.54, "value": "E" },
+    { "start": 3.54, "end": 3.61, "value": "H" },
+    { "start": 3.61, "end": 3.68, "value": "C" },
+    { "start": 3.68, "end": 3.76, "value": "A" },
+    { "start": 3.76, "end": 4.09, "value": "B" },
+    { "start": 4.09, "end": 4.16, "value": "X" }
+  ]
+}
